@@ -29,9 +29,21 @@ namespace CasualPrototype.UI
         private RawImage _currentImage;
         private CanvasGroup _currentGroup;
         private TMP_Text _dialogue;
+        private TMP_Text _previousDialogue;
         private float _duration;
         private int _index;
         private bool _transitioning;
+        private const float CharactersPerSecond = 20f;
+        private float _revealedCharacters;
+        private int _dialogueLength;
+
+        private void Update()
+        {
+            if (_closing || _dialogue == null || _dialogue.maxVisibleCharacters >= _dialogueLength) return;
+            // Loading a panel can stall a frame. Keep the first words readable after a stall.
+            _revealedCharacters += Mathf.Min(Time.unscaledDeltaTime, 0.1f) * CharactersPerSecond;
+            _dialogue.maxVisibleCharacters = Mathf.Min(_dialogueLength, Mathf.FloorToInt(_revealedCharacters));
+        }
         private bool _closing;
         private bool _closed;
         private GameObject _ownedEventSystem;
@@ -71,23 +83,16 @@ namespace CasualPrototype.UI
             Stretch(safe);
             safe.gameObject.AddComponent<SafeAreaFitter>();
             RectTransform frame = MakeRect("ComicFrames", safe);
-            SetBounds(frame, new Vector2(0.03f, 0.19f), new Vector2(0.97f, 0.985f));
+            SetBounds(frame, new Vector2(0.03f, 0.035f), new Vector2(0.97f, 0.985f));
             _previous = MakePanel("PreviousPanel", frame, out _previousImage, out _);
             _current = MakePanel("CurrentPanel", frame, out _currentImage, out _currentGroup);
             _previous.gameObject.SetActive(false);
             _currentImage.texture = _panels[0];
             FitTexture(_currentImage, 0);
 
-            RectTransform bar = MakeRect("DialogueBackground", safe);
-            SetBounds(bar, new Vector2(0.03f, 0.035f), new Vector2(0.97f, 0.18f));
-            var barImage = bar.gameObject.AddComponent<Image>();
-            barImage.color = new Color(0.19f, 0.12f, 0.06f, 0.92f);
-            barImage.raycastTarget = false;
-            _dialogue = MakeText("Dialogue", bar, font, 42f, TextAlignmentOptions.MidlineLeft);
-            SetBounds(_dialogue.rectTransform, new Vector2(0.045f, 0.29f), new Vector2(0.96f, 0.93f));
-            var hint = MakeText("Hint", bar, font, 25f, TextAlignmentOptions.BottomRight);
-            hint.text = "点击继续";
-            SetBounds(hint.rectTransform, new Vector2(0.04f, 0.06f), new Vector2(0.96f, 0.30f));
+            _previousDialogue = MakeDialogue(_previous, font);
+            _dialogue = MakeDialogue(_current, font);
+            Canvas.ForceUpdateCanvases();
             SetDialogue();
 
             RectTransform skip = MakeRect("Skip", safe);
@@ -101,12 +106,31 @@ namespace CasualPrototype.UI
             Stretch(skipText.rectTransform);
         }
 
+        private static TMP_Text MakeDialogue(RectTransform panel, TMP_FontAsset font)
+        {
+            var box = MakeRect("DialogueBackground", panel);
+            SetBounds(box, new Vector2(.06f, .06f), new Vector2(.94f, .25f));
+            var background = box.gameObject.AddComponent<Image>();
+            background.color = new Color(.19f, .12f, .06f, .9f);
+            background.raycastTarget = false;
+            var text = MakeText("Dialogue", box, font, 42f, TextAlignmentOptions.MidlineLeft);
+            SetBounds(text.rectTransform, new Vector2(.045f, .1f), new Vector2(.955f, .9f));
+            return text;
+        }
+
         private void Advance()
         {
-            if (_closed || _closing || _transitioning) return;
+            if (_closed || _closing) return;
+            if (_dialogue.maxVisibleCharacters < _dialogueLength)
+            {
+                _dialogue.maxVisibleCharacters = _dialogueLength;
+                return;
+            }
+            if (_transitioning) return;
             if (_index + 1 >= _panels.Length) { FinishWithClick(); return; }
             _playClick?.Invoke();
             _previousImage.texture = _panels[_index];
+            _previousDialogue.text = _dialogue.text;
             FitTexture(_previousImage, _index);
             _previous.gameObject.SetActive(true);
             _currentImage.texture = _panels[++_index];
@@ -118,18 +142,16 @@ namespace CasualPrototype.UI
         private IEnumerator AnimateTransition()
         {
             _transitioning = true;
+            float duration = _index == 4 ? _duration * .65f : _duration;
             float elapsed = 0f;
-            while (elapsed < _duration)
+            _currentGroup.alpha = 0f;
+            while (elapsed < duration)
             {
                 elapsed += Time.unscaledDeltaTime;
-                float t = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / _duration));
-                SetBounds(_previous, new Vector2(0f, Mathf.Lerp(0f, 0.515f, t)), Vector2.one);
-                SetBounds(_current, Vector2.zero, new Vector2(1f, Mathf.Lerp(1f, 0.485f, t)));
-                _currentGroup.alpha = t;
+                _currentGroup.alpha = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / duration));
                 yield return null;
             }
-            SetBounds(_previous, new Vector2(0f, 0.515f), Vector2.one);
-            SetBounds(_current, Vector2.zero, new Vector2(1f, 0.485f));
+            _previous.gameObject.SetActive(false);
             _currentGroup.alpha = 1f;
             _transitioning = false;
         }
@@ -137,6 +159,10 @@ namespace CasualPrototype.UI
         private void SetDialogue()
         {
             _dialogue.text = _index < Dialogue.Length ? Dialogue[_index] : "";
+            _dialogue.ForceMeshUpdate(forceTextReparsing: true);
+            _dialogueLength = _dialogue.textInfo.characterCount;
+            _revealedCharacters = 0f;
+            _dialogue.maxVisibleCharacters = 0;
         }
 
         private void FinishWithClick()
