@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a01859c62ada1d949a7c40b5bbef11f0, type: 3}
+  m_Name: LandingWarnFxConfig
+  m_EditorClassIdentifier: 
+  _radius: 1.5
+  _warnDuration: 1
+  _fillColor: {r: 1, g: 0.15, b: 0.1, a: 0.55}
+  _edgeColor: {r: 1, g: 0.4, b: 0.2, a: 1}
+  _edgeWidth: 0.08
+  _invertFill: 1
+  _hideWhenComplete: 1
+  _groundOffset: 0.02

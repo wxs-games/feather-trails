@@ -1,0 +1,108 @@
+{
+ "actions_removed": [
+  "EnemyC_Die_Draft",
+  "EnemyC_Hurt_Draft",
+  "EnemyC_Idle_Draft",
+  "EnemyC_Move_Draft",
+  "EnemyC_Throw_Draft"
+ ],
+ "actions_imported": [
+  "EnemyC_Throw_Draft",
+  "EnemyC_Move_Draft",
+  "EnemyC_Idle_Draft",
+  "EnemyC_Hurt_Draft",
+  "EnemyC_Die_Draft"
+ ],
+ "clips": {
+  "EnemyC_Die_Draft": {
+   "frames": [
+    1,
+    35
+   ],
+   "min_z_before": [
+    -0.077,
+    -0.0034
+   ],
+   "min_z_after": [
+    -0.0,
+    0.0
+   ],
+   "residual_max_abs": 0.0
+  },
+  "EnemyC_Hurt_Draft": {
+   "frames": [
+    1,
+    16
+   ],
+   "min_z_before": [
+    0.0755,
+    0.0755
+   ],
+   "min_z_after": [
+    0.0001,
+    0.0001
+   ],
+   "residual_max_abs": 0.0001
+  },
+  "EnemyC_Idle_Draft": {
+   "frames": [
+    1,
+    31
+   ],
+   "min_z_before": [
+    0.0,
+    0.0001
+   ],
+   "min_z_after": [
+    -0.0,
+    0.0
+   ],
+   "residual_max_abs": 0.0
+  },
+  "EnemyC_Move_Draft": {
+   "frames": [
+    1,
+    31
+   ],
+   "min_z_before": [
+    -0.0034,
+    0.018
+   ],
+   "min_z_after": [
+    -0.0,
+    0.0
+   ],
+   "residual_max_abs": 0.0
+  },
+  "EnemyC_Throw_Draft": {
+   "frames": [
+    1,
+    25
+   ],
+   "min_z_before": [
+    0.0226,
+    0.024
+   ],
+   "min_z_after": [
+    -0.0,
+    0.0
+   ],
+   "residual_max_abs": 0.0
+  }
+ },
+ "qa": [
+  "ground_EnemyC_Idle_Draft_f16.png",
+  "ground_EnemyC_Move_Draft_f09.png",
+  "ground_EnemyC_Move_Draft_f16.png",
+  "ground_EnemyC_Throw_Draft_f13.png",
+  "ground_EnemyC_Hurt_Draft_f08.png",
+  "ground_EnemyC_Die_Draft_f24.png",
+  "ground_EnemyC_Die_Draft_f35.png"
+ ],
+ "export": {
+  "ok": true,
+  "error": null,
+  "size_mb": 0.96
+ },
+ "play_action": "EnemyC_Move_Draft"
+}

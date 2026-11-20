@@ -1,0 +1,5 @@
+{
+  "removed_original_hand_vertices": 168,
+  "replacement_parts": 10,
+  "note": "Experimental separate hand meshes with overlap at wrist; material is approximate, topology and skin seams need visual review."
+}

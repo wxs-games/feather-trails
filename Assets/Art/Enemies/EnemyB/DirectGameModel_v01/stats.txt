@@ -1,0 +1,4 @@
+base_triangles=13750
+mesh_objects=57
+materials=14
+rig=none

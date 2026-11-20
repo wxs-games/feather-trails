@@ -1,0 +1,3 @@
+import bpy,os
+from mathutils import Vector
+p=r'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyC\OptimizedGorilla_v02\AnimationDraft_v01';bpy.ops.wm.open_mainfile(filepath=os.path.join(p,'EnemyC_Animation_Draft.blend'));rig=bpy.data.objects['Gorilla_Rig_Test'];mesh=bpy.data.objects['Gorilla_Retopology_Test'];print('BONES',[(b.name,tuple(round(x,3) for x in b.head_local),tuple(round(x,3) for x in b.tail_local)) for b in rig.data.bones]);print('RIG',rig.matrix_world);print('MESH',mesh.matrix_world);print('actions',[(a.name,a.frame_range[:]) for a in bpy.data.actions]);print('objects',[(o.name,o.type) for o in bpy.context.scene.objects])

@@ -1,0 +1,1 @@
+time=0.525 parent=spine target_distance=0.0266

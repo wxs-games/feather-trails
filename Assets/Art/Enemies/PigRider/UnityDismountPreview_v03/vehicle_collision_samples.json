@@ -1,0 +1,43 @@
+{
+  "1": {
+    "Scooter_floor": 8,
+    "Rear_body": 148,
+    "Front_fork": 18,
+    "Seat": 140,
+    "Seat_post": 53,
+    "Handlebar": 45,
+    "Mirror_stem": 110,
+    "Mirror_stem.001": 107
+  },
+  "15": {
+    "Scooter_floor": 8,
+    "Rear_body": 148,
+    "Front_fork": 25,
+    "Seat": 140,
+    "Seat_post": 53,
+    "Handlebar": 79,
+    "Mirror_stem": 89,
+    "Mirror": 42,
+    "Mirror_stem.001": 76,
+    "Mirror.001": 41
+  },
+  "25": {
+    "Scooter_floor": 19,
+    "Rear_body": 83,
+    "Seat": 132,
+    "Seat_post": 30,
+    "Handlebar": 244,
+    "Mirror_stem.001": 56,
+    "Mirror.001": 57
+  },
+  "35": {
+    "Scooter_deck": 19,
+    "Rear_body": 88,
+    "Seat": 83,
+    "Seat_post": 12,
+    "Mirror.001": 55
+  },
+  "45": {},
+  "50": {},
+  "59": {}
+}

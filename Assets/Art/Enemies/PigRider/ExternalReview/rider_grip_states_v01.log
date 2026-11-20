@@ -1,0 +1,34 @@
+00:00.828  blend            | Read blend: "E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_topdown_v01\Pig_Grip_Topdown_v01.blend"
+00:03.094  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\riding_hold.png'
+00:04.328  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0000.png'
+00:05.547  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0001.png'
+00:06.735  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0002.png'
+00:07.922  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0003.png'
+00:09.125  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0004.png'
+00:10.328  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0005.png'
+00:11.563  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0006.png'
+00:12.797  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0007.png'
+00:14.016  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0008.png'
+00:15.219  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0009.png'
+00:16.438  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0010.png'
+00:17.657  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0011.png'
+00:18.891  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0012.png'
+00:20.141  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0013.png'
+00:21.407  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0014.png'
+00:22.625  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0015.png'
+00:23.860  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0016.png'
+00:25.047  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0017.png'
+00:26.219  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0018.png'
+00:27.391  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0019.png'
+00:28.563  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\rider_grip_states_v01\release_frames\0020.png'
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+信息: 已另存为 "Pig_Rider_Grip_States_v01.blend"
+信息: 已另存为 "Pig_Dismount_Hands_Preview_v01.blend"
+STATES_VERIFIED {"default_file": "Pig_Rider_Grip_States_v01.blend", "default_action": "Ride_Grip_Hold", "ride_frame_range": [1, 61], "ride_max_vertex_variation_m": 0.0, "ride_bake_error_m": 2.6656007498500226e-07, "release_action": "Dismount_Release_Hands", "release_frame_range": [1, 21], "release_bake_max_error_m": 2.980232238769531e-07, "baked_constraints": 4, "runtime_external_ik_dependency": false, "triangles": 7714, "bones": 29, "rules": {"riding": "Always hold the handlebar. No opening/lifting keys in the riding action.", "dismount": "Separate one-shot release/lift action; only selected when dismounting."}, "limitations": ["Hand release/lift only; full-body jump-off/vehicle entry/walk/attack not authored in this task.", "Blender action previews only; no Unity Animator transition or gameplay integration made."]}
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

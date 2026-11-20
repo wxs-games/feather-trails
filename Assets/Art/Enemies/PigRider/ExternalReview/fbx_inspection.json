@@ -1,0 +1,71 @@
+{
+  "source_bytes": 74287488,
+  "mesh_count": 1,
+  "meshes": [
+    {
+      "name": "mesh_uv.obj",
+      "vertices": 299627,
+      "polygons": 500000,
+      "triangles": 500000,
+      "materials": [
+        "defaultMat"
+      ],
+      "parent": null,
+      "modifiers": [],
+      "vertex_groups": 0
+    }
+  ],
+  "armatures": [],
+  "actions": [],
+  "materials": [
+    {
+      "name": "defaultMat",
+      "nodes": true
+    },
+    {
+      "name": "Dots Stroke",
+      "nodes": true
+    },
+    {
+      "name": "Material",
+      "nodes": true
+    }
+  ],
+  "images": [
+    {
+      "name": "Diffuse Texture",
+      "size": [
+        8192,
+        8192
+      ],
+      "source": "FILE",
+      "packed": true,
+      "path": "C:\\Users\\WSX.LAPTOP-5HQ2JJQQ\\Downloads\\..\\..\\root\\.config\\blender\\4.2\\scripts\\addons\\better_fbx\\data\\Image_1.png"
+    },
+    {
+      "name": "Diffuse Texture.001",
+      "size": [
+        8192,
+        8192
+      ],
+      "source": "FILE",
+      "packed": true,
+      "path": "C:\\Users\\WSX.LAPTOP-5HQ2JJQQ\\Downloads\\..\\..\\root\\.config\\blender\\4.2\\scripts\\addons\\better_fbx\\data\\Image_0.png"
+    }
+  ],
+  "bounds_min": [
+    -0.8854771852493286,
+    -0.47711706161499023,
+    -0.9000000953674316
+  ],
+  "bounds_max": [
+    0.8854771852493286,
+    0.47711706161499023,
+    0.9000000953674316
+  ],
+  "dimensions": [
+    1.7709543704986572,
+    0.9542341232299805,
+    1.8000001907348633
+  ]
+}

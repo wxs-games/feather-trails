@@ -1,0 +1,7 @@
+normal_map=1024x1024 tangent space
+low_triangles=8844
+low_material_slots=15
+source=18860 triangles, procedural assembled mesh
+cage_extrusion=0.03
+max_ray_distance=0.08
+rig=none

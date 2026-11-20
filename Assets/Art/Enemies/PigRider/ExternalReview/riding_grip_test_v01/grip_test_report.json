@@ -1,0 +1,19 @@
+{
+  "new_bones": [
+    "hand.L",
+    "finger1.L",
+    "finger2.L",
+    "finger3.L",
+    "hand.R",
+    "finger1.R",
+    "finger2.R",
+    "finger3.R"
+  ],
+  "adjusted_vertices": {
+    "L": 160,
+    "R": 158
+  },
+  "bone_count": 19,
+  "unweighted_vertices": 0,
+  "note": "Prototype static grip, finger weight assignment based on hand-space bands; no continuous animation or Unity test."
+}

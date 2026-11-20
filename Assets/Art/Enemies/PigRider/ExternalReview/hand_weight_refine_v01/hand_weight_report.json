@@ -1,0 +1,19 @@
+{
+  "target_hand_vertices": 202,
+  "max_influences_before": 5,
+  "max_influences_after": 4,
+  "edge_stretch_before": {
+    "edge_count": 560,
+    "p95_ratio": 1.2181617272401126,
+    "max_ratio": 1.4809514889449122,
+    "over_1_8": 0
+  },
+  "edge_stretch_after": {
+    "edge_count": 560,
+    "p95_ratio": 1.1538821324003905,
+    "max_ratio": 1.7736932639721052,
+    "over_1_8": 0
+  },
+  "mesh_triangles": 6904,
+  "note": "Only selected hand weights smoothed; mesh topology unchanged; static-pose comparison is not a full animation or collision test."
+}

@@ -1,0 +1,98 @@
+{
+  "changed_scooter_parts": [
+    "Front_fork",
+    "Handlebar",
+    "Mirror_stem",
+    "Mirror",
+    "Mirror_stem.001",
+    "Mirror.001",
+    "Headlamp",
+    "Basket_corner",
+    "Basket_corner.001",
+    "Basket_corner.002",
+    "Basket_corner.003",
+    "Basket_rail_x",
+    "Basket_rail_x.001",
+    "Basket_rail_y",
+    "Basket_rail_y.001",
+    "Basket_rail_x.002",
+    "Basket_rail_x.003",
+    "Basket_rail_y.002",
+    "Basket_rail_y.003",
+    "Basket_rail_x.004",
+    "Basket_rail_x.005",
+    "Basket_rail_y.004",
+    "Basket_rail_y.005",
+    "Basket_vertical",
+    "Basket_vertical.001",
+    "Basket_vertical.002",
+    "Basket_vertical.003",
+    "Basket_vertical.004",
+    "Basket_vertical.005",
+    "Basket_vertical.006",
+    "Basket_vertical.007",
+    "Scooter_front_fork_detail"
+  ],
+  "steering_upper_offset": [
+    0.28,
+    0,
+    0.18
+  ],
+  "seat_offset_z": -0.1,
+  "spine_forward_radians": 0.45,
+  "bone_to_approx_target": {
+    "forearm.L": {
+      "tail": [
+        -0.2800157070159912,
+        -0.29999908804893494,
+        1.4999977350234985
+      ],
+      "target": [
+        -0.2800000011920929,
+        -0.30000001192092896,
+        1.5
+      ],
+      "gap": 1.5895174183959604e-05
+    },
+    "forearm.R": {
+      "tail": [
+        -0.2800157070159912,
+        0.2999991774559021,
+        1.499997854232788
+      ],
+      "target": [
+        -0.2800000011920929,
+        0.30000001192092896,
+        1.5
+      ],
+      "gap": 1.587367484653968e-05
+    },
+    "lower_leg.L": {
+      "tail": [
+        0.06264697760343552,
+        -0.18824981153011322,
+        0.7044540047645569
+      ],
+      "target": [
+        0.0,
+        -0.18000000715255737,
+        0.6499999761581421
+      ],
+      "gap": 0.0834142919225427
+    },
+    "lower_leg.R": {
+      "tail": [
+        0.06264699250459671,
+        0.18824981153011322,
+        0.7044540047645569
+      ],
+      "target": [
+        0.0,
+        0.18000000715255737,
+        0.6499999761581421
+      ],
+      "gap": 0.08341430308756599
+    }
+  },
+  "limitation": "Static visual prototype; bone endpoints are not exact hand/foot surface contacts."
+}

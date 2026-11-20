@@ -1,0 +1,3 @@
+samples=15
+left_min=-141.622800 left_max=-132.650100
+right_min=-141.608200 right_max=-132.641200

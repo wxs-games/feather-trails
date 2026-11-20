@@ -1,0 +1,19 @@
+{
+  "before": {
+    "edges": 1281,
+    "p95": 1.3469678920536388,
+    "max": 2.504000596693322,
+    "over_2": 3
+  },
+  "after": {
+    "edges": 1281,
+    "p95": 1.3196885876059954,
+    "max": 1.8366063899768825,
+    "over_2": 0
+  },
+  "iterations": 2,
+  "region_vertices": 444,
+  "triangles": 6904,
+  "unweighted": 0,
+  "note": "One static riding pose; not a complete collision or animation test."
+}

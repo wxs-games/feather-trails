@@ -1,0 +1,1782 @@
+{
+  "triangles": 7714,
+  "vertices": 3859,
+  "bones": 29,
+  "nonmanifold_edges": 0,
+  "unweighted_vertices": 0,
+  "source": "grip_repair_v06/Pig_Grip_Repair_Work.blend",
+  "fps": 30,
+  "frame_range": [
+    1,
+    61
+  ],
+  "sampled_hand_vertices": {
+    "L": 295,
+    "R": 304
+  },
+  "weight_smoothing_iterations": 1,
+  "edge_max_before_smoothing": 2.243579948498105,
+  "edge_max_after_smoothing": 2.12364904131303,
+  "max_hand_penetration_m": 0.00190266827121377,
+  "frames_with_hand_surface_crossings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    19,
+    33,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "frames_with_edges_over_2": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "other_body_crossing_face_pairs": 56,
+  "limitations": [
+    "Offline Blender validation; not a Unity or mobile runtime test.",
+    "Other body/bar intersections (nose area) are counted separately and remain outside this hand-only correction.",
+    "Ray parity vertex depths and BVH surface overlap supplement rendered visual checks; not a continuous-time collision proof.",
+    "Stylized fused finger surface retained; no claim of production anatomical hand retopology."
+  ],
+  "frames": [
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 1,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 2,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 3,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 4,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 5,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 6,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 7,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 8,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 9,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 10,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541599009750133,
+      "edge_max": 2.1236482684189326,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03980962932109833
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039436034858226776
+        }
+      },
+      "frame": 11,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 0.0
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2509343257371603,
+      "edge_max": 2.118004936708214,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 76,
+      "hand_bar_crossing_face_pairs": 20,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.037845831364393234
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.037362635135650635
+        }
+      },
+      "frame": 12,
+      "lift": 0.9939627991376858,
+      "curl": 0.028000000000000004,
+      "max_vertex_motion_from_first_m": 0.0031761842040476432
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2420706744957604,
+      "edge_max": 2.102767177146759,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 70,
+      "hand_bar_crossing_face_pairs": 14,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03307492658495903
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.032297421246767044
+        }
+      },
+      "frame": 13,
+      "lift": 0.9762359024518024,
+      "curl": 0.10400000000000002,
+      "max_vertex_motion_from_first_m": 0.011820358152568242
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2379515438398674,
+      "edge_max": 2.080027153822467,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 66,
+      "hand_bar_crossing_face_pairs": 10,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.02718021534383297
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.02613731659948826
+        }
+      },
+      "frame": 14,
+      "lift": 0.9409228403226751,
+      "curl": 0.216,
+      "max_vertex_motion_from_first_m": 0.024807819366501713
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2385388578869498,
+      "edge_max": 2.070643373375699,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 54,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 54,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.020381595939397812
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.019091298803687096
+        }
+      },
+      "frame": 15,
+      "lift": 0.8714603560378159,
+      "curl": 0.3520000000000001,
+      "max_vertex_motion_from_first_m": 0.04127065914007881
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2517107368607734,
+      "edge_max": 2.0616095604791993,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 53,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 53,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.016573190689086914
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.015212816186249256
+        }
+      },
+      "frame": 16,
+      "lift": 0.75,
+      "curl": 0.5,
+      "max_vertex_motion_from_first_m": 0.06041637263082183
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2885633386590938,
+      "edge_max": 2.048907892366118,
+      "edges_over_2": 1,
+      "bar_surface_crossing_face_pairs": 49,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 49,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.008861711248755455
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.009557264856994152
+        }
+      },
+      "frame": 17,
+      "lift": 0.575460356037816,
+      "curl": 0.648,
+      "max_vertex_motion_from_first_m": 0.08070178073731017
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3224270388361525,
+      "edge_max": 2.0344852320965354,
+      "edges_over_2": 1,
+      "bar_surface_crossing_face_pairs": 50,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 50,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.00020375908934511244
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.001137243933044374
+        }
+      },
+      "frame": 18,
+      "lift": 0.3729228403226753,
+      "curl": 0.7839999999999999,
+      "max_vertex_motion_from_first_m": 0.1015796085666005
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.344769873740749,
+      "edge_max": 2.021379123381201,
+      "edges_over_2": 1,
+      "bar_surface_crossing_face_pairs": 53,
+      "hand_bar_crossing_face_pairs": 5,
+      "other_body_bar_crossing_face_pairs": 48,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0005520239938050508
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 1,
+          "max_depth_m": 0.0019026390509679914,
+          "min_surface_distance_m": 0.0016123909736052155
+        }
+      },
+      "frame": 19,
+      "lift": 0.18423590245180219,
+      "curl": 0.8960000000000001,
+      "max_vertex_motion_from_first_m": 0.11951768674749176
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3535985051441735,
+      "edge_max": 2.012276794355867,
+      "edges_over_2": 1,
+      "bar_surface_crossing_face_pairs": 46,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 46,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002601583953946829
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.00032239354914054275
+        }
+      },
+      "frame": 20,
+      "lift": 0.04996279913768581,
+      "curl": 0.972,
+      "max_vertex_motion_from_first_m": 0.13153853061594065
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 21,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 22,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 23,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 24,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 25,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 26,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 27,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 28,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 29,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 30,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3613319669456607,
+      "edge_max": 2.0277630516574923,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 45,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 45,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.002947855042293668
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0020335966255515814
+        }
+      },
+      "frame": 31,
+      "lift": 3.061616997868383e-17,
+      "curl": 1,
+      "max_vertex_motion_from_first_m": 0.1358999014272498
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3535961022187881,
+      "edge_max": 2.0122813116188296,
+      "edges_over_2": 1,
+      "bar_surface_crossing_face_pairs": 46,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 46,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0026016568299382925
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0003279885568190366
+        }
+      },
+      "frame": 32,
+      "lift": 0.04996279913768581,
+      "curl": 0.972,
+      "max_vertex_motion_from_first_m": 0.13155809315429456
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3447683158600814,
+      "edge_max": 2.021374557458894,
+      "edges_over_2": 1,
+      "bar_surface_crossing_face_pairs": 53,
+      "hand_bar_crossing_face_pairs": 5,
+      "other_body_bar_crossing_face_pairs": 48,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.000551849021576345
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 1,
+          "max_depth_m": 0.00190266827121377,
+          "min_surface_distance_m": 0.0016123326495289803
+        }
+      },
+      "frame": 33,
+      "lift": 0.1842359024518024,
+      "curl": 0.896,
+      "max_vertex_motion_from_first_m": 0.11951620640659959
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.3224270388361525,
+      "edge_max": 2.0344831383245596,
+      "edges_over_2": 1,
+      "bar_surface_crossing_face_pairs": 50,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 50,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.00020458371727727354
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.0011374851455911994
+        }
+      },
+      "frame": 34,
+      "lift": 0.3729228403226751,
+      "curl": 0.784,
+      "max_vertex_motion_from_first_m": 0.10157831069237074
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2885629951575877,
+      "edge_max": 2.0489099565472855,
+      "edges_over_2": 1,
+      "bar_surface_crossing_face_pairs": 49,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 49,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.008853374980390072
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.009550942108035088
+        }
+      },
+      "frame": 35,
+      "lift": 0.5754603560378161,
+      "curl": 0.6479999999999999,
+      "max_vertex_motion_from_first_m": 0.08071906805485765
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2516973767280775,
+      "edge_max": 2.0616044145925265,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 53,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 53,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.016579274088144302
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.015219994820654392
+        }
+      },
+      "frame": 36,
+      "lift": 0.75,
+      "curl": 0.5,
+      "max_vertex_motion_from_first_m": 0.06039688929753379
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2385388578869498,
+      "edge_max": 2.070642168438708,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 54,
+      "hand_bar_crossing_face_pairs": 0,
+      "other_body_bar_crossing_face_pairs": 54,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.02038184367120266
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.019091302528977394
+        }
+      },
+      "frame": 37,
+      "lift": 0.8714603560378159,
+      "curl": 0.352,
+      "max_vertex_motion_from_first_m": 0.04127032690411263
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.237951390122918,
+      "edge_max": 2.0800311182717794,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 66,
+      "hand_bar_crossing_face_pairs": 10,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.02718106098473072
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.02613789588212967
+        }
+      },
+      "frame": 38,
+      "lift": 0.940922840322675,
+      "curl": 0.21600000000000008,
+      "max_vertex_motion_from_first_m": 0.024806792416771552
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2420759378521404,
+      "edge_max": 2.1027629808020003,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 70,
+      "hand_bar_crossing_face_pairs": 14,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.033075641840696335
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03229781985282898
+        }
+      },
+      "frame": 39,
+      "lift": 0.9762359024518024,
+      "curl": 0.10399999999999987,
+      "max_vertex_motion_from_first_m": 0.011819570431210324
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2509089747531992,
+      "edge_max": 2.118011948476605,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 76,
+      "hand_bar_crossing_face_pairs": 20,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03783522918820381
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03735177591443062
+        }
+      },
+      "frame": 40,
+      "lift": 0.9939627991376858,
+      "curl": 0.028000000000000025,
+      "max_vertex_motion_from_first_m": 0.0031932622587011908
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 41,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 42,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 43,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 44,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 45,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 46,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 47,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 48,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 49,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 50,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 51,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 52,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 53,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 54,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 55,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 56,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 57,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 58,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 59,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 60,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    },
+    {
+      "edge_count": 2428,
+      "edge_p95": 1.2541489910928427,
+      "edge_max": 2.12364904131303,
+      "edges_over_2": 2,
+      "bar_surface_crossing_face_pairs": 79,
+      "hand_bar_crossing_face_pairs": 23,
+      "other_body_bar_crossing_face_pairs": 56,
+      "hands": {
+        "L": {
+          "sampled_vertices": 295,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.039801593869924545
+        },
+        "R": {
+          "sampled_vertices": 304,
+          "vertices_inside_over_1mm": 0,
+          "max_depth_m": 0,
+          "min_surface_distance_m": 0.03942831605672836
+        }
+      },
+      "frame": 61,
+      "lift": 1.0,
+      "curl": 0,
+      "max_vertex_motion_from_first_m": 1.502533671612908e-05
+    }
+  ]
+}

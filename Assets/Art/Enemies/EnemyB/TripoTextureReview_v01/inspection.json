@@ -1,0 +1,70 @@
+{
+  "objects": [
+    {
+      "name": "tripo_node_70d88a21",
+      "verts": 5067,
+      "faces": 5060,
+      "uvs": [
+        "Retopo_Untitled_NewUVMap"
+      ],
+      "materials": [
+        "tripo_mat_70d88a21"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "tripo_image_70d88a21_0",
+      "path": "C:\\Users\\WSX.LAPTOP-5HQ2JJQQ\\Downloads\\tripo_convert_70d88a21-f628-4a3f-935b-347579ef848f\\tripo_convert_70d88a21-f628-4a3f-935b-347579ef848f.fbm\\tripo_image_70d88a21-f628-4a3f-935b-347579ef848f_0_0.jpg",
+      "exists": true,
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_mat_70d88a21",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "ShaderNodeBsdfPrincipled",
+          "image": null
+        },
+        {
+          "name": "Material Output",
+          "type": "ShaderNodeOutputMaterial",
+          "image": null
+        },
+        {
+          "name": "Normal Map",
+          "type": "ShaderNodeNormalMap",
+          "image": null
+        },
+        {
+          "name": "Image Texture",
+          "type": "ShaderNodeTexImage",
+          "image": "tripo_image_70d88a21_0"
+        }
+      ],
+      "links": [
+        [
+          "Principled BSDF",
+          "Material Output",
+          "Surface"
+        ],
+        [
+          "Normal Map",
+          "Principled BSDF",
+          "Normal"
+        ],
+        [
+          "Image Texture",
+          "Principled BSDF",
+          "Base Color"
+        ]
+      ]
+    }
+  ]
+}

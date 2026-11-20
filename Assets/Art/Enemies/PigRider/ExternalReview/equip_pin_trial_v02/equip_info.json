@@ -1,0 +1,10 @@
+{
+  "action": "Equip_RollingPin_Trial",
+  "frames": [
+    1,
+    22
+  ],
+  "fps": 30,
+  "peak_reach_frame": 9,
+  "notes": "Trial arm reach; weapon transfer handled as a separate object in Unity preview."
+}

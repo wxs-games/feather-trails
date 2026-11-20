@@ -1,0 +1,14 @@
+{
+  "L": {
+    "nonmanifold_edges": 0,
+    "unweighted_vertices": 0,
+    "armature": true,
+    "max_finger_movement": 0.06960512026808789
+  },
+  "R": {
+    "nonmanifold_edges": 0,
+    "unweighted_vertices": 0,
+    "armature": true,
+    "max_finger_movement": 0.06963355680718715
+  }
+}

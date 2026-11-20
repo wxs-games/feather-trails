@@ -1,0 +1,32 @@
+{
+  "rig": "Gorilla_Rig_Test",
+  "body": "EnemyC_Gorilla_LowPoly",
+  "props": [
+    {
+      "name": "Vest_Low",
+      "tris": 3000,
+      "bone": "spine",
+      "verts": 2754
+    },
+    {
+      "name": "Belt_Low",
+      "tris": 900,
+      "bone": "root",
+      "verts": 957
+    },
+    {
+      "name": "WristbandA_Low",
+      "tris": 299,
+      "bone": "forearm.R",
+      "verts": 311
+    },
+    {
+      "name": "WristbandB_Low",
+      "tris": 300,
+      "bone": "forearm.L",
+      "verts": 310
+    }
+  ],
+  "fbx": "E:\\desktop\\UnityXiangMu\\Weixin\\Assets\\Art\\Enemies\\EnemyC\\OptimizedGorilla_v04\\EnemyC_Gorilla_Equipment_v04.fbx",
+  "fbx_mb": 1.296
+}

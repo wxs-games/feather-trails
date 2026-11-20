@@ -1,0 +1,23 @@
+E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyA\Charger_v01\create_charger_v01.py:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+TRIS 996
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED E:/desktop/UnityXiangMu/Weixin\Assets/Art/Enemies/EnemyA/Charger_v01\Tex\EnemyA_Charger_albedo.png
+Info: Saved as "EnemyA_Charger_v01.blend"
+
+FBX export starting... 'E:/desktop/UnityXiangMu/Weixin\\Assets/Art/Enemies/EnemyA/Charger_v01\\EnemyA_Charger_v01.fbx'
+(bpy.data.armatures['EnemyA_Charger_Skeleton'], 'POSE')
+export finished in 0.1360 sec.
+EXPORTED E:/desktop/UnityXiangMu/Weixin\Assets/Art/Enemies/EnemyA/Charger_v01\EnemyA_Charger_v01.fbx
+E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyA\Charger_v01\create_charger_v01.py:366: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  fm.use_nodes = True
+00:02.625  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyA\Charger_v01\_qa\front_idle.png'
+00:03.844  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyA\Charger_v01\_qa\three_quarter.png'
+00:04.610  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyA\Charger_v01\_qa\side.png'
+00:05.344  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyA\Charger_v01\_qa\move_06.png'
+00:06.032  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyA\Charger_v01\_qa\hurt_03.png'
+00:06.610  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyA\Charger_v01\_qa\die_12.png'
+DONE E:/desktop/UnityXiangMu/Weixin\Assets/Art/Enemies/EnemyA/Charger_v01
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

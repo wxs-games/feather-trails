@@ -1,0 +1,12 @@
+if(!UnityEditor.EditorApplication.isPlaying)throw new System.Exception("Play mode required");
+var a=UnityEngine.Object.FindFirstObjectByType<UnityEngine.Animator>();var skin=a.GetComponentInChildren<UnityEngine.SkinnedMeshRenderer>();var root=a.transform;bool startedWalk=false,endedWalk=false,startedCharge=false;UnityEngine.Vector3 w0=UnityEngine.Vector3.zero,w1=UnityEngine.Vector3.zero,c0=UnityEngine.Vector3.zero;var started=UnityEditor.EditorApplication.timeSinceStartup;var path="Assets/Art/Enemies/PigRider/UnityWalkChargePreview_v01/Evidence/LiveReview/direction_check.txt";UnityEditor.EditorApplication.CallbackFunction tick=null;
+tick=()=>{try{
+ if(!UnityEditor.EditorApplication.isPlaying||a==null){UnityEditor.EditorApplication.update-=tick;return;}
+ var state=a.GetCurrentAnimatorStateInfo(0);
+ if(state.IsName("Walk_InPlace_Trial")&&!startedWalk&&state.normalizedTime<.2f){w0=root.position;startedWalk=true;}
+ if(startedWalk&&state.IsName("Walk_InPlace_Trial")&&state.normalizedTime>1.8f){w1=root.position;endedWalk=true;}
+ if(endedWalk&&state.IsName("Charge_Attack_Trial")&&!startedCharge){c0=skin.bounds.center;startedCharge=true;}
+ if(startedCharge&&state.IsName("Charge_Attack_Trial")&&state.normalizedTime>.8f){var walk=w1-w0;var charge=skin.bounds.center-c0;walk.y=0;charge.y=0;var dot=UnityEngine.Vector3.Dot(walk.normalized,charge.normalized);System.IO.File.WriteAllText(path,"walk="+walk.ToString("F4")+"\ncharge="+charge.ToString("F4")+"\ndirection_dot="+dot.ToString("F4")+"\n");UnityEditor.EditorApplication.update-=tick;}
+ if(UnityEditor.EditorApplication.timeSinceStartup-started>14){System.IO.File.WriteAllText(path,"Incomplete: timed out before all phases");UnityEditor.EditorApplication.update-=tick;}
+}catch(System.Exception ex){System.IO.File.WriteAllText(path,ex.ToString());UnityEditor.EditorApplication.update-=tick;}};
+UnityEditor.EditorApplication.update+=tick;return "Direction comparison scheduled";

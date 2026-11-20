@@ -1,0 +1,25 @@
+{
+  "changed_vertices": 1109,
+  "selected_hem_vertices": 3004,
+  "hem_displacement_before": {
+    "count": 3004,
+    "mean": 0.021350476392378057,
+    "max": 0.20456100957155904
+  },
+  "hem_displacement_after": {
+    "count": 3004,
+    "mean": 8.104728579246342e-05,
+    "max": 0.02410619833336171
+  },
+  "foot_displacement_before": {
+    "count": 299,
+    "mean": 0.1885567166971901,
+    "max": 0.23796323363459612
+  },
+  "foot_displacement_after": {
+    "count": 299,
+    "mean": 0.1885567166971901,
+    "max": 0.23796323363459612
+  },
+  "rest_max_shift": 5.963374150388733e-08
+}

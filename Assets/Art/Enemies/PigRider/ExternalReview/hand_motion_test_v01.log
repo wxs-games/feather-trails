@@ -1,0 +1,43 @@
+00:00.594  blend            | Read blend: "E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\wrist_original_repaired_v01\Pig_Wrist_Original_Repaired_v01.blend"
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+信息: 已另存为 "Pig_Hand_Motion_Test_v01.blend"
+VALIDATION {"source": "wrist_original_repaired_v01/Pig_Wrist_Original_Repaired_v01.blend", "action": "TEST_Open_Grip_Release_30fps", "fps": 30, "frame_range": [1, 61], "triangles": 6904, "bones": 19, "sampled_wrist_edges": 1281, "worst_wrist_edge_ratio": 1.8423593708724895, "frames_with_wrist_edges_over_2": [], "worst_bar_penetration_m": 0.07635094970464706, "limitations": ["Nearest-surface signed vertex test assumes outward handlebar normals; not an exact triangle intersection test.", "Wrist edge ratios measure stretching, not visual quality or complete self-collision.", "Finger bones are single segments; current fused finger surface cannot form an anatomical closed grip.", "Offline Blender test only; not imported into Unity."]}
+00:03.313  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0000.png'
+00:05.532  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0001.png'
+00:07.688  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0002.png'
+00:09.813  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0003.png'
+00:11.938  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0004.png'
+00:14.079  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0005.png'
+00:16.235  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0006.png'
+00:18.438  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0007.png'
+00:20.610  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0008.png'
+00:22.704  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0009.png'
+00:24.829  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0010.png'
+00:26.954  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0011.png'
+00:29.063  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0012.png'
+00:31.282  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0013.png'
+00:33.547  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0014.png'
+00:35.938  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0015.png'
+00:38.188  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0016.png'
+00:40.391  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0017.png'
+00:42.579  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0018.png'
+00:44.750  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0019.png'
+00:46.891  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0020.png'
+00:49.016  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0021.png'
+00:51.282  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0022.png'
+00:53.485  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0023.png'
+00:55.672  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0024.png'
+00:57.813  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0025.png'
+01:00.094  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0026.png'
+01:02.266  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0027.png'
+01:04.469  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0028.png'
+01:06.688  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0029.png'
+01:08.860  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\frames\0030.png'
+DONE E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\hand_motion_test_v01\Pig_Hand_Motion_Test_v01.blend
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

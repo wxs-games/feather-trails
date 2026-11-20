@@ -1,0 +1,13 @@
+{
+  "wrist_connectors": [
+    "Wrist_Connector_L",
+    "Wrist_Connector_R"
+  ],
+  "skin_color_rgb": [
+    0.8,
+    0.569,
+    0.482
+  ],
+  "color_basis": "median sampled from baked original hand UV",
+  "note": "Overlapping connector geometry, not welded; static pose visual test only."
+}

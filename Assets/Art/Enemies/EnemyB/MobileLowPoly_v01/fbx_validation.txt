@@ -1,0 +1,2 @@
+source meshes=54 triangles=18860 boundary_edges=0 other_nonmanifold_edges=0 materials=15 armatures=0
+mobile meshes=54 triangles=8844 boundary_edges=0 other_nonmanifold_edges=0 materials=15 armatures=0

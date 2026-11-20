@@ -1,0 +1,9 @@
+{
+  "bone_count": 19,
+  "finger_bones": 6,
+  "hand_bones": 2,
+  "unweighted_vertices": 0,
+  "pose": "static",
+  "finger_curl_radians": -0.45,
+  "limits": "Low-poly fingers are not individually segmented; visual contact does not prove collision-free animated grip."
+}

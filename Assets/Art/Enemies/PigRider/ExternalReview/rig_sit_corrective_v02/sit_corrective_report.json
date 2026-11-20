@@ -1,0 +1,17 @@
+{
+  "corrected_vertices": 777,
+  "coat_displacement_before": {
+    "mean": 0.057744288434469174,
+    "max": 0.32337249480399016,
+    "count": 777
+  },
+  "coat_displacement_after": {
+    "mean": 0.047977659636115486,
+    "max": 0.3143639171421432,
+    "count": 777
+  },
+  "driver_rest": 0.0,
+  "driver_sitting": 1.0,
+  "bones": 11,
+  "triangles": 6904
+}

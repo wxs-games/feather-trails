@@ -1,0 +1,4 @@
+mesh_objects=64
+base_triangles=22514
+rig=none
+animation=none

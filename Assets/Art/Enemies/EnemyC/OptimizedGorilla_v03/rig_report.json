@@ -1,0 +1,179 @@
+{
+ "mesh_candidates": [
+  {
+   "name": "mesh_uv.obj",
+   "tris": 199748,
+   "materials": [
+    "defaultMat"
+   ]
+  },
+  {
+   "name": "EnemyC_Gorilla_LowPoly",
+   "tris": 7800,
+   "materials": [
+    "EnemyC_Gorilla_Baked_v03"
+   ]
+  }
+ ],
+ "strays_removed": [
+  "mesh_uv.obj"
+ ],
+ "mesh": {
+  "name": "EnemyC_Gorilla_LowPoly",
+  "tris": 7800,
+  "verts": 3822,
+  "min": [
+   -0.5458,
+   -0.2009,
+   -0.0032
+  ],
+  "max": [
+   0.5464,
+   0.2007,
+   1.0051
+  ],
+  "dims": [
+   1.0922,
+   0.4015,
+   1.0082
+  ],
+  "uv_layers": [
+   "UVMap"
+  ],
+  "materials": [
+   "EnemyC_Gorilla_Baked_v03"
+  ]
+ },
+ "fit": {
+  "scale": 1.0841,
+  "delta": [
+   0.3852,
+   -0.1356,
+   0.3221
+  ],
+  "rig_min": [
+   -0.5092,
+   -0.0489,
+   -0.0032
+  ],
+  "rig_max": [
+   0.5099,
+   0.0487,
+   1.0051
+  ],
+  "mesh_min": [
+   -0.5458,
+   -0.2009,
+   -0.0032
+  ],
+  "mesh_max": [
+   0.5464,
+   0.2007,
+   1.0051
+  ]
+ },
+ "bind_auto": {
+  "ok": true,
+  "error": null,
+  "vgroups": 15,
+  "unweighted": 6,
+  "total": 3822,
+  "coverage": 0.9984,
+  "max_influences": 14
+ },
+ "weight_smooth": {
+  "repeat": 4,
+  "factor": 0.5,
+  "groups_after": 15
+ },
+ "bind_final": {
+  "vgroups": 15,
+  "unweighted": 6,
+  "total": 3822,
+  "coverage": 0.9984,
+  "max_influences": 4
+ },
+ "poses": {
+  "pose_A_soft": {
+   "upper_arm.R": [
+    0,
+    -0.35,
+    0
+   ],
+   "forearm.R": [
+    -0.25,
+    0,
+    0
+   ],
+   "thigh.L": [
+    0.18,
+    0,
+    0
+   ]
+  },
+  "pose_B_hard": {
+   "upper_arm.R": [
+    0,
+    -0.9,
+    0
+   ],
+   "forearm.R": [
+    -0.7,
+    0,
+    0
+   ],
+   "thigh.L": [
+    0.35,
+    0,
+    0
+   ]
+  },
+  "pose_C_throw": {
+   "upper_arm.R": [
+    0.2,
+    -1.25,
+    0
+   ],
+   "forearm.R": [
+    -0.9,
+    0,
+    0
+   ],
+   "upper_arm.L": [
+    0,
+    0.35,
+    0
+   ],
+   "spine": [
+    0,
+    0,
+    0.18
+   ],
+   "head": [
+    0,
+    0,
+    -0.2
+   ]
+  }
+ },
+ "textures": [
+  "gorilla_diffuse_2048.png",
+  "gorilla_normal_2048.png"
+ ],
+ "saved_blend": "E:\\desktop\\UnityXiangMu\\Weixin\\Assets\\Art\\Enemies\\EnemyC\\OptimizedGorilla_v03\\EnemyC_Gorilla_Optimized_v03.blend",
+ "export_fbx": {
+  "ok": true,
+  "error": null,
+  "path": "E:\\desktop\\UnityXiangMu\\Weixin\\Assets\\Art\\Enemies\\EnemyC\\OptimizedGorilla_v03\\EnemyC_Gorilla_Optimized_v03.fbx",
+  "size_mb": 0.42
+ },
+ "dir_files": [
+  "EnemyC_Gorilla_Optimized_v03.blend",
+  "EnemyC_Gorilla_Optimized_v03.blend1",
+  "EnemyC_Gorilla_Optimized_v03.fbx",
+  "_qa",
+  "gorilla_diffuse_2048.png",
+  "gorilla_normal_2048.png",
+  "rig_report.json"
+ ]
+}

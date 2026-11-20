@@ -1,0 +1,16 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();UnityEngine.GameObject assembly=null;UnityEngine.Camera camera=null;
+foreach(var o in scene.GetRootGameObjects()){if(o.name=="PigRider_Preview_Assembly")assembly=o;if(o.GetComponent<UnityEngine.Camera>()!=null)camera=o.GetComponent<UnityEngine.Camera>();}
+var animator=assembly.GetComponentInChildren<UnityEngine.Animator>();animator.speed=0;
+camera.transform.position=UnityEngine.Vector3.up+new UnityEngine.Vector3(0,4.5f,-4.5f/UnityEngine.Mathf.Tan(55*UnityEngine.Mathf.Deg2Rad));camera.transform.rotation=UnityEngine.Quaternion.Euler(55,0,0);
+int index=0,phase=0;var times=new float[60];for(int i=0;i<60;i++)times[i]=.999f*i/59f;var outdir="Assets/Art/Enemies/PigRider/UnityDismountPreview_v05/Continuous_v01";System.IO.Directory.CreateDirectory(outdir);UnityEditor.EditorApplication.CallbackFunction tick=null;
+tick=()=>{try{
+ if(phase==0){animator.Play("Dismount_Straight_Trial",0,times[index]);animator.Update(0);UnityEditor.EditorApplication.QueuePlayerLoopUpdate();phase=1;return;}
+ if(phase==1){UnityEditor.EditorApplication.QueuePlayerLoopUpdate();phase=2;return;}
+ var rt=new UnityEngine.RenderTexture(540,960,24);var old=UnityEngine.RenderTexture.active;camera.targetTexture=rt;camera.Render();UnityEngine.RenderTexture.active=rt;var image=new UnityEngine.Texture2D(540,960,UnityEngine.TextureFormat.RGB24,false);image.ReadPixels(new UnityEngine.Rect(0,0,540,960),0,0);image.Apply();System.IO.File.WriteAllBytes(outdir+"/frame_"+index+".png",image.EncodeToPNG());camera.targetTexture=null;UnityEngine.RenderTexture.active=old;rt.Release();UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(image);index++;phase=0;
+ if(index==times.Length){UnityEditor.EditorApplication.update-=tick;System.IO.File.WriteAllText(outdir+"/capture_done.json","{\"frames\":60}");UnityEditor.AssetDatabase.Refresh();}
+}catch(System.Exception ex){UnityEditor.EditorApplication.update-=tick;UnityEngine.Debug.LogException(ex);}};
+UnityEditor.EditorApplication.update+=tick;return "capture scheduled";
+
+
+
+

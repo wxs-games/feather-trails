@@ -1,0 +1,7 @@
+Ride_Grip_Hold normalized=0.151 rider=(0.0000, 0.0000, 0.0000) weapon=False hand=(-0.3100, 1.5800, -0.2050)
+Dismount_Early_Arms_Trial normalized=0.152 rider=(0.0000, 0.0000, 0.0000) weapon=False hand=(-0.3100, 1.6208, -0.1976)
+Walk_InPlace_Trial normalized=0.151 rider=(0.0000, 0.0000, -0.0966) weapon=True hand=(-1.3325, 0.8086, 0.6490)
+Charge_Attack_Trial normalized=0.150 rider=(0.0000, 0.0000, -1.3021) weapon=True hand=(-1.4548, 1.1932, -0.9038)
+walk_distance=1.2978 walk_end_seen=True
+charge_center_distance=1.2290 charge_end_seen=True
+all_states=True,True,True,True

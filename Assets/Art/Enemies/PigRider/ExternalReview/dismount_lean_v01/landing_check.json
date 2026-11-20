@@ -1,0 +1,5 @@
+{
+  "added_local_spine_angle_radians": 0.16,
+  "whole_mesh_min_z": -1.3906000617680547e-07,
+  "limitations": "Whole-mesh minimum only; contact and Unity appearance require verification."
+}

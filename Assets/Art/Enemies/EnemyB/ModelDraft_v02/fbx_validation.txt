@@ -1,0 +1,4 @@
+reimport_meshes=39
+reimport_triangles=15204
+materials=Black Leather, Buffalo Charcoal, Buttons, Ear Inner, Eyes Brown, Eyes White, Horn Ivory, Mouth, Muzzle, Pupil, Suit Blue, White Shirt
+armatures=0

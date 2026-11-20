@@ -1,0 +1,29 @@
+{
+  "best": {
+    "height": 1.0,
+    "lateral": 0.0,
+    "crossings": 0,
+    "frames": {
+      "22": 0,
+      "25": 0,
+      "30": 0,
+      "35": 0,
+      "40": 0,
+      "45": 0
+    }
+  },
+  "baseline": {
+    "height": 0.0,
+    "lateral": 0.0,
+    "crossings": 2326,
+    "frames": {
+      "22": 762,
+      "25": 621,
+      "30": 668,
+      "35": 257,
+      "40": 18,
+      "45": 0
+    }
+  },
+  "limitations": "Surface overlap counts sampled at six frames; includes intentional sitting contact; top-down appearance still requires visual verification."
+}

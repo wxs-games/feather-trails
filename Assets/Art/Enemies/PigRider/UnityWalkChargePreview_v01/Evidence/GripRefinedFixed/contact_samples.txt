@@ -1,0 +1,5 @@
+time=0.295 parent=spine target_distance=0.0189
+time=0.390 parent=spine target_distance=0.0412
+time=0.486 parent=hand.R target_distance=0.0153
+time=0.581 parent=hand.R target_distance=0.0000
+time=0.676 parent=hand.R target_distance=0.0000

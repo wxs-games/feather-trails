@@ -1,0 +1,6 @@
+part_pairs=54
+low_triangles=8844
+materials=15
+normal_map=1024x1024 tangent
+source_triangles=18860
+rig=none

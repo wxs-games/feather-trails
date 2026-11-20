@@ -1,0 +1,13 @@
+00:00.750  blend            | Read blend: "E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\wrist_original_repaired_v01\Pig_Wrist_Original_Repaired_v01.blend"
+00:03.500  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_repair_v03\open.png'
+00:06.062  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_repair_v03\grip.png'
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+信息: 已另存为 "Pig_Grip_Repair_Work.blend"
+REPAIR_SAVED
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

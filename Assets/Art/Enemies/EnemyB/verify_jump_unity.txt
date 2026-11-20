@@ -1,0 +1,11 @@
+var path="Assets/Art/Enemies/EnemyB/JumpAnimationTrial_v03/Buffalo_Jump_Trial_Export_v02.fbx";
+var asset=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(path);UnityEngine.AnimationClip clip=null;
+foreach(var a in UnityEditor.AssetDatabase.LoadAllAssetsAtPath(path)){var c=a as UnityEngine.AnimationClip;if(c!=null&&!c.name.StartsWith("__preview__"))clip=c;}
+if(asset==null||clip==null)throw new System.Exception("Missing model or clip");
+var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();
+var obj=(UnityEngine.GameObject)UnityEngine.Object.Instantiate(asset);UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(obj,scene);
+try{
+ UnityEngine.Transform root=null;foreach(var t in obj.GetComponentsInChildren<UnityEngine.Transform>(true))if(t.name=="root")root=t;if(root==null)throw new System.Exception("Root bone missing");
+ var report=new System.Text.StringBuilder();foreach(float t in new[]{0f,.633f,.967f,1.333f,1.6f}){clip.SampleAnimation(obj,t);report.AppendLine("time="+t.ToString("F3")+" root_local="+root.localPosition.ToString("F4")+" root_world="+root.position.ToString("F4"));}
+ System.IO.File.WriteAllText("Assets/Art/Enemies/EnemyB/JumpAnimationTrial_v03/unity_animation_samples.txt",report.ToString());return "clip="+clip.name+" len="+clip.length+"\n"+report.ToString();
+}finally{UnityEngine.Object.DestroyImmediate(obj);UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);}

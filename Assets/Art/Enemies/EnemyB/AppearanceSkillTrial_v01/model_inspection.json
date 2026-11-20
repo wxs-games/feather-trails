@@ -1,0 +1,2113 @@
+{
+  "file": "E:\\desktop\\UnityXiangMu\\Weixin\\Assets\\Art\\Enemies\\EnemyB\\JumpAnimationTrial_v09\\Buffalo_Jump_Trial_v09.blend",
+  "objects": [
+    {
+      "name": "Jacket",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 276,
+      "materials": [
+        "Suit navy blue"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        1.4600000381469727,
+        0.8399999737739563,
+        1.1800000667572021
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Trousers",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 156,
+      "materials": [
+        "Suit navy blue"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        1.2799999713897705,
+        0.7599999904632568,
+        0.6800000071525574
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "root"
+      ]
+    },
+    {
+      "name": "L trouser leg",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 124,
+      "materials": [
+        "Suit navy blue"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.6100000143051147,
+        0.6399999856948853,
+        0.5799999833106995
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "thigh.L",
+        "shin.L"
+      ]
+    },
+    {
+      "name": "Leather shoe",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Black leather"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.5421023368835449,
+        0.8000000715255737,
+        0.28999999165534973
+      ],
+      "location": [
+        -0.3499999940395355,
+        -0.15000000596046448,
+        0.14000000059604645
+      ],
+      "world_position": [
+        -0.3499999940395355,
+        -0.15000000596046448,
+        0.14000000059604645
+      ],
+      "vertex_groups": [
+        "foot.L"
+      ]
+    },
+    {
+      "name": "Shoe sole",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Black leather"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.5516128540039062,
+        0.8200000524520874,
+        0.10999999940395355
+      ],
+      "location": [
+        -0.3499999940395355,
+        -0.15000000596046448,
+        0.06499999761581421
+      ],
+      "world_position": [
+        -0.3499999940395355,
+        -0.15000000596046448,
+        0.06499999761581421
+      ],
+      "vertex_groups": [
+        "foot.L"
+      ]
+    },
+    {
+      "name": "L suit sleeve",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 156,
+      "materials": [
+        "Suit navy blue"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.7099999189376831,
+        0.5499999523162842,
+        0.7899999618530273
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "arm.L"
+      ]
+    },
+    {
+      "name": "White cuff",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "White shirt"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.3804226517677307,
+        0.4399999976158142,
+        0.21000003814697266
+      ],
+      "location": [
+        -0.9100000262260437,
+        -0.054999999701976776,
+        1.0449999570846558
+      ],
+      "world_position": [
+        -0.9100000262260437,
+        -0.054999999701976776,
+        1.0449999570846558
+      ],
+      "vertex_groups": [
+        "arm.L"
+      ]
+    },
+    {
+      "name": "Closed hand",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.3804226517677307,
+        0.3999999761581421,
+        0.3400000333786011
+      ],
+      "location": [
+        -0.9200000166893005,
+        -0.07999999821186066,
+        0.9200000166893005
+      ],
+      "world_position": [
+        -0.9200000166893005,
+        -0.07999999821186066,
+        0.9200000166893005
+      ],
+      "vertex_groups": [
+        "arm.L"
+      ]
+    },
+    {
+      "name": "Knuckle",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.12363731861114502,
+        0.0899999737739563,
+        0.12999999523162842
+      ],
+      "location": [
+        -0.8199999928474426,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "world_position": [
+        -0.8199999928474426,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "vertex_groups": [
+        "arm.L"
+      ]
+    },
+    {
+      "name": "Knuckle.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.12363731861114502,
+        0.0899999737739563,
+        0.12999999523162842
+      ],
+      "location": [
+        -0.9200000166893005,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "world_position": [
+        -0.9200000166893005,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "vertex_groups": [
+        "arm.L"
+      ]
+    },
+    {
+      "name": "Knuckle.002",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.12363731861114502,
+        0.0899999737739563,
+        0.12999999523162842
+      ],
+      "location": [
+        -1.0199999809265137,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "world_position": [
+        -1.0199999809265137,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "vertex_groups": [
+        "arm.L"
+      ]
+    },
+    {
+      "name": "R trouser leg",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 124,
+      "materials": [
+        "Suit navy blue"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.6100000143051147,
+        0.6399999856948853,
+        0.5799999833106995
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "thigh.R",
+        "shin.R"
+      ]
+    },
+    {
+      "name": "Leather shoe.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Black leather"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.5421023368835449,
+        0.8000000715255737,
+        0.28999999165534973
+      ],
+      "location": [
+        0.3499999940395355,
+        -0.15000000596046448,
+        0.14000000059604645
+      ],
+      "world_position": [
+        0.3499999940395355,
+        -0.15000000596046448,
+        0.14000000059604645
+      ],
+      "vertex_groups": [
+        "foot.R"
+      ]
+    },
+    {
+      "name": "Shoe sole.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Black leather"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.5516128540039062,
+        0.8200000524520874,
+        0.10999999940395355
+      ],
+      "location": [
+        0.3499999940395355,
+        -0.15000000596046448,
+        0.06499999761581421
+      ],
+      "world_position": [
+        0.3499999940395355,
+        -0.15000000596046448,
+        0.06499999761581421
+      ],
+      "vertex_groups": [
+        "foot.R"
+      ]
+    },
+    {
+      "name": "R suit sleeve",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 156,
+      "materials": [
+        "Suit navy blue"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.7099999189376831,
+        0.5499999523162842,
+        0.7899999618530273
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "arm.R"
+      ]
+    },
+    {
+      "name": "White cuff.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "White shirt"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.3804226517677307,
+        0.4399999976158142,
+        0.21000003814697266
+      ],
+      "location": [
+        0.9100000262260437,
+        -0.054999999701976776,
+        1.0449999570846558
+      ],
+      "world_position": [
+        0.9100000262260437,
+        -0.054999999701976776,
+        1.0449999570846558
+      ],
+      "vertex_groups": [
+        "arm.R"
+      ]
+    },
+    {
+      "name": "Closed hand.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.3804226517677307,
+        0.3999999761581421,
+        0.3400000333786011
+      ],
+      "location": [
+        0.9200000166893005,
+        -0.07999999821186066,
+        0.9200000166893005
+      ],
+      "world_position": [
+        0.9200000166893005,
+        -0.07999999821186066,
+        0.9200000166893005
+      ],
+      "vertex_groups": [
+        "arm.R"
+      ]
+    },
+    {
+      "name": "Knuckle.003",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.12363731861114502,
+        0.0899999737739563,
+        0.12999999523162842
+      ],
+      "location": [
+        0.8199999928474426,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "world_position": [
+        0.8199999928474426,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "vertex_groups": [
+        "arm.R"
+      ]
+    },
+    {
+      "name": "Knuckle.004",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.12363731861114502,
+        0.0899999737739563,
+        0.12999999523162842
+      ],
+      "location": [
+        0.9200000166893005,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "world_position": [
+        0.9200000166893005,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "vertex_groups": [
+        "arm.R"
+      ]
+    },
+    {
+      "name": "Knuckle.005",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.12363731861114502,
+        0.0899999737739563,
+        0.12999999523162842
+      ],
+      "location": [
+        1.0199999809265137,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "world_position": [
+        1.0199999809265137,
+        -0.2370000034570694,
+        0.9399999976158142
+      ],
+      "vertex_groups": [
+        "arm.R"
+      ]
+    },
+    {
+      "name": "Unified buffalo head",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 1990,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        1.4952943325042725,
+        1.1345446109771729,
+        1.149658203125
+      ],
+      "location": [
+        0.0,
+        0.0,
+        2.4700000286102295
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        2.4700000286102295
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Outer ear",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.570634126663208,
+        0.30000004172325134,
+        0.3400001525878906
+      ],
+      "location": [
+        -0.7599999904632568,
+        0.019999999552965164,
+        2.5299999713897705
+      ],
+      "world_position": [
+        -0.7599999904632568,
+        0.019999999552965164,
+        2.5299999713897705
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Inner ear",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Inner ears"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.3804227113723755,
+        0.06000000983476639,
+        0.19999980926513672
+      ],
+      "location": [
+        -0.800000011920929,
+        -0.11500000208616257,
+        2.5399999618530273
+      ],
+      "world_position": [
+        -0.800000011920929,
+        -0.11500000208616257,
+        2.5399999618530273
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "L horn",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 336,
+      "materials": [
+        "Horn ivory"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        1.107628583908081,
+        0.4640977382659912,
+        0.8124926090240479
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Eye",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 140,
+      "materials": [
+        "Eyes cream"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.263230562210083,
+        0.1499999761581421,
+        0.25
+      ],
+      "location": [
+        -0.3199999928474426,
+        -0.40700000524520874,
+        2.640000104904175
+      ],
+      "world_position": [
+        -0.3199999928474426,
+        -0.40700000524520874,
+        2.640000104904175
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Iris",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 120,
+      "materials": [
+        "Iris brown"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.14999999105930328,
+        0.06400001049041748,
+        0.15799999237060547
+      ],
+      "location": [
+        -0.3199999928474426,
+        -0.47200000286102295,
+        2.630000114440918
+      ],
+      "world_position": [
+        -0.3199999928474426,
+        -0.47200000286102295,
+        2.630000114440918
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Pupil",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.07228028774261475,
+        0.03999999165534973,
+        0.10400009155273438
+      ],
+      "location": [
+        -0.3199999928474426,
+        -0.49900001287460327,
+        2.630000114440918
+      ],
+      "world_position": [
+        -0.3199999928474426,
+        -0.49900001287460327,
+        2.630000114440918
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Eye glint",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Eyes cream"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.03423804044723511,
+        0.019999980926513672,
+        0.039999961853027344
+      ],
+      "location": [
+        -0.30000001192092896,
+        -0.5170000195503235,
+        2.6700000762939453
+      ],
+      "world_position": [
+        -0.30000001192092896,
+        -0.5170000195503235,
+        2.6700000762939453
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Angry brow",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Hair"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.38042259216308594,
+        0.12999999523162842,
+        0.09000039100646973
+      ],
+      "location": [
+        -0.3199999928474426,
+        -0.46000000834465027,
+        2.7699999809265137
+      ],
+      "world_position": [
+        -0.3199999928474426,
+        -0.46000000834465027,
+        2.7699999809265137
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Nostril",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.14265847206115723,
+        0.04999995231628418,
+        0.15599966049194336
+      ],
+      "location": [
+        -0.20000000298023224,
+        -0.7369999885559082,
+        2.430000066757202
+      ],
+      "world_position": [
+        -0.20000000298023224,
+        -0.7369999885559082,
+        2.430000066757202
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Outer ear.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Water buffalo hide"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.5706341862678528,
+        0.30000004172325134,
+        0.3400001525878906
+      ],
+      "location": [
+        0.7599999904632568,
+        0.019999999552965164,
+        2.5299999713897705
+      ],
+      "world_position": [
+        0.7599999904632568,
+        0.019999999552965164,
+        2.5299999713897705
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Inner ear.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Inner ears"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.3804227113723755,
+        0.06000000983476639,
+        0.19999980926513672
+      ],
+      "location": [
+        0.800000011920929,
+        -0.11500000208616257,
+        2.5399999618530273
+      ],
+      "world_position": [
+        0.800000011920929,
+        -0.11500000208616257,
+        2.5399999618530273
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "R horn",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 336,
+      "materials": [
+        "Horn ivory"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        1.107628583908081,
+        0.4640977382659912,
+        0.8124926090240479
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Eye.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 140,
+      "materials": [
+        "Eyes cream"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.263230562210083,
+        0.1499999761581421,
+        0.25
+      ],
+      "location": [
+        0.3199999928474426,
+        -0.40700000524520874,
+        2.640000104904175
+      ],
+      "world_position": [
+        0.3199999928474426,
+        -0.40700000524520874,
+        2.640000104904175
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Iris.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 120,
+      "materials": [
+        "Iris brown"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.14999999105930328,
+        0.06400001049041748,
+        0.15799999237060547
+      ],
+      "location": [
+        0.3199999928474426,
+        -0.47200000286102295,
+        2.630000114440918
+      ],
+      "world_position": [
+        0.3199999928474426,
+        -0.47200000286102295,
+        2.630000114440918
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Pupil.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.07228028774261475,
+        0.03999999165534973,
+        0.10400009155273438
+      ],
+      "location": [
+        0.3199999928474426,
+        -0.49900001287460327,
+        2.630000114440918
+      ],
+      "world_position": [
+        0.3199999928474426,
+        -0.49900001287460327,
+        2.630000114440918
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Eye glint.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Eyes cream"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.03423804044723511,
+        0.019999980926513672,
+        0.039999961853027344
+      ],
+      "location": [
+        0.30000001192092896,
+        -0.5170000195503235,
+        2.6700000762939453
+      ],
+      "world_position": [
+        0.30000001192092896,
+        -0.5170000195503235,
+        2.6700000762939453
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Angry brow.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Hair"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.38042259216308594,
+        0.12999999523162842,
+        0.09000039100646973
+      ],
+      "location": [
+        0.3199999928474426,
+        -0.46000000834465027,
+        2.7699999809265137
+      ],
+      "world_position": [
+        0.3199999928474426,
+        -0.46000000834465027,
+        2.7699999809265137
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Nostril.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.14265847206115723,
+        0.04999995231628418,
+        0.15599966049194336
+      ],
+      "location": [
+        0.20000000298023224,
+        -0.7369999885559082,
+        2.430000066757202
+      ],
+      "world_position": [
+        0.20000000298023224,
+        -0.7369999885559082,
+        2.430000066757202
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Nose front",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 280,
+      "materials": [
+        "Muzzle charcoal"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.8200002908706665,
+        0.25999999046325684,
+        0.3600001335144043
+      ],
+      "location": [
+        0.0,
+        -0.6100000143051147,
+        2.4100000858306885
+      ],
+      "world_position": [
+        0.0,
+        -0.6100000143051147,
+        2.4100000858306885
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Curved smile",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 6,
+      "materials": [
+        "Mouth"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.55246901512146,
+        0.04585063457489014,
+        0.16179275512695312
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.12999999523162842
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.12999999523162842
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Smile teeth",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 4,
+      "materials": [
+        "Teeth"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.3710896372795105,
+        0.03649449348449707,
+        0.05883312225341797
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.12999999523162842
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.12999999523162842
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Tongue",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 2,
+      "materials": [
+        "Tongue"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.22959724068641663,
+        0.020927369594573975,
+        0.03000020980834961
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.12999999523162842
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.12999999523162842
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Hair cap",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 120,
+      "materials": [
+        "Hair"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        1.0399999618530273,
+        0.6800000071525574,
+        0.3000001907348633
+      ],
+      "location": [
+        0.0,
+        0.029999999329447746,
+        2.9700000286102295
+      ],
+      "world_position": [
+        0.0,
+        0.029999999329447746,
+        2.9700000286102295
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Swept hair",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Hair"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.45650720596313477,
+        0.30000004172325134,
+        0.18000030517578125
+      ],
+      "location": [
+        -0.1899999976158142,
+        -0.23000000417232513,
+        3.0
+      ],
+      "world_position": [
+        -0.1899999976158142,
+        -0.23000000417232513,
+        3.0
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Swept hair.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Hair"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.45650720596313477,
+        0.30000004172325134,
+        0.18000030517578125
+      ],
+      "location": [
+        0.1899999976158142,
+        -0.23000000417232513,
+        3.0
+      ],
+      "world_position": [
+        0.1899999976158142,
+        -0.23000000417232513,
+        3.0
+      ],
+      "vertex_groups": [
+        "head"
+      ]
+    },
+    {
+      "name": "Shirt front",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 32,
+      "materials": [
+        "White shirt"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.48024553060531616,
+        0.1751404106616974,
+        0.6709073781967163
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Jacket front panel",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 80,
+      "materials": [
+        "Suit navy blue"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.5111174583435059,
+        0.2774890959262848,
+        0.7809557914733887
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Suit lapel",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 80,
+      "materials": [
+        "Suit lapel"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.41788947582244873,
+        0.21152010560035706,
+        0.6381478309631348
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Shirt collar",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 32,
+      "materials": [
+        "White shirt"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.25314438343048096,
+        0.12195330858230591,
+        0.22859704494476318
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Pocket flap",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 32,
+      "materials": [
+        "Suit lapel"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.2597663700580597,
+        0.1280806064605713,
+        0.089851975440979
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Coat button",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.04755282402038574,
+        0.03600001335144043,
+        0.04999995231628418
+      ],
+      "location": [
+        -0.10999999940395355,
+        -0.42968568205833435,
+        1.2000000476837158
+      ],
+      "world_position": [
+        -0.10999999940395355,
+        -0.42968568205833435,
+        1.2000000476837158
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Jacket front panel.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 80,
+      "materials": [
+        "Suit navy blue"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.5090799331665039,
+        0.2764124870300293,
+        0.7785824537277222
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Suit lapel.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 80,
+      "materials": [
+        "Suit lapel"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.4194032847881317,
+        0.214321106672287,
+        0.6397274732589722
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Shirt collar.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 32,
+      "materials": [
+        "White shirt"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.2537529468536377,
+        0.12366756796836853,
+        0.22992920875549316
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Pocket flap.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 32,
+      "materials": [
+        "Suit lapel"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.2606329619884491,
+        0.1284365952014923,
+        0.08987271785736084
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Coat button.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.04755283147096634,
+        0.03600001335144043,
+        0.04999995231628418
+      ],
+      "location": [
+        0.10999999940395355,
+        -0.4296945035457611,
+        1.2000000476837158
+      ],
+      "world_position": [
+        0.10999999940395355,
+        -0.4296945035457611,
+        1.2000000476837158
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Shirt button",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.028531698510050774,
+        0.02399998903274536,
+        0.029999971389770508
+      ],
+      "location": [
+        0.0,
+        -0.4310968518257141,
+        1.3799999952316284
+      ],
+      "world_position": [
+        0.0,
+        -0.4310968518257141,
+        1.3799999952316284
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Shirt button.001",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.028531698510050774,
+        0.02399998903274536,
+        0.029999971389770508
+      ],
+      "location": [
+        0.0,
+        -0.4095357060432434,
+        1.5800000429153442
+      ],
+      "world_position": [
+        0.0,
+        -0.4095357060432434,
+        1.5800000429153442
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "Shirt button.002",
+      "type": "MESH",
+      "parent": "BuffaloJump_Trial_Rig",
+      "triangles": 100,
+      "materials": [
+        "Nostrils and pupils"
+      ],
+      "modifiers": [
+        "ARMATURE"
+      ],
+      "dimensions": [
+        0.028531698510050774,
+        0.02399998903274536,
+        0.029999971389770508
+      ],
+      "location": [
+        0.0,
+        -0.3740001320838928,
+        1.7799999713897705
+      ],
+      "world_position": [
+        0.0,
+        -0.3740001320838928,
+        1.7799999713897705
+      ],
+      "vertex_groups": [
+        "torso"
+      ]
+    },
+    {
+      "name": "BuffaloJump_Trial_Rig",
+      "type": "ARMATURE",
+      "parent": null,
+      "triangles": null,
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        1.7999999523162842,
+        1.25,
+        2.799999713897705
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": []
+    },
+    {
+      "name": "Preview Ground (not exported)",
+      "type": "MESH",
+      "parent": null,
+      "triangles": 2,
+      "materials": [
+        "Preview Grass"
+      ],
+      "modifiers": [],
+      "dimensions": [
+        200.0,
+        200.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.014999999664723873
+      ],
+      "world_position": [
+        0.0,
+        0.0,
+        -0.014999999664723873
+      ],
+      "vertex_groups": []
+    },
+    {
+      "name": "Preview Light (not exported)",
+      "type": "LIGHT",
+      "parent": null,
+      "triangles": null,
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        4.0,
+        -6.0,
+        8.0
+      ],
+      "world_position": [
+        4.0,
+        -6.0,
+        8.0
+      ],
+      "vertex_groups": []
+    },
+    {
+      "name": "TopDown Preview Camera (not exported)",
+      "type": "CAMERA",
+      "parent": null,
+      "triangles": null,
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -6.599999904632568,
+        8.5
+      ],
+      "world_position": [
+        0.0,
+        -6.599999904632568,
+        8.5
+      ],
+      "vertex_groups": []
+    }
+  ],
+  "materials": [
+    {
+      "name": "Black leather",
+      "color": [
+        0.017999999225139618,
+        0.019999999552965164,
+        0.02500000037252903,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Eyes cream",
+      "color": [
+        0.9100000262260437,
+        0.8899999856948853,
+        0.8199999928474426,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Hair",
+      "color": [
+        0.07500000298023224,
+        0.03999999910593033,
+        0.02800000086426735,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Horn ivory",
+      "color": [
+        0.7400000095367432,
+        0.6299999952316284,
+        0.47999998927116394,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Inner ears",
+      "color": [
+        0.3499999940395355,
+        0.18000000715255737,
+        0.18000000715255737,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Iris brown",
+      "color": [
+        0.1599999964237213,
+        0.07500000298023224,
+        0.03500000014901161,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Mouth",
+      "color": [
+        0.07500000298023224,
+        0.017000000923871994,
+        0.01899999938905239,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Muzzle charcoal",
+      "color": [
+        0.11999999731779099,
+        0.10499999672174454,
+        0.10499999672174454,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Nostrils and pupils",
+      "color": [
+        0.019999999552965164,
+        0.014000000432133675,
+        0.014999999664723873,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Preview Grass",
+      "color": [
+        0.25999999046325684,
+        0.38999998569488525,
+        0.1899999976158142,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Suit lapel",
+      "color": [
+        0.04800000041723251,
+        0.11500000208616257,
+        0.3100000023841858,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Suit navy blue",
+      "color": [
+        0.03500000014901161,
+        0.08500000089406967,
+        0.23000000417232513,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Teeth",
+      "color": [
+        0.8899999856948853,
+        0.8700000047683716,
+        0.7799999713897705,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Tongue",
+      "color": [
+        0.47999998927116394,
+        0.11999999731779099,
+        0.12999999523162842,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "Water buffalo hide",
+      "color": [
+        0.20999999344348907,
+        0.14499999582767487,
+        0.14000000059604645,
+        1.0
+      ],
+      "nodes": true
+    },
+    {
+      "name": "White shirt",
+      "color": [
+        0.8799999952316284,
+        0.8899999856948853,
+        0.8700000047683716,
+        1.0
+      ],
+      "nodes": true
+    }
+  ],
+  "actions": [
+    {
+      "name": "Buffalo_Jump_Attack_Trial",
+      "frames": [
+        1.0,
+        49.0
+      ]
+    }
+  ],
+  "triangles": 8368
+}

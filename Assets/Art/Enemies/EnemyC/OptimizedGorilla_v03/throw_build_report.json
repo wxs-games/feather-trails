@@ -1,0 +1,252 @@
+{
+ "fps": 30,
+ "old_actions": [
+  "EnemyC_Die_Draft",
+  "EnemyC_Hurt_Draft",
+  "EnemyC_Idle_Draft",
+  "EnemyC_Move_Draft",
+  "EnemyC_Throw_Draft"
+ ],
+ "removed": [
+  "EnemyC_Throw_Draft"
+ ],
+ "key_frames": [
+  1,
+  5,
+  10,
+  11,
+  14,
+  18,
+  22,
+  25
+ ],
+ "clip_frames": [
+  1,
+  25
+ ],
+ "max_basis_location": 0.0,
+ "hand_track": [
+  [
+   1,
+   0.3672,
+   -0.254,
+   0.3015
+  ],
+  [
+   2,
+   0.3434,
+   -0.2942,
+   0.3383
+  ],
+  [
+   3,
+   0.2695,
+   -0.3608,
+   0.4615
+  ],
+  [
+   4,
+   0.196,
+   -0.3606,
+   0.5945
+  ],
+  [
+   5,
+   0.1722,
+   -0.3467,
+   0.6397
+  ],
+  [
+   6,
+   0.1928,
+   -0.3094,
+   0.6817
+  ],
+  [
+   7,
+   0.2677,
+   -0.1519,
+   0.8254
+  ],
+  [
+   8,
+   0.3027,
+   0.1641,
+   1.0235
+  ],
+  [
+   9,
+   0.2705,
+   0.347,
+   1.0602
+  ],
+  [
+   10,
+   0.2604,
+   0.3962,
+   1.0543
+  ],
+  [
+   11,
+   0.254,
+   0.4199,
+   1.0417
+  ],
+  [
+   12,
+   0.3203,
+   0.2171,
+   1.104
+  ],
+  [
+   13,
+   0.3799,
+   -0.1946,
+   1.0562
+  ],
+  [
+   14,
+   0.337,
+   -0.4949,
+   0.8428
+  ],
+  [
+   15,
+   0.308,
+   -0.5443,
+   0.5114
+  ],
+  [
+   16,
+   0.2268,
+   -0.4229,
+   0.2562
+  ],
+  [
+   17,
+   0.1816,
+   -0.33,
+   0.1773
+  ],
+  [
+   18,
+   0.1693,
+   -0.3026,
+   0.161
+  ],
+  [
+   19,
+   0.1989,
+   -0.3065,
+   0.1759
+  ],
+  [
+   20,
+   0.2649,
+   -0.3095,
+   0.2192
+  ],
+  [
+   21,
+   0.3268,
+   -0.3018,
+   0.2746
+  ],
+  [
+   22,
+   0.352,
+   -0.2945,
+   0.3022
+  ],
+  [
+   23,
+   0.356,
+   -0.2841,
+   0.3021
+  ],
+  [
+   24,
+   0.3633,
+   -0.2646,
+   0.3017
+  ],
+  [
+   25,
+   0.3672,
+   -0.254,
+   0.3015
+  ]
+ ],
+ "bake_check": {
+  "fcurves": 30,
+  "total_keys": 750
+ },
+ "release": {
+  "frame": 14,
+  "hand_world": [
+   0.337,
+   -0.4949,
+   0.8428
+  ],
+  "forward_reach_vs_frame1": 0.2409,
+  "highest_z": 1.104,
+  "backmost_y": 0.4199,
+  "frontmost_y": -0.5443
+ },
+ "ground": {
+  "min_z_before": [
+   -0.0032,
+   -0.0032
+  ],
+  "min_z_after": [
+   -0.0,
+   -0.0
+  ],
+  "residual_max_abs": 0.0
+ },
+ "action": {
+  "name": "EnemyC_Throw",
+  "frame_range": [
+   1.0,
+   25.0
+  ],
+  "fcurves": 30,
+  "curve_paths": [
+   "pose.bones[\"forearm.L\"].rotation_euler",
+   "pose.bones[\"forearm.R\"].rotation_euler",
+   "pose.bones[\"hand.L\"].rotation_euler",
+   "pose.bones[\"hand.R\"].rotation_euler",
+   "pose.bones[\"head\"].rotation_euler",
+   "pose.bones[\"root\"].location",
+   "pose.bones[\"root\"].rotation_euler",
+   "pose.bones[\"spine\"].rotation_euler",
+   "pose.bones[\"upper_arm.L\"].rotation_euler",
+   "pose.bones[\"upper_arm.R\"].rotation_euler"
+  ]
+ },
+ "engine": "BLENDER_EEVEE",
+ "qa_renders": [
+  "Throw_f01.png",
+  "Throw_f05.png",
+  "Throw_f08.png",
+  "Throw_f10.png",
+  "Throw_f12.png",
+  "Throw_f14.png",
+  "Throw_f16.png",
+  "Throw_f18.png",
+  "Throw_f22.png",
+  "Throw_f25.png"
+ ],
+ "nla_tracks": [
+  "EnemyC_Die_Draft",
+  "EnemyC_Hurt_Draft",
+  "EnemyC_Idle_Draft",
+  "EnemyC_Move_Draft",
+  "EnemyC_Throw"
+ ],
+ "export": {
+  "ok": true,
+  "error": null,
+  "size_mb": 0.96
+ }
+}

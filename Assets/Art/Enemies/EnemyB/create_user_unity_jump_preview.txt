@@ -1,0 +1,17 @@
+if(UnityEditor.EditorApplication.isPlaying||UnityEditor.EditorApplication.isCompiling)throw new System.Exception("Editor not ready");
+var current=UnityEngine.SceneManagement.SceneManager.GetActiveScene();if(current.isDirty)throw new System.Exception("Current scene has unsaved changes");
+var folder="Assets/Art/Enemies/EnemyB/UserBlenderJumpPreview_v01";var dest=folder+"/UserBuffaloJump_Preview.unity";var modelPath=folder+"/UserBuffalo_Jump_v01.fbx";
+if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(dest)!=null||UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.Animations.AnimatorController>(folder+"/UserBuffaloJump_Preview.controller")!=null)throw new System.Exception("Preview assets exist");
+var model=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelPath);UnityEngine.AnimationClip source=null;foreach(var a in UnityEditor.AssetDatabase.LoadAllAssetsAtPath(modelPath)){var c=a as UnityEngine.AnimationClip;if(c!=null&&!c.name.StartsWith("__preview__"))source=c;}
+if(model==null||source==null)throw new System.Exception("Snapshot model or jump animation missing");
+var oldPath="Assets/Art/Enemies/EnemyB/UnityJumpPreview_v01/BuffaloJump_Preview.unity";if(current.path!=oldPath)throw new System.Exception("Expected previous preview scene to be open");
+if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(current,dest,true))throw new System.Exception("Scene copy failed");var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(dest,UnityEditor.SceneManagement.OpenSceneMode.Single);
+UnityEngine.GameObject old=null;foreach(var o in scene.GetRootGameObjects())if(o.name=="Buffalo_Jump_Preview")old=o;if(old==null)throw new System.Exception("Old preview object missing");
+var clip=UnityEngine.Object.Instantiate(source);clip.name="UserBuffaloJump_Preview_Loop";var settings=UnityEditor.AnimationUtility.GetAnimationClipSettings(clip);settings.loopTime=true;settings.loopBlend=false;UnityEditor.AnimationUtility.SetAnimationClipSettings(clip,settings);UnityEditor.AssetDatabase.CreateAsset(clip,folder+"/UserBuffaloJump_Preview_Loop.anim");
+var controller=UnityEditor.Animations.AnimatorController.CreateAnimatorControllerAtPath(folder+"/UserBuffaloJump_Preview.controller");var state=controller.layers[0].stateMachine.AddState("JumpAttack");state.motion=clip;controller.layers[0].stateMachine.defaultState=state;
+var actor=(UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(model);actor.name="UserBuffalo_Jump_Preview";actor.transform.SetPositionAndRotation(old.transform.position,old.transform.rotation);actor.transform.localScale=old.transform.localScale;
+var animator=actor.GetComponent<UnityEngine.Animator>();if(animator==null)animator=actor.AddComponent<UnityEngine.Animator>();animator.runtimeAnimatorController=controller;animator.applyRootMotion=false;animator.cullingMode=UnityEngine.AnimatorCullingMode.AlwaysAnimate;
+foreach(var skin in actor.GetComponentsInChildren<UnityEngine.SkinnedMeshRenderer>(true)){skin.updateWhenOffscreen=true;skin.quality=UnityEngine.SkinQuality.Bone4;}
+UnityEngine.Object.DestroyImmediate(old);
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))throw new System.Exception("New preview save failed");UnityEditor.AssetDatabase.SaveAssets();
+return "saved="+scene.path+" actor="+actor.name+" source="+modelPath+" clip_length="+clip.length;

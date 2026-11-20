@@ -1,0 +1,15 @@
+{
+  "clips": [
+    "Charge_Attack_Trial",
+    "Dismount_Early_Arms_Trial",
+    "Equip_RollingPin_Trial",
+    "Ride_Grip_Hold",
+    "Walk_InPlace_Trial"
+  ],
+  "weapon_mesh_parts": 5,
+  "weapon_scale": 0.55,
+  "pig_triangles": 7714,
+  "limitations": [
+    "Trial animations and preview only; gameplay AI, player tracking and damage not yet implemented."
+  ]
+}

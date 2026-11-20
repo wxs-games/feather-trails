@@ -1,0 +1,1365 @@
+{
+  "source": "wrist_original_repaired_v01/Pig_Wrist_Original_Repaired_v01.blend",
+  "action": "TEST_Open_Grip_Release_30fps",
+  "fps": 30,
+  "frame_range": [
+    1,
+    61
+  ],
+  "triangles": 6904,
+  "bones": 19,
+  "sampled_wrist_edges": 1281,
+  "worst_wrist_edge_ratio": 1.8423593708724895,
+  "frames_with_wrist_edges_over_2": [],
+  "worst_bar_penetration_m": 0.03210459649562836,
+  "limitations": [
+    "Closed-handlebar ray parity plus nearest-surface vertex distances; not an exact triangle intersection test.",
+    "Wrist edge ratios measure stretching, not visual quality or complete self-collision.",
+    "Finger bones are single segments; current fused finger surface cannot form an anatomical closed grip.",
+    "Offline Blender test only; not imported into Unity."
+  ],
+  "frames": [
+    {
+      "frame": 1,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 2,
+      "finger_angle_radians": -0.005733333993703127,
+      "wrist_edge_p95": 1.3190616527443344,
+      "wrist_edge_max": 1.841763404916024,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.029235612601041794,
+          "min_surface_distance_m": 0.000296447571599856
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02371910959482193,
+          "min_surface_distance_m": 0.000338248151820153
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0007147703734305067
+    },
+    {
+      "frame": 3,
+      "finger_angle_radians": -0.02186666801571846,
+      "wrist_edge_p95": 1.3197425374098484,
+      "wrist_edge_max": 1.8401543511907898,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.030167797580361366,
+          "min_surface_distance_m": 8.072909622569568e-06
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.023216411471366882,
+          "min_surface_distance_m": 0.0006230255821719766
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0027258811860929703
+    },
+    {
+      "frame": 4,
+      "finger_angle_radians": -0.046800002455711365,
+      "wrist_edge_p95": 1.3225411223983659,
+      "wrist_edge_max": 1.8378602436987117,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 8,
+          "max_inside_depth_m": 0.03154098615050316,
+          "min_surface_distance_m": 0.000513365026563406
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 8,
+          "max_inside_depth_m": 0.02242196351289749,
+          "min_surface_distance_m": 0.00021917193953413516
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.005833589663449407
+    },
+    {
+      "frame": 5,
+      "finger_angle_radians": -0.07893334329128265,
+      "wrist_edge_p95": 1.3211262928194105,
+      "wrist_edge_max": 1.8352817949620426,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 9,
+          "max_inside_depth_m": 0.03210459649562836,
+          "min_surface_distance_m": 0.0004468491533771157
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 8,
+          "max_inside_depth_m": 0.021367080509662628,
+          "min_surface_distance_m": 0.0006540915346704423
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.00983736321381948
+    },
+    {
+      "frame": 6,
+      "finger_angle_radians": -0.11666667461395264,
+      "wrist_edge_p95": 1.3223201700534615,
+      "wrist_edge_max": 1.8327976008413929,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.03038971684873104,
+          "min_surface_distance_m": 3.5529694287106395e-05
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 8,
+          "max_inside_depth_m": 0.020084934309124947,
+          "min_surface_distance_m": 0.0009985101642087102
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.014535524898331464
+    },
+    {
+      "frame": 7,
+      "finger_angle_radians": -0.15839999914169312,
+      "wrist_edge_p95": 1.320650052430171,
+      "wrist_edge_max": 1.8307289654583547,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.027759969234466553,
+          "min_surface_distance_m": 0.00038576917722821236
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.01817723736166954,
+          "min_surface_distance_m": 0.0005341345095075667
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.019725582639539913
+    },
+    {
+      "frame": 8,
+      "finger_angle_radians": -0.2025333046913147,
+      "wrist_edge_p95": 1.3189230568844656,
+      "wrist_edge_max": 1.8293384744870822,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.024922192096710205,
+          "min_surface_distance_m": 0.0004625041037797928
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.016063712537288666,
+          "min_surface_distance_m": 0.00015823608555365354
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.02520474709757532
+    },
+    {
+      "frame": 9,
+      "finger_angle_radians": -0.24746668338775635,
+      "wrist_edge_p95": 1.3172086476262534,
+      "wrist_edge_max": 1.8287565196755946,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.02205481193959713,
+          "min_surface_distance_m": 0.00015264055400621146
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.014842641539871693,
+          "min_surface_distance_m": 0.0011600004509091377
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.03077078573215734
+    },
+    {
+      "frame": 10,
+      "finger_angle_radians": -0.29159998893737793,
+      "wrist_edge_p95": 1.320493477699116,
+      "wrist_edge_max": 1.8290052530754248,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.01923336833715439,
+          "min_surface_distance_m": 0.0005720401532016695
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.01602690853178501,
+          "min_surface_distance_m": 0.002089907182380557
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.03622237764959722
+    },
+    {
+      "frame": 11,
+      "finger_angle_radians": -0.3333333432674408,
+      "wrist_edge_p95": 1.3207152334892602,
+      "wrist_edge_max": 1.8300035413085414,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.020513173192739487,
+          "min_surface_distance_m": 0.0006161489873193204
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.016496846452355385,
+          "min_surface_distance_m": 0.002450979081913829
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.04136149856794916
+    },
+    {
+      "frame": 12,
+      "finger_angle_radians": -0.3710666596889496,
+      "wrist_edge_p95": 1.3197928017208147,
+      "wrist_edge_max": 1.8315132362492073,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.02136090211570263,
+          "min_surface_distance_m": 0.0018248963169753551
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.016984717920422554,
+          "min_surface_distance_m": 0.0013777093263342977
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.04599252279843276
+    },
+    {
+      "frame": 13,
+      "finger_angle_radians": -0.40320003032684326,
+      "wrist_edge_p95": 1.3190352795140183,
+      "wrist_edge_max": 1.8332746713258579,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021783052012324333,
+          "min_surface_distance_m": 0.002828008495271206
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.017029860988259315,
+          "min_surface_distance_m": 0.00014465222193393856
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.049923468327450336
+    },
+    {
+      "frame": 14,
+      "finger_angle_radians": -0.4281333088874817,
+      "wrist_edge_p95": 1.3184657376872067,
+      "wrist_edge_max": 1.8349309075237832,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.022081630304455757,
+          "min_surface_distance_m": 0.0035890121944248676
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016839057207107544,
+          "min_surface_distance_m": 0.0001453248260077089
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.05296469812051791
+    },
+    {
+      "frame": 15,
+      "finger_angle_radians": -0.4442666172981262,
+      "wrist_edge_p95": 1.3191561328634318,
+      "wrist_edge_max": 1.8361326510101588,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021965064108371735,
+          "min_surface_distance_m": 0.004073149058967829
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016728907823562622,
+          "min_surface_distance_m": 0.000553531339392066
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.05492820565093566
+    },
+    {
+      "frame": 16,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 17,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 18,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 19,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 20,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 21,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 22,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 23,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 24,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 25,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 26,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 27,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 28,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 29,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 30,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 31,
+      "finger_angle_radians": -0.44999998807907104,
+      "wrist_edge_p95": 1.3196885876059954,
+      "wrist_edge_max": 1.8366063899768825,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021926064044237137,
+          "min_surface_distance_m": 0.004243551287800074
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016692159697413445,
+          "min_surface_distance_m": 0.0006962173501960933
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.055625269020429705
+    },
+    {
+      "frame": 32,
+      "finger_angle_radians": -0.4442666471004486,
+      "wrist_edge_p95": 1.3191561328634318,
+      "wrist_edge_max": 1.8361326510101588,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021965064108371735,
+          "min_surface_distance_m": 0.004073149058967829
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016728881746530533,
+          "min_surface_distance_m": 0.000553531339392066
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0549282358525026
+    },
+    {
+      "frame": 33,
+      "finger_angle_radians": -0.4281333386898041,
+      "wrist_edge_p95": 1.3184657376872067,
+      "wrist_edge_max": 1.8349309075237832,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.022081630304455757,
+          "min_surface_distance_m": 0.0035890410654246807
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.016839057207107544,
+          "min_surface_distance_m": 0.0001453248260077089
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.05296469812051791
+    },
+    {
+      "frame": 34,
+      "finger_angle_radians": -0.4032000005245209,
+      "wrist_edge_p95": 1.3190352795140183,
+      "wrist_edge_max": 1.8332746713258579,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.021783052012324333,
+          "min_surface_distance_m": 0.002828008495271206
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.017029860988259315,
+          "min_surface_distance_m": 0.00014465222193393856
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.049923468327450336
+    },
+    {
+      "frame": 35,
+      "finger_angle_radians": -0.3710666298866272,
+      "wrist_edge_p95": 1.3197928017208147,
+      "wrist_edge_max": 1.8315132362492073,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.02136090211570263,
+          "min_surface_distance_m": 0.0018248626729473472
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.016984717920422554,
+          "min_surface_distance_m": 0.0013777093263342977
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.04599252279843276
+    },
+    {
+      "frame": 36,
+      "finger_angle_radians": -0.3333333134651184,
+      "wrist_edge_p95": 1.3207152334892602,
+      "wrist_edge_max": 1.8299996024155243,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.020513173192739487,
+          "min_surface_distance_m": 0.0006160913035273552
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.016496846452355385,
+          "min_surface_distance_m": 0.002450979081913829
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.04136149856794916
+    },
+    {
+      "frame": 37,
+      "finger_angle_radians": -0.29159998893737793,
+      "wrist_edge_p95": 1.320493477699116,
+      "wrist_edge_max": 1.8290052530754248,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 4,
+          "max_inside_depth_m": 0.01923336833715439,
+          "min_surface_distance_m": 0.0005720401532016695
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.01602690853178501,
+          "min_surface_distance_m": 0.002089907182380557
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.03622237764959722
+    },
+    {
+      "frame": 38,
+      "finger_angle_radians": -0.24746668338775635,
+      "wrist_edge_p95": 1.3172086476262534,
+      "wrist_edge_max": 1.8287565196755946,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 5,
+          "max_inside_depth_m": 0.02205481193959713,
+          "min_surface_distance_m": 0.00015264055400621146
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.014842641539871693,
+          "min_surface_distance_m": 0.0011600004509091377
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.03077078573215734
+    },
+    {
+      "frame": 39,
+      "finger_angle_radians": -0.2025333046913147,
+      "wrist_edge_p95": 1.3189230568844656,
+      "wrist_edge_max": 1.8293384744870822,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.024922192096710205,
+          "min_surface_distance_m": 0.0004625041037797928
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.016063712537288666,
+          "min_surface_distance_m": 0.00015823608555365354
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.02520474709757532
+    },
+    {
+      "frame": 40,
+      "finger_angle_radians": -0.1584000140428543,
+      "wrist_edge_p95": 1.320650052430171,
+      "wrist_edge_max": 1.8307289654583547,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 6,
+          "max_inside_depth_m": 0.027759969234466553,
+          "min_surface_distance_m": 0.00038576917722821236
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.01817723736166954,
+          "min_surface_distance_m": 0.0005341345095075667
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.019725582639539913
+    },
+    {
+      "frame": 41,
+      "finger_angle_radians": -0.11666664481163025,
+      "wrist_edge_p95": 1.3223201700534615,
+      "wrist_edge_max": 1.8327976008413929,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.03038971684873104,
+          "min_surface_distance_m": 3.5529694287106395e-05
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 8,
+          "max_inside_depth_m": 0.0200850460678339,
+          "min_surface_distance_m": 0.0009985101642087102
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.014535524898331464
+    },
+    {
+      "frame": 42,
+      "finger_angle_radians": -0.07893332839012146,
+      "wrist_edge_p95": 1.3211262928194105,
+      "wrist_edge_max": 1.8352817949620426,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 9,
+          "max_inside_depth_m": 0.03210459649562836,
+          "min_surface_distance_m": 0.0004468491533771157
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 8,
+          "max_inside_depth_m": 0.021367080509662628,
+          "min_surface_distance_m": 0.0006540915346704423
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.00983736321381948
+    },
+    {
+      "frame": 43,
+      "finger_angle_radians": -0.04679995775222778,
+      "wrist_edge_p95": 1.3225411223983659,
+      "wrist_edge_max": 1.8378602436987117,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 8,
+          "max_inside_depth_m": 0.03154098615050316,
+          "min_surface_distance_m": 0.000513365026563406
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 8,
+          "max_inside_depth_m": 0.02242196351289749,
+          "min_surface_distance_m": 0.00021916715195402503
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.005833534316369923
+    },
+    {
+      "frame": 44,
+      "finger_angle_radians": -0.021866679191589355,
+      "wrist_edge_p95": 1.3197425687525892,
+      "wrist_edge_max": 1.8401543511907898,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.030167797580361366,
+          "min_surface_distance_m": 8.072909622569568e-06
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.023216411471366882,
+          "min_surface_distance_m": 0.0006230255821719766
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0027258811860929703
+    },
+    {
+      "frame": 45,
+      "finger_angle_radians": -0.005733370780944824,
+      "wrist_edge_p95": 1.3190616527443344,
+      "wrist_edge_max": 1.841763404916024,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.029235612601041794,
+          "min_surface_distance_m": 0.000296447571599856
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02371910959482193,
+          "min_surface_distance_m": 0.000338248151820153
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0007147703734305067
+    },
+    {
+      "frame": 46,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 47,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 48,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 49,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 50,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 51,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 52,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 53,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 54,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 55,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 56,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 57,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 58,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 59,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 60,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    },
+    {
+      "frame": 61,
+      "finger_angle_radians": 0.0,
+      "wrist_edge_p95": 1.3203177760124958,
+      "wrist_edge_max": 1.8423593708724895,
+      "wrist_edges_over_2": 0,
+      "bar_contact": {
+        "L": {
+          "sampled_vertices": 149,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.02885551191866398,
+          "min_surface_distance_m": 0.0004006038361694664
+        },
+        "R": {
+          "sampled_vertices": 151,
+          "vertices_inside_bar_over_1mm": 7,
+          "max_inside_depth_m": 0.0238230861723423,
+          "min_surface_distance_m": 1.8381444533588365e-05
+        }
+      },
+      "max_vertex_motion_from_open_m": 0.0
+    }
+  ]
+}

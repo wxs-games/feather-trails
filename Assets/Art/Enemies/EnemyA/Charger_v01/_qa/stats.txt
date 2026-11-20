@@ -1,0 +1,7 @@
+triangles=996
+vertices=524
+materials=1
+dimensions=1.427,1.368,1.895
+bones=4
+actions=Die,Hurt,Idle,Move
+fps=30

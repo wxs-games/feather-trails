@@ -1,0 +1,7 @@
+fps=30
+frames=1-49
+warning_reference=11
+takeoff=22
+land=41
+rig=7 bones, per-object rigid test weights
+preview_only=true

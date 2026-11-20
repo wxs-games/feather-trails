@@ -1,0 +1,22 @@
+00:00.703  blend            | Read blend: "E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_motion_repaired_v02\Pig_Grip_Motion_Repaired_v02.blend"
+00:02.734  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\000_open.png'
+00:04.516  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\000_transition.png'
+00:06.281  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\000_grip.png'
+00:08.062  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\090_open.png'
+00:09.859  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\090_transition.png'
+00:11.625  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\090_grip.png'
+00:13.328  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\180_open.png'
+00:14.953  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\180_transition.png'
+00:16.562  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\180_grip.png'
+00:18.234  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\270_open.png'
+00:19.937  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\270_transition.png'
+00:21.766  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_gameview_review\270_grip.png'
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+DONE_GAMEVIEW
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

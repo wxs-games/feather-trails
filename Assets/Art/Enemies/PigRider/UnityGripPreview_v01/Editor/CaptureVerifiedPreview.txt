@@ -1,0 +1,37 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+if(scene.path!="Assets/Art/Enemies/PigRider/UnityGripPreview_v01/PigRider_Grip_Preview.unity"||UnityEditor.EditorApplication.isPlaying)throw new System.Exception("Wrong preview context");
+UnityEngine.GameObject assembly=null;UnityEngine.Camera camera=null;
+foreach(var root in scene.GetRootGameObjects()){if(root.name=="PigRider_Preview_Assembly")assembly=root;if(root.GetComponent<UnityEngine.Camera>()!=null)camera=root.GetComponent<UnityEngine.Camera>();}
+var rider=assembly.transform.GetChild(0).gameObject;UnityEngine.AnimationClip ride=null,release=null;
+foreach(var a in UnityEditor.AssetDatabase.LoadAllAssetsAtPath("Assets/Art/Enemies/PigRider/UnityGripPreview_v01/Pig_Grip_Animated.fbx")){var clip=a as UnityEngine.AnimationClip;if(clip!=null&&clip.name=="Ride_Grip_Hold")ride=clip;if(clip!=null&&clip.name=="Dismount_Release_Hands")release=clip;}
+var folder="Assets/Art/Enemies/PigRider/UnityGripPreview_v01/Evidence/Verified";System.IO.Directory.CreateDirectory(folder);
+var initialPosition=camera.transform.position;var initialRotation=camera.transform.rotation;
+int index=-1;int phase=0;
+UnityEditor.EditorApplication.CallbackFunction tick=null;
+tick=()=>{
+ try {
+  if(phase==0){
+   int heading=index<0?0:(index/3)*45;int mode=index<0?0:index%3;
+   assembly.transform.rotation=UnityEngine.Quaternion.Euler(0,90+heading,0);
+   if(index<0){camera.transform.position=initialPosition;camera.transform.rotation=initialRotation;}
+   else{camera.transform.position=UnityEngine.Vector3.up+new UnityEngine.Vector3(0,4.5f,-4.5f/UnityEngine.Mathf.Tan(55*UnityEngine.Mathf.Deg2Rad));camera.transform.rotation=UnityEngine.Quaternion.Euler(55,0,0);}
+   (mode==0?ride:release).SampleAnimation(rider,mode==0?0:release.length*(mode==1?.5f:1));
+   UnityEditor.EditorApplication.QueuePlayerLoopUpdate();UnityEditorInternal.InternalEditorUtility.RepaintAllViews();phase=1;return;
+  }
+  if(phase==1){UnityEditor.EditorApplication.QueuePlayerLoopUpdate();phase=2;return;}
+  int width=index<0?1080:540;int height=index<0?1920:960;
+  string name=index<0?"Unity_Phone_1080x1920_Ride":"Unity_"+((index/3)*45).ToString("D3")+"_"+(index%3==0?"Ride":index%3==1?"ReleaseMid":"HandsClear");
+  var texture=new UnityEngine.RenderTexture(width,height,24);var active=UnityEngine.RenderTexture.active;var oldTarget=camera.targetTexture;
+  var image=new UnityEngine.Texture2D(width,height,UnityEngine.TextureFormat.RGB24,false);
+  try{camera.targetTexture=texture;camera.Render();UnityEngine.RenderTexture.active=texture;image.ReadPixels(new UnityEngine.Rect(0,0,width,height),0,0);image.Apply();System.IO.File.WriteAllBytes(folder+"/"+name+".png",image.EncodeToPNG());}
+  finally{camera.targetTexture=oldTarget;UnityEngine.RenderTexture.active=active;texture.Release();UnityEngine.Object.DestroyImmediate(texture);UnityEngine.Object.DestroyImmediate(image);}
+  index++;phase=0;
+  if(index>=24){
+   UnityEditor.EditorApplication.update-=tick;ride.SampleAnimation(rider,0);assembly.transform.rotation=UnityEngine.Quaternion.Euler(0,90,0);camera.transform.position=initialPosition;camera.transform.rotation=initialRotation;
+   UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);UnityEditor.EditorApplication.QueuePlayerLoopUpdate();
+   System.IO.File.WriteAllText(folder+"/capture_complete.json","{\"captures\":25,\"crossEditorFrameSampling\":true}");UnityEditor.AssetDatabase.Refresh();
+  }
+ }catch(System.Exception ex){UnityEditor.EditorApplication.update-=tick;System.IO.File.WriteAllText(folder+"/capture_error.txt",ex.ToString());UnityEngine.Debug.LogException(ex);}
+};
+UnityEditor.EditorApplication.update+=tick;
+return "Queued 25 captures across editor update frames";

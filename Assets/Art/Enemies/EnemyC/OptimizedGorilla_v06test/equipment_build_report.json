@@ -1,0 +1,66 @@
+{
+  "props": [
+    {
+      "key": "vest",
+      "name": "Vest",
+      "bone": "spine",
+      "tris": 1000,
+      "verts": 500,
+      "diffuse_holes": 0,
+      "diffuse_left": 0,
+      "normal_invalid": 0,
+      "normal_holes": 0,
+      "normal_left": 0,
+      "uv": [
+        "UVMap"
+      ]
+    },
+    {
+      "key": "belt",
+      "name": "Belt",
+      "bone": "root",
+      "tris": 364,
+      "verts": 184,
+      "diffuse_holes": 0,
+      "diffuse_left": 0,
+      "normal_invalid": 5649,
+      "normal_holes": 5649,
+      "normal_left": 0,
+      "uv": [
+        "UV贴图"
+      ]
+    },
+    {
+      "key": "wristA",
+      "name": "WristbandA",
+      "bone": "forearm.R",
+      "tris": 160,
+      "verts": 80,
+      "diffuse_holes": 0,
+      "diffuse_left": 0,
+      "normal_invalid": 144,
+      "normal_holes": 144,
+      "normal_left": 0,
+      "uv": [
+        "UV贴图"
+      ]
+    },
+    {
+      "key": "wristB",
+      "name": "WristbandB",
+      "bone": "forearm.L",
+      "tris": 160,
+      "verts": 80,
+      "diffuse_holes": 0,
+      "diffuse_left": 0,
+      "normal_invalid": 3,
+      "normal_holes": 3,
+      "normal_left": 0,
+      "uv": [
+        "UV贴图"
+      ]
+    }
+  ],
+  "fbx": "E:\\desktop\\UnityXiangMu\\Weixin\\Assets\\Art\\Enemies\\EnemyC\\OptimizedGorilla_v06test\\EnemyC_Gorilla_Equipment_v06test.fbx",
+  "fbx_mb": 1.637
+}

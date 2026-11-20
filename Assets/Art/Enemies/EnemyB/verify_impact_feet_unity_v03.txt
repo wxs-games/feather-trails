@@ -1,0 +1,21 @@
+var path="Assets/Art/Enemies/EnemyB/UserBuffaloImpact_v03/UserBuffalo_Impact_v03.fbx";var asset=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(path);UnityEngine.AnimationClip clip=null;
+foreach(var a in UnityEditor.AssetDatabase.LoadAllAssetsAtPath(path)){var c=a as UnityEngine.AnimationClip;if(c!=null&&!c.name.StartsWith("__preview__"))clip=c;}
+if(asset==null||clip==null)throw new System.Exception("Missing model or animation");
+var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();var obj=(UnityEngine.GameObject)UnityEngine.Object.Instantiate(asset);UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(obj,scene);
+try{
+ var soles=new System.Collections.Generic.List<UnityEngine.SkinnedMeshRenderer>();
+ foreach(var r in obj.GetComponentsInChildren<UnityEngine.SkinnedMeshRenderer>(true))if(r.name.StartsWith("Shoe sole"))soles.Add(r);
+ if(soles.Count!=2)throw new System.Exception("Expected two skinned sole meshes; found "+soles.Count);
+ var mesh=new UnityEngine.Mesh();var report=new System.Text.StringBuilder();float minAll=float.PositiveInfinity;float minGround=float.PositiveInfinity;
+ try{for(int i=0;i<=55;i++){
+  float time=clip.length*i/55f;clip.SampleAnimation(obj,time);float min=float.PositiveInfinity;
+  foreach(var r in soles){r.BakeMesh(mesh);foreach(var v in mesh.vertices)min=UnityEngine.Mathf.Min(min,r.transform.TransformPoint(v).y);}
+  minAll=UnityEngine.Mathf.Min(minAll,min);if(i<=19||i>=40)minGround=UnityEngine.Mathf.Min(minGround,min);
+  report.AppendLine("sample="+i+" time="+time.ToString("F4")+" foot_min_y="+min.ToString("F5"));
+ }}finally{UnityEngine.Object.DestroyImmediate(mesh);}
+ var result="samples=56 min_all="+minAll.ToString("F5")+" min_ground="+minGround.ToString("F5")+"\n"+report;
+ System.IO.File.WriteAllText("Assets/Art/Enemies/EnemyB/UserBuffaloImpact_v03/Evidence/unity_foot_samples.txt",result);return result.Substring(0,result.IndexOf('\n'));
+}finally{UnityEngine.Object.DestroyImmediate(obj);UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);}
+
+
+

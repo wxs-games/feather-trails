@@ -1,0 +1,48 @@
+{
+  "acceptance": "No visible clipping at the game top-down viewing angle; per user clarification.",
+  "source": "grip_motion_repaired_v02/Pig_Grip_Motion_Repaired_v02.blend",
+  "triangles": 7714,
+  "bones": 29,
+  "game_camera_source": "Assets/Settings/Gameplay_CameraConfig.asset + Assets/Scenes/Gameplay.unity",
+  "camera": {
+    "elevation_degrees": 55,
+    "height": 19,
+    "vertical_fov_degrees": 60,
+    "portrait_resolution": [
+      1080,
+      1920
+    ]
+  },
+  "enlarged_views": {
+    "projection": "orthographic inspection",
+    "headings_degrees": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "frames": [
+      1,
+      19,
+      26
+    ]
+  },
+  "animation": {
+    "source_fps": 30,
+    "source_frames": [
+      1,
+      61
+    ],
+    "render_step": 2,
+    "preview_fps": 15
+  },
+  "limitations": [
+    "Blender preview matching saved camera settings; Unity runtime integration not performed.",
+    "Enlarged inspection views use orthographic projection; gameplay_portrait.png uses matching perspective camera.",
+    "Close-up geometry/contact limitations from source motion_validation.json remain. This is visual acceptance from top-down only."
+  ]
+}

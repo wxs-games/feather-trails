@@ -1,0 +1,1 @@
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Stop: unsaved scene";if(UnityEditor.EditorApplication.isPlaying)return "Already running";UnityEditor.EditorApplication.isPlaying=true;return "Starting existing scene for input diagnosis";

@@ -1,0 +1,11 @@
+{
+  "ground_z": 0,
+  "sampled_mesh_min_z": {
+    "1": 0.5975449681282043,
+    "20": 0.5868899822235107,
+    "35": 0.33922135829925537,
+    "50": -1.3906000617680547e-07,
+    "59": -1.3906000617680547e-07
+  },
+  "warning": "Whole-mesh minimum, not per-foot contact or collision test."
+}

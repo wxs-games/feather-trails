@@ -1,0 +1,5570 @@
+[
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4171874592608016,
+    "edge_max": 3.9353189356522082,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 45,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0017280550673604012
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0015169737162068486
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 5.673666080832481
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4075374330880033,
+    "edge_max": 3.3968654970538625,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0009703055256977677
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0019665842410176992
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 6.279901089221239
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.381677642121749,
+    "edge_max": 3.7001850203208337,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0014808307169005275
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0025506059173494577
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 6.980727100819349
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4312715488508987,
+    "edge_max": 4.016610663661442,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0007052231230773032
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0031104895751923323
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 7.572587490230799
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4373102136113471,
+    "edge_max": 4.016610663661442,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0007052231230773032
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0031104895751923323
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 7.572587490230799
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4747749248519884,
+    "edge_max": 4.016610663661442,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0007303999736905098
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0031104895751923323
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 7.572587490230799
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4747749248519884,
+    "edge_max": 4.016610663661442,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0007303999736905098
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0031104895751923323
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 7.572587490230799
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4254991105855737,
+    "edge_max": 3.9353189356522082,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 45,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.004308632574975491
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0029141446575522423
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 8.770359089970588
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3767875176498696,
+    "edge_max": 3.0880155571574655,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0043607112020254135
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005487379617989063
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 10.424855541586876
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3887012357291337,
+    "edge_max": 3.0880155571574655,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0043607112020254135
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005487379617989063
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 10.424855541586876
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4048230586501063,
+    "edge_max": 3.0880155571574655,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.004394070245325565
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0057029882445931435
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 10.683585893511772
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.410655055698588,
+    "edge_max": 3.0880155571574655,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.004394070245325565
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0057029882445931435
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 10.683585893511772
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3827025640139188,
+    "edge_max": 3.874471321843146,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005938791204243898
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0027401119004935026
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 10.966549445092678
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4088248964137553,
+    "edge_max": 3.874471321843146,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005938791204243898
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0027401119004935026
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 10.966549445092678
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4420624572632652,
+    "edge_max": 3.874471321843146,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005971555132418871
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0029653164092451334
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 11.005866158902645
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4451537059759318,
+    "edge_max": 3.874471321843146,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005971555132418871
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0029653164092451334
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 11.005866158902645
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3889031468033723,
+    "edge_max": 3.7001850203208337,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.006604528054594994
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.004384170286357403
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 11.845433665513992
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.438135604040863,
+    "edge_max": 3.3237673688501634,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005090364720672369
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0068870531395077705
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 12.104463767409325
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4487778684908217,
+    "edge_max": 3.3237673688501634,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005090364720672369
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0068870531395077705
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 12.104463767409325
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4775137162272018,
+    "edge_max": 3.3237673688501634,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005090364720672369
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0068870531395077705
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 12.104463767409325
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4775137162272018,
+    "edge_max": 3.3237673688501634,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.005090364720672369
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0068870531395077705
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 12.104463767409325
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4134219343446452,
+    "edge_max": 3.5415635426230705,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 57,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0011902425903826952,
+        "min_surface_distance_m": 0.0011902425903826952
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0019452401902526617
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 12.84550118021667
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4233020226652153,
+    "edge_max": 3.5415635426230705,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 57,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0011902425903826952,
+        "min_surface_distance_m": 0.0011902425903826952
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0019452401902526617
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 12.84550118021667
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.448675688749688,
+    "edge_max": 3.5415635426230705,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 57,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0011601924197748303,
+        "min_surface_distance_m": 0.0011601924197748303
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.002134859561920166
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 12.922793573178351
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.455855344283181,
+    "edge_max": 3.5415635426230705,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 57,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0011601924197748303,
+        "min_surface_distance_m": 0.0011601924197748303
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.002134859561920166
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 12.922793573178351
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4273737439170247,
+    "edge_max": 3.711350160906989,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.007763611152768135
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0052124024368822575
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 13.236333383321762
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4425348210099793,
+    "edge_max": 3.711350160906989,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.007763611152768135
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0052124024368822575
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 13.236333383321762
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4940730756083482,
+    "edge_max": 3.711350160906989,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.007763611152768135
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0052124024368822575
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 13.236333383321762
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.5037806795510928,
+    "edge_max": 3.711350160906989,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.007763611152768135
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0052124024368822575
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 13.27414017883269
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3580020227005247,
+    "edge_max": 3.7001850203208337,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0076217916794121265
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.008511059917509556
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 14.133271901011467
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3707694130583912,
+    "edge_max": 3.3968654970538625,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.009076454676687717
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.006865547504276037
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 14.81174561202526
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.351795818695939,
+    "edge_max": 3.3968654970538625,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.009353169240057468
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.006865547504276037
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 15.143803088068962
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4084010979410764,
+    "edge_max": 3.12892124585591,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 61,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.002288754330947995
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0016565852565690875,
+        "min_surface_distance_m": 0.0003381700371392071
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 15.90943147998303
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.423476909581641,
+    "edge_max": 3.12892124585591,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 61,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.002288754330947995
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0016565852565690875,
+        "min_surface_distance_m": 0.0003381700371392071
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 15.90943147998303
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.438135604040863,
+    "edge_max": 3.12892124585591,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 61,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.002288754330947995
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0016565852565690875,
+        "min_surface_distance_m": 0.0003381700371392071
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 15.90943147998303
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4448863171925936,
+    "edge_max": 3.12892124585591,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 61,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.002288754330947995
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0016565852565690875,
+        "min_surface_distance_m": 0.0003381700371392071
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 15.90943147998303
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3251486821662806,
+    "edge_max": 3.7001850203208337,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.00946265272796154
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010051298886537552
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 15.981558663845062
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4050913649695738,
+    "edge_max": 3.257878651371129,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010088839568197727
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010342948138713837
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 16.251537766456604
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4172706909609603,
+    "edge_max": 3.257878651371129,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010088839568197727
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010342948138713837
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 16.251537766456604
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4473127759474222,
+    "edge_max": 3.257878651371129,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010110409930348396
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010342948138713837
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 16.251537766456604
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4522625870505363,
+    "edge_max": 3.257878651371129,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010110409930348396
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010342948138713837
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 16.251537766456604
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.418338010637129,
+    "edge_max": 3.4461686770940214,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.011203709058463573
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010019396431744099
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 17.284450870156288
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.444154489041537,
+    "edge_max": 3.4461686770940214,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.011203709058463573
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010019396431744099
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 17.284450870156288
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4767165272944918,
+    "edge_max": 3.4461686770940214,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.011203709058463573
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010019396431744099
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 17.284450870156288
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4767165272944918,
+    "edge_max": 3.4461686770940214,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 48,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.011203709058463573
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.010019396431744099
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.64,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 17.284450870156288
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.373296665183542,
+    "edge_max": 3.7989073834212372,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.01459238026291132
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.015149601735174656
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 22.09952208220959
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3844636640001995,
+    "edge_max": 3.7989073834212372,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.01459238026291132
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.015149601735174656
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 22.09952208220959
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.412346723258673,
+    "edge_max": 3.7989073834212372,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.014626400545239449
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.015353183262050152
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 22.343819914460184
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4378552957940756,
+    "edge_max": 3.7989073834212372,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.014626400545239449
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.015353183262050152
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 22.343819914460184
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4013237599222594,
+    "edge_max": 3.3968654970538625,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 69,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.003166075563058257,
+        "min_surface_distance_m": 0.003166075563058257
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0024575903080403805,
+        "min_surface_distance_m": 0.0024575903080403805
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.62,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 25.149668490961194
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3916597662902856,
+    "edge_max": 3.3039050216876706,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.017120154574513435
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.017814133316278458
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 25.29695997953415
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.383941579802132,
+    "edge_max": 3.4403550111464325,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.016889935359358788
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.019813762977719307
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 27.69651557326317
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.388656936426083,
+    "edge_max": 3.4403550111464325,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.016889935359358788
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.019813762977719307
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 27.69651557326317
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.413624732958111,
+    "edge_max": 3.4403550111464325,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.016918357461690903
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.019813762977719307
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 27.69651557326317
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4199396579019017,
+    "edge_max": 3.4403550111464325,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.016918357461690903
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.019813762977719307
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 27.69651557326317
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3292931125505008,
+    "edge_max": 3.3039050216876706,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020089851692318916
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.01817120611667633
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 28.0278220307827
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3607979623701716,
+    "edge_max": 3.3039050216876706,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020089851692318916
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.01817120611667633
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 28.0278220307827
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.402912700588687,
+    "edge_max": 3.3039050216876706,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020123658701777458
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.018399806693196297
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 28.06839044213295
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4068857269282729,
+    "edge_max": 3.9336487345098714,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.01961556077003479
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020732920616865158
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 28.79950474023819
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4268717869252314,
+    "edge_max": 3.9336487345098714,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.01961556077003479
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020732920616865158
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 28.79950474023819
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4513517400579448,
+    "edge_max": 3.9336487345098714,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.01963513344526291
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020732920616865158
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 28.79950474023819
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4539035015415185,
+    "edge_max": 3.9336487345098714,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.01963513344526291
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020732920616865158
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.62,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 28.79950474023819
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3642046430951382,
+    "edge_max": 3.6169192678467925,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020362429320812225
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.02124773897230625
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 29.817286766767502
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4260675994957555,
+    "edge_max": 3.607701082177515,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.02302013896405697
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020457159727811813
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 31.544166756868364
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.450192553955576,
+    "edge_max": 3.607701082177515,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.02302013896405697
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020457159727811813
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 31.544166756868364
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4776972558527837,
+    "edge_max": 3.607701082177515,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.02302013896405697
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020457159727811813
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 31.544166756868364
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4776972558527837,
+    "edge_max": 3.607701082177515,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 49,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.02302013896405697
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.020457159727811813
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.64,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 31.544166756868364
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3808579657886546,
+    "edge_max": 3.6169192678467925,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.027406830340623856
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.024866854771971703
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 37.20819640874863
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3429956072458336,
+    "edge_max": 3.6169192678467925,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.02803429588675499
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.028896993026137352
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 38.99639163136482
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3290470484743468,
+    "edge_max": 3.6169192678467925,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0296945683658123
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.030268747359514236
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 40.642496831417084
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4165044531808257,
+    "edge_max": 2.9400852028141813,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 68,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0059162527322769165,
+        "min_surface_distance_m": 0.0059162527322769165
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.0024309917353093624,
+        "min_surface_distance_m": 0.0016449552495032549
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 42.12076694011688
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.424730588186058,
+    "edge_max": 2.9400852028141813,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 68,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.0059162527322769165,
+        "min_surface_distance_m": 0.0059162527322769165
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.0024309917353093624,
+        "min_surface_distance_m": 0.0016449552495032549
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 42.12076694011688
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3713480289296334,
+    "edge_max": 2.9400852028141813,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 68,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.00594366667792201,
+        "min_surface_distance_m": 0.00594366667792201
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.0024309917353093624,
+        "min_surface_distance_m": 0.0018143504858016968
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 42.29073340311646
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4014746715844109,
+    "edge_max": 2.9400852028141813,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 68,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.00594366667792201,
+        "min_surface_distance_m": 0.00594366667792201
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.0024309917353093624,
+        "min_surface_distance_m": 0.0018143504858016968
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.64,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 42.29073340311646
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3665982932823897,
+    "edge_max": 3.7046150357549283,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.03006506711244583
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0332220122218132
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 44.18641466617584
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3739792330098992,
+    "edge_max": 3.7046150357549283,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.03006506711244583
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0332220122218132
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 44.18641466617584
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4047375489148335,
+    "edge_max": 3.7046150357549283,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.03009524941444397
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0332220122218132
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 44.18641466617584
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4293918678774529,
+    "edge_max": 3.7046150357549283,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.03009524941444397
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0332220122218132
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 44.18641466617584
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3963937879998094,
+    "edge_max": 3.83342556734048,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0382014736533165
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.03422384709119797
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 50.1617683839798
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4211312251338628,
+    "edge_max": 3.83342556734048,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0382014736533165
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.03422384709119797
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 50.1617683839798
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4586921162630686,
+    "edge_max": 3.83342556734048,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0382014736533165
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.03422384709119797
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 50.1617683839798
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.46079827763457,
+    "edge_max": 3.83342556734048,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 54,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.0382014736533165
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 0,
+        "max_depth_m": 0,
+        "min_surface_distance_m": 0.03422384709119797
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.64,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 50.1617683839798
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.451745915134985,
+    "edge_max": 3.9353189356522082,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 98,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.008265232667326927,
+        "min_surface_distance_m": 0.0007410686812363565
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.007778299041092396,
+        "min_surface_distance_m": 0.000991139910183847
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 50.355531228855256
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3985821152378768,
+    "edge_max": 3.4803134991916895,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 126,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.005817771889269352,
+        "min_surface_distance_m": 3.778051905101165e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.008286324329674244,
+        "min_surface_distance_m": 0.0007525734836235642
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 52.414709828719495
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3481853114382611,
+    "edge_max": 3.7619941085360273,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 125,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.008251965045928955,
+        "min_surface_distance_m": 0.000589100643992424
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.007951834239065647,
+        "min_surface_distance_m": 0.0009705895208753645
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 52.42453265469521
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4244391045214961,
+    "edge_max": 3.192667292389839,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 70,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.005660668481141329,
+        "min_surface_distance_m": 0.001984613947570324
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.00950788427144289,
+        "min_surface_distance_m": 0.00010523691162234172
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 55.52095809429884
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.436867175319993,
+    "edge_max": 3.5524517436277856,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 79,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.0056168390437960625,
+        "min_surface_distance_m": 0.0026860348880290985
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.009001853875815868,
+        "min_surface_distance_m": 0.004612611141055822
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 56.86440274834633
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4488285907727048,
+    "edge_max": 3.5524517436277856,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 79,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.0056168390437960625,
+        "min_surface_distance_m": 0.0026860348880290985
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.009001853875815868,
+        "min_surface_distance_m": 0.004612611141055822
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 56.86440274834633
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4874852264982075,
+    "edge_max": 3.5524517436277856,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 79,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.0056168390437960625,
+        "min_surface_distance_m": 0.0026860348880290985
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.009001853875815868,
+        "min_surface_distance_m": 0.004612611141055822
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 56.86440274834633
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4874852264982075,
+    "edge_max": 3.5524517436277856,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 79,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.0056168390437960625,
+        "min_surface_distance_m": 0.0026860348880290985
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.009001853875815868,
+        "min_surface_distance_m": 0.004612611141055822
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 56.86440274834633
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4184566401424448,
+    "edge_max": 3.192667292389839,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 70,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.005660668481141329,
+        "min_surface_distance_m": 0.0036400475073605776
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.00950788427144289,
+        "min_surface_distance_m": 0.00010523691162234172
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 57.507478366047145
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.455981001787424,
+    "edge_max": 3.9353189356522082,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 93,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.009743921458721161,
+        "min_surface_distance_m": 0.0003509723173920065
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.008603845722973347,
+        "min_surface_distance_m": 0.001605722587555647
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 58.08647439867258
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3728084692959404,
+    "edge_max": 3.192667292389839,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 70,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.00569000281393528,
+        "min_surface_distance_m": 0.0036390870809555054
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.009736902080476284,
+        "min_surface_distance_m": 0.00015724559489171952
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 58.65141489952803
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3846583534004062,
+    "edge_max": 3.192667292389839,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 70,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.00569000281393528,
+        "min_surface_distance_m": 0.0036390870809555054
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.009736902080476284,
+        "min_surface_distance_m": 0.00015724559489171952
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 58.65141489952803
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4388896615512223,
+    "edge_max": 3.80462897085797,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 86,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.009726643562316895,
+        "min_surface_distance_m": 0.0024122961331158876
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.010182451456785202,
+        "min_surface_distance_m": 0.000957074633333832
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 60.68701264366508
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4556515880619807,
+    "edge_max": 3.80462897085797,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 86,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.009726643562316895,
+        "min_surface_distance_m": 0.0024122961331158876
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.010182451456785202,
+        "min_surface_distance_m": 0.000957074633333832
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 60.68701264366508
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4842741866214983,
+    "edge_max": 3.80462897085797,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 86,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.009712274186313152,
+        "min_surface_distance_m": 0.0024122961331158876
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.010182451456785202,
+        "min_surface_distance_m": 0.000957074633333832
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 60.68701264366508
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4842741866214983,
+    "edge_max": 3.80462897085797,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 86,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.009712274186313152,
+        "min_surface_distance_m": 0.0024122961331158876
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.010182451456785202,
+        "min_surface_distance_m": 0.000957074633333832
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 60.68701264366508
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4338118924989047,
+    "edge_max": 3.7184895102761915,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 93,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.01078796200454235,
+        "min_surface_distance_m": 0.000374802912119776
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.010135483928024769,
+        "min_surface_distance_m": 0.0009954714914783835
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 62.57437581248581
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4171852932323281,
+    "edge_max": 3.7184895102761915,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 97,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.01078796200454235,
+        "min_surface_distance_m": 0.000374802912119776
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.010135483928024769,
+        "min_surface_distance_m": 0.0009954714914783835
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 62.89437581248581
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.386407163792827,
+    "edge_max": 3.4803134991916895,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 130,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.010164538398385048,
+        "min_surface_distance_m": 8.957144746091217e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.010506301186978817,
+        "min_surface_distance_m": 0.000513967068400234
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 63.548266416974364
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.463406039338371,
+    "edge_max": 3.3660870565550303,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 87,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011020995676517487,
+        "min_surface_distance_m": 0.00039964329334907234
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.00977017916738987,
+        "min_surface_distance_m": 0.0013753673993051052
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 63.71541926175356
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4655529018673954,
+    "edge_max": 3.3660870565550303,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 87,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011020995676517487,
+        "min_surface_distance_m": 0.00039964329334907234
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.00977017916738987,
+        "min_surface_distance_m": 0.0013753673993051052
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 63.71541926175356
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4189975471816525,
+    "edge_max": 3.3660870565550303,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 87,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011042678728699684,
+        "min_surface_distance_m": 0.00039964329334907234
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.00977017916738987,
+        "min_surface_distance_m": 0.0013753673993051052
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 63.82383452266455
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4332169205549665,
+    "edge_max": 3.3660870565550303,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 87,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011042678728699684,
+        "min_surface_distance_m": 0.00039964329334907234
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.00977017916738987,
+        "min_surface_distance_m": 0.0013753673993051052
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.62,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 63.82383452266455
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4835432768761514,
+    "edge_max": 3.7184895102761915,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 127,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.01078721322119236,
+        "min_surface_distance_m": 0.00015640554192941636
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.010135483928024769,
+        "min_surface_distance_m": 0.00013941459474153817
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 64.2837527562771
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4835432768761514,
+    "edge_max": 3.7184895102761915,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 145,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.01078721322119236,
+        "min_surface_distance_m": 0.0002097361139021814
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.010135483928024769,
+        "min_surface_distance_m": 0.0009415447129867971
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 66.66591976154595
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.399242633936762,
+    "edge_max": 3.2928152103944486,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 137,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.011359558440744877,
+        "min_surface_distance_m": 0.0001987325813388452
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.01059703528881073,
+        "min_surface_distance_m": 0.0003858315758407116
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 68.22079009473325
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.420800172879102,
+    "edge_max": 3.2928152103944486,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 138,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.011359558440744877,
+        "min_surface_distance_m": 0.0001987325813388452
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.01059703528881073,
+        "min_surface_distance_m": 0.0015437437687069178
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 69.69028472617269
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.485190177873388,
+    "edge_max": 4.084449051352346,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 73,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011563788168132305,
+        "min_surface_distance_m": 0.005497010424733162
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.011119028553366661,
+        "min_surface_distance_m": 0.0008587681222707033
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 70.25535335034132
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.485190177873388,
+    "edge_max": 4.084449051352346,
+    "edges_over_2": 12,
+    "bar_surface_crossing_face_pairs": 73,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011563788168132305,
+        "min_surface_distance_m": 0.005497010424733162
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.011119028553366661,
+        "min_surface_distance_m": 0.0008587681222707033
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 70.25535335034132
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4448077156880812,
+    "edge_max": 4.084449051352346,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 73,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011597946286201477,
+        "min_surface_distance_m": 0.005497010424733162
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.011325056664645672,
+        "min_surface_distance_m": 0.0008094909135252237
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 70.42614394068718
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4592058375237191,
+    "edge_max": 4.084449051352346,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 73,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011597946286201477,
+        "min_surface_distance_m": 0.005497010424733162
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.011325056664645672,
+        "min_surface_distance_m": 0.0008094909135252237
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 70.42614394068718
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.438398872267537,
+    "edge_max": 3.2928152103944486,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 183,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.011358696036040783,
+        "min_surface_distance_m": 9.626163227949291e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.01059703528881073,
+        "min_surface_distance_m": 0.0012945597991347313
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 72.98695193916559
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3640837173763094,
+    "edge_max": 3.7619941085360273,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 107,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.012899194844067097,
+        "min_surface_distance_m": 0.002340443665161729
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.011811492033302784,
+        "min_surface_distance_m": 0.0002118791890097782
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 75.86450661852956
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4703058123119384,
+    "edge_max": 3.633376213113916,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 77,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011215033009648323,
+        "min_surface_distance_m": 0.0032937945798039436
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.013662920333445072,
+        "min_surface_distance_m": 0.0026445824187248945
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 78.42715516299009
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4772982700379955,
+    "edge_max": 3.633376213113916,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 77,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011215033009648323,
+        "min_surface_distance_m": 0.0032937945798039436
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.013662920333445072,
+        "min_surface_distance_m": 0.0026445824187248945
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 78.42715516299009
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4171864930955886,
+    "edge_max": 3.633376213113916,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 77,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011247768998146057,
+        "min_surface_distance_m": 0.003292914479970932
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.013887480832636356,
+        "min_surface_distance_m": 0.0026967914309352636
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 79.5489015391469
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4382083163137744,
+    "edge_max": 3.633376213113916,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 77,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 1,
+        "max_depth_m": 0.011247768998146057,
+        "min_surface_distance_m": 0.003292914479970932
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 3,
+        "max_depth_m": 0.013887480832636356,
+        "min_surface_distance_m": 0.0026967914309352636
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 79.5489015391469
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4046715333950561,
+    "edge_max": 3.7619941085360273,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 134,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.014235835522413254,
+        "min_surface_distance_m": 0.00022627221187576652
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.013828995637595654,
+        "min_surface_distance_m": 0.0029757299926131964
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 85.4700536032021
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4294669818207995,
+    "edge_max": 3.2928152103944486,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 188,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.014046256430447102,
+        "min_surface_distance_m": 9.626163227949291e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 12,
+        "max_depth_m": 0.014120221138000488,
+        "min_surface_distance_m": 0.001195302582345903
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 87.07546878881753
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4129827993112936,
+    "edge_max": 3.4803134991916895,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 161,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.014356606639921665,
+        "min_surface_distance_m": 0.00032619445119053125
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 12,
+        "max_depth_m": 0.015073566697537899,
+        "min_surface_distance_m": 0.00039441074477508664
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 88.7211263814196
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4218242015815155,
+    "edge_max": 3.4803134991916895,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 165,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.01512129232287407,
+        "min_surface_distance_m": 0.00015562280896119773
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 11,
+        "max_depth_m": 0.013544307090342045,
+        "min_surface_distance_m": 0.0013912346912547946
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.6,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 90.4759432438761
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4472514553289837,
+    "edge_max": 3.429906210107734,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 78,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.015768174082040787,
+        "min_surface_distance_m": 0.0012090483214706182
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.014272905886173248,
+        "min_surface_distance_m": 0.0049670422449707985
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 91.04132110416889
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4661550898614106,
+    "edge_max": 3.429906210107734,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 78,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.015768174082040787,
+        "min_surface_distance_m": 0.0012090483214706182
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.014272905886173248,
+        "min_surface_distance_m": 0.0049670422449707985
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 91.04132110416889
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.493132371888707,
+    "edge_max": 3.429906210107734,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 78,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.015768174082040787,
+        "min_surface_distance_m": 0.0012090483214706182
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.014272905886173248,
+        "min_surface_distance_m": 0.0049670422449707985
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 91.04132110416889
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.495217620522505,
+    "edge_max": 3.429906210107734,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 78,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.015768174082040787,
+        "min_surface_distance_m": 0.0012090483214706182
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 2,
+        "max_depth_m": 0.014272905886173248,
+        "min_surface_distance_m": 0.0049670422449707985
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 91.04132110416889
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3964700085558752,
+    "edge_max": 3.7619941085360273,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 139,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.012607450596988201,
+        "min_surface_distance_m": 0.0026647397316992283
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.01592705398797989,
+        "min_surface_distance_m": 0.00031097818282432854
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.6,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 93.95295761793852
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4598922823119425,
+    "edge_max": 3.2406173463144574,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 97,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.01608290709555149,
+        "min_surface_distance_m": 0.0073094796389341354
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.017344225198030472,
+        "min_surface_distance_m": 2.7580548703554086e-05
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 103.25250155687333
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4598922823119425,
+    "edge_max": 3.2406173463144574,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 97,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.01608290709555149,
+        "min_surface_distance_m": 0.0073094796389341354
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.017344225198030472,
+        "min_surface_distance_m": 2.7580548703554086e-05
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 103.25250155687333
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4115395096720926,
+    "edge_max": 3.2406173463144574,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 98,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.01608290709555149,
+        "min_surface_distance_m": 0.007260095328092575
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.017344225198030472,
+        "min_surface_distance_m": 1.882959622889757e-05
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 103.27324038386345
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.426773963643042,
+    "edge_max": 3.2406173463144574,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 98,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.01608290709555149,
+        "min_surface_distance_m": 0.007260095328092575
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.017344225198030472,
+        "min_surface_distance_m": 1.882959622889757e-05
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 103.27324038386345
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4482589968739816,
+    "edge_max": 3.6507495838346333,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 98,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.020264821127057076,
+        "min_surface_distance_m": 0.004316055681556463
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.021719137206673622,
+        "min_surface_distance_m": 0.00034124753437936306
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 121.61495285123587
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4648776680403408,
+    "edge_max": 3.6507495838346333,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 98,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.020264821127057076,
+        "min_surface_distance_m": 0.004316055681556463
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.021719137206673622,
+        "min_surface_distance_m": 0.00034124753437936306
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 121.61495285123587
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4858135839338829,
+    "edge_max": 3.6507495838346333,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 98,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.020264821127057076,
+        "min_surface_distance_m": 0.004316055681556463
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.021719137206673622,
+        "min_surface_distance_m": 0.00024065340403467417
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 121.61495285123587
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4858135839338829,
+    "edge_max": 3.6507495838346333,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 98,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.020264821127057076,
+        "min_surface_distance_m": 0.004316055681556463
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.021719137206673622,
+        "min_surface_distance_m": 0.00024065340403467417
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 121.61495285123587
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4209059182497488,
+    "edge_max": 3.0528206364466035,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 95,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.02302667684853077,
+        "min_surface_distance_m": 0.0006467284983955324
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.022631371393799782,
+        "min_surface_distance_m": 0.0006560434703715146
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 123.52063640709966
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4245410877608724,
+    "edge_max": 3.0528206364466035,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 95,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.02302667684853077,
+        "min_surface_distance_m": 0.0006467284983955324
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.022631371393799782,
+        "min_surface_distance_m": 0.0006560434703715146
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 123.52063640709966
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3845214174126026,
+    "edge_max": 3.0528206364466035,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 95,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.023060506209731102,
+        "min_surface_distance_m": 0.0006467284983955324
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.022800762206315994,
+        "min_surface_distance_m": 0.0006560434703715146
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 123.68978321310132
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3973358577449742,
+    "edge_max": 3.0528206364466035,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 95,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.023060506209731102,
+        "min_surface_distance_m": 0.0006467284983955324
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.022800762206315994,
+        "min_surface_distance_m": 0.0006560434703715146
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.62,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 123.68978321310132
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4068373620864987,
+    "edge_max": 3.2719096240316743,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 182,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 15,
+        "max_depth_m": 0.02189888060092926,
+        "min_surface_distance_m": 0.0015904316678643227
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 11,
+        "max_depth_m": 0.020110156387090683,
+        "min_surface_distance_m": 3.651363294920884e-05
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 125.96292100608349
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4208810348945096,
+    "edge_max": 3.2719096240316743,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 184,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 15,
+        "max_depth_m": 0.02189888060092926,
+        "min_surface_distance_m": 0.00164114183280617
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 11,
+        "max_depth_m": 0.020110156387090683,
+        "min_surface_distance_m": 3.651363294920884e-05
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 126.1837732040137
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4525753469128373,
+    "edge_max": 3.2719096240316743,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 212,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 19,
+        "max_depth_m": 0.02189888060092926,
+        "min_surface_distance_m": 0.0006153226713649929
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 18,
+        "max_depth_m": 0.020110156387090683,
+        "min_surface_distance_m": 3.651363294920884e-05
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 127.1927902102843
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4497720980216084,
+    "edge_max": 3.2719096240316743,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 212,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 17,
+        "max_depth_m": 0.02189888060092926,
+        "min_surface_distance_m": 0.0007012375863268971
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 15,
+        "max_depth_m": 0.020110156387090683,
+        "min_surface_distance_m": 3.651363294920884e-05
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 127.29588810823859
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4309379911137299,
+    "edge_max": 3.1628951909361414,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 157,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.023840369656682014,
+        "min_surface_distance_m": 0.00016880557814147323
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.022517723962664604,
+        "min_surface_distance_m": 0.00037499715108424425
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 132.21184486471117
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.397855338574568,
+    "edge_max": 3.1628951909361414,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 143,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.023841341957449913,
+        "min_surface_distance_m": 0.0014143052976578474
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02253061905503273,
+        "min_surface_distance_m": 0.00037499715108424425
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 132.34387614443898
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4173564278958002,
+    "edge_max": 3.1628951909361414,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 143,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.023841341957449913,
+        "min_surface_distance_m": 0.0014143052976578474
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02253061905503273,
+        "min_surface_distance_m": 0.00037499715108424425
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 132.34387614443898
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4367128256478041,
+    "edge_max": 3.1628951909361414,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 166,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.023840369656682014,
+        "min_surface_distance_m": 0.0001242086145794019
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.022517723962664604,
+        "min_surface_distance_m": 0.00021884430316276848
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 132.7444614472054
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3988217868918347,
+    "edge_max": 3.807945572317167,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 175,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 13,
+        "max_depth_m": 0.02397315762937069,
+        "min_surface_distance_m": 0.0002003624103963375
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 16,
+        "max_depth_m": 0.01845029927790165,
+        "min_surface_distance_m": 0.0008544186712242663
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 134.89109055232257
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.486115282411795,
+    "edge_max": 3.5668831976563324,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 145,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.025592831894755363,
+        "min_surface_distance_m": 0.000224233532208018
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02421366423368454,
+        "min_surface_distance_m": 0.000265947834122926
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 139.88329687472432
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.486115282411795,
+    "edge_max": 3.5668831976563324,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 140,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.025592831894755363,
+        "min_surface_distance_m": 0.000224233532208018
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02421366423368454,
+        "min_surface_distance_m": 0.0011547728208824992
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 140.5498868588358
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.447989291724306,
+    "edge_max": 3.5668831976563324,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 134,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.025593793019652367,
+        "min_surface_distance_m": 0.0006499136216007173
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02421366423368454,
+        "min_surface_distance_m": 0.001728926901705563
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 140.7636773803085
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.433544806903691,
+    "edge_max": 3.5668831976563324,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 136,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.025593793019652367,
+        "min_surface_distance_m": 0.0006499136216007173
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02421366423368454,
+        "min_surface_distance_m": 0.001728926901705563
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 140.9236773803085
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4545304055533428,
+    "edge_max": 3.528925133491779,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 111,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.025174224749207497,
+        "min_surface_distance_m": 0.0006652097217738628
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.026346469298005104,
+        "min_surface_distance_m": 0.001627677003853023
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 142.56555889464914
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4693671393320298,
+    "edge_max": 3.528925133491779,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 111,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.025174224749207497,
+        "min_surface_distance_m": 0.0006652097217738628
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.026346469298005104,
+        "min_surface_distance_m": 0.001627677003853023
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 142.56555889464914
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.5011429260650369,
+    "edge_max": 3.528925133491779,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 111,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.025174224749207497,
+        "min_surface_distance_m": 0.0006652097217738628
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.026346469298005104,
+        "min_surface_distance_m": 0.001627677003853023
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 142.57698815529952
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.5011429260650369,
+    "edge_max": 3.528925133491779,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 111,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.025174224749207497,
+        "min_surface_distance_m": 0.0006652097217738628
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 6,
+        "max_depth_m": 0.026346469298005104,
+        "min_surface_distance_m": 0.001627677003853023
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 142.57698815529952
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.409898760142671,
+    "edge_max": 3.3921140668035377,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 212,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 12,
+        "max_depth_m": 0.025784166529774666,
+        "min_surface_distance_m": 0.0004143117694184184
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 12,
+        "max_depth_m": 0.014356084167957306,
+        "min_surface_distance_m": 0.0005408845609053969
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 146.5298941219598
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4212067503212564,
+    "edge_max": 3.3921140668035377,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 219,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 13,
+        "max_depth_m": 0.025784166529774666,
+        "min_surface_distance_m": 0.00011882225953740999
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 15,
+        "max_depth_m": 0.013905179686844349,
+        "min_surface_distance_m": 0.0006231421721167862
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 147.18860325541348
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.3858139308558957,
+    "edge_max": 3.807945572317167,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 174,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 15,
+        "max_depth_m": 0.026027750223875046,
+        "min_surface_distance_m": 0.0002003624103963375
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 17,
+        "max_depth_m": 0.02646905742585659,
+        "min_surface_distance_m": 0.0017435419140383601
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 148.35753742612897
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.475211749415085,
+    "edge_max": 3.4684356365711158,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 102,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.028197001665830612,
+        "min_surface_distance_m": 3.4814940590877086e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.026163440197706223,
+        "min_surface_distance_m": 0.00021328347793314606
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 149.40094850267283
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4807206399765191,
+    "edge_max": 3.4684356365711158,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 102,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.028197001665830612,
+        "min_surface_distance_m": 3.4814940590877086e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.026163440197706223,
+        "min_surface_distance_m": 0.00021328347793314606
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 149.40094850267283
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4171875918716619,
+    "edge_max": 3.4684356365711158,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 102,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.028223486617207527,
+        "min_surface_distance_m": 3.4814940590877086e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.026206452399492264,
+        "min_surface_distance_m": 0.00021328347793314606
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 149.5333732595574
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4401810319817163,
+    "edge_max": 3.4684356365711158,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 102,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.028223486617207527,
+        "min_surface_distance_m": 3.4814940590877086e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.026206452399492264,
+        "min_surface_distance_m": 0.00021328347793314606
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.6,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 149.5333732595574
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.487351798909628,
+    "edge_max": 3.888374442798178,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 99,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.028409671038389206,
+        "min_surface_distance_m": 0.0005505995359271765
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.024190286174416542,
+        "min_surface_distance_m": 0.0002754228771664202
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 150.62907463505863
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.487351798909628,
+    "edge_max": 3.888374442798178,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 99,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.028409671038389206,
+        "min_surface_distance_m": 0.0005505995359271765
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.024190286174416542,
+        "min_surface_distance_m": 0.0002754228771664202
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 150.62907463505863
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4526582185228862,
+    "edge_max": 3.888374442798178,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 99,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.02844380773603916,
+        "min_surface_distance_m": 0.0005505995359271765
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.024264752864837646,
+        "min_surface_distance_m": 0.0002754228771664202
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 150.7997581233084
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4640027065184609,
+    "edge_max": 3.888374442798178,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 99,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 5,
+        "max_depth_m": 0.02844380773603916,
+        "min_surface_distance_m": 0.0005505995359271765
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 4,
+        "max_depth_m": 0.024264752864837646,
+        "min_surface_distance_m": 0.0002754228771664202
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 150.7997581233084
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4731884642539217,
+    "edge_max": 3.3476619009323128,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 115,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.0283540990203619,
+        "min_surface_distance_m": 0.0012470303336158395
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.027624430134892464,
+        "min_surface_distance_m": 0.0004480757634155452
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 152.4669315021485
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4731884642539217,
+    "edge_max": 3.3476619009323128,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 115,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.0283540990203619,
+        "min_surface_distance_m": 0.0012470303336158395
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.027624430134892464,
+        "min_surface_distance_m": 0.0004480757634155452
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 152.4669315021485
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4199204188972507,
+    "edge_max": 3.3476619009323128,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 115,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.0283540990203619,
+        "min_surface_distance_m": 0.0012473106617107987
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.027624430134892464,
+        "min_surface_distance_m": 0.0004480757634155452
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 152.46726789586245
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4445679304188257,
+    "edge_max": 3.3476619009323128,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 115,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 8,
+        "max_depth_m": 0.0283540990203619,
+        "min_surface_distance_m": 0.0012473106617107987
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.027624430134892464,
+        "min_surface_distance_m": 0.0004480757634155452
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.6,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 152.46726789586245
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4871047403322089,
+    "edge_max": 3.620230331043688,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 137,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.021156663075089455,
+        "min_surface_distance_m": 0.002168248873203993
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.028021907433867455,
+        "min_surface_distance_m": 0.00011596877448027954
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 153.67143581718207
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.507337648816602,
+    "edge_max": 3.620230331043688,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 137,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.021156663075089455,
+        "min_surface_distance_m": 0.002168248873203993
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.028021907433867455,
+        "min_surface_distance_m": 0.00011596877448027954
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 153.7448123053481
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4803550173729478,
+    "edge_max": 3.741613995305795,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 108,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02850080281496048,
+        "min_surface_distance_m": 0.002219211310148239
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.027019226923584938,
+        "min_surface_distance_m": 0.0021276669576764107
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 153.80706764698027
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4861359315062963,
+    "edge_max": 3.741613995305795,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 108,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02850080281496048,
+        "min_surface_distance_m": 0.002219211310148239
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.027019226923584938,
+        "min_surface_distance_m": 0.0021276669576764107
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 153.80706764698027
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.5095236625998285,
+    "edge_max": 3.741613995305795,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 108,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02850080281496048,
+        "min_surface_distance_m": 0.002219211310148239
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.027019226923584938,
+        "min_surface_distance_m": 0.0021276669576764107
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 153.90230427297857
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.5095236625998285,
+    "edge_max": 3.741613995305795,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 108,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 7,
+        "max_depth_m": 0.02850080281496048,
+        "min_surface_distance_m": 0.002219211310148239
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.027019226923584938,
+        "min_surface_distance_m": 0.0021276669576764107
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 153.90230427297857
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.5236875090681,
+    "edge_max": 3.620230331043688,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 137,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.021156663075089455,
+        "min_surface_distance_m": 0.002202407456934452
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.028021907433867455,
+        "min_surface_distance_m": 0.00011596877448027954
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 153.94930120833962
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.5236875090681,
+    "edge_max": 3.620230331043688,
+    "edges_over_2": 8,
+    "bar_surface_crossing_face_pairs": 137,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.021156663075089455,
+        "min_surface_distance_m": 0.002202407456934452
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.028021907433867455,
+        "min_surface_distance_m": 0.00011596877448027954
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 153.94930120833962
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4373622100505392,
+    "edge_max": 3.558904174257459,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 208,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 18,
+        "max_depth_m": 0.02551157958805561,
+        "min_surface_distance_m": 0.0013415904249995947
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 17,
+        "max_depth_m": 0.02783634141087532,
+        "min_surface_distance_m": 0.0007783908513374627
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 157.4316155643761
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4492126663978406,
+    "edge_max": 3.3921140668035377,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 248,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 17,
+        "max_depth_m": 0.026348989456892014,
+        "min_surface_distance_m": 4.1707004129420966e-05
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 18,
+        "max_depth_m": 0.02742280624806881,
+        "min_surface_distance_m": 0.0006038325955159962
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 157.67863035496325
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4449171858270888,
+    "edge_max": 3.3921140668035377,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 233,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 17,
+        "max_depth_m": 0.026348989456892014,
+        "min_surface_distance_m": 0.00011385670950403437
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 17,
+        "max_depth_m": 0.02800923027098179,
+        "min_surface_distance_m": 0.00046560197370126843
+      }
+    },
+    "parameters": [
+      -0.17,
+      1.58,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 159.24487372335045
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4209022327314067,
+    "edge_max": 3.558904174257459,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 186,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 14,
+        "max_depth_m": 0.023157386109232903,
+        "min_surface_distance_m": 0.0001563558034831658
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 13,
+        "max_depth_m": 0.029063865542411804,
+        "min_surface_distance_m": 0.00037581572541967034
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      -0.25,
+      -0.3,
+      -1.15
+    ],
+    "score": 160.65030658256262
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4170880711732916,
+    "edge_max": 3.807945572317167,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 178,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 14,
+        "max_depth_m": 0.029515719041228294,
+        "min_surface_distance_m": 0.0006279468070715666
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 14,
+        "max_depth_m": 0.028818052262067795,
+        "min_surface_distance_m": 0.0009557827725075185
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      -0.25,
+      -0.65,
+      -0.8
+    ],
+    "score": 162.9655345331505
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4169870365240516,
+    "edge_max": 3.558904174257459,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 179,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 13,
+        "max_depth_m": 0.025577116757631302,
+        "min_surface_distance_m": 0.0009849058697000146
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 11,
+        "max_depth_m": 0.030438654124736786,
+        "min_surface_distance_m": 0.0003795663360506296
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      -0.25,
+      -0.3,
+      -0.8
+    ],
+    "score": 167.69515766732394
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4387864103781243,
+    "edge_max": 3.558904174257459,
+    "edges_over_2": 11,
+    "bar_surface_crossing_face_pairs": 213,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 17,
+        "max_depth_m": 0.030260827392339706,
+        "min_surface_distance_m": 0.0004846071533393115
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 16,
+        "max_depth_m": 0.025059452280402184,
+        "min_surface_distance_m": 8.65180918481201e-05
+      }
+    },
+    "parameters": [
+      -0.15,
+      1.58,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 168.9256655457057
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4360945117917452,
+    "edge_max": 3.4504875626575435,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 154,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.03181568533182144,
+        "min_surface_distance_m": 0.0012687500566244125
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.021101150661706924,
+        "min_surface_distance_m": 0.0002801705850288272
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      0,
+      -0.3,
+      -0.8
+    ],
+    "score": 172.9209267270565
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4520828671664023,
+    "edge_max": 3.4504875626575435,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 154,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.03181568533182144,
+        "min_surface_distance_m": 0.0012687500566244125
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.021101150661706924,
+        "min_surface_distance_m": 0.0002801705850288272
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      0,
+      -0.3,
+      -1.15
+    ],
+    "score": 172.9209267270565
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.488685652279322,
+    "edge_max": 3.4504875626575435,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 154,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.03181568533182144,
+        "min_surface_distance_m": 0.0012687500566244125
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.021088387817144394,
+        "min_surface_distance_m": 0.0002801705850288272
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      0,
+      -0.65,
+      -0.8
+    ],
+    "score": 172.9209267270565
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4952495152649226,
+    "edge_max": 3.4504875626575435,
+    "edges_over_2": 9,
+    "bar_surface_crossing_face_pairs": 154,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 10,
+        "max_depth_m": 0.03181568533182144,
+        "min_surface_distance_m": 0.0012687500566244125
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 9,
+        "max_depth_m": 0.021088387817144394,
+        "min_surface_distance_m": 0.0002801705850288272
+      }
+    },
+    "parameters": [
+      -0.19,
+      1.58,
+      0,
+      -0.65,
+      -1.15
+    ],
+    "score": 172.9209267270565
+  },
+  {
+    "edge_count": 1281,
+    "edge_p95": 1.4213186347273157,
+    "edge_max": 3.807945572317167,
+    "edges_over_2": 10,
+    "bar_surface_crossing_face_pairs": 183,
+    "hands": {
+      "L": {
+        "sampled_vertices": 96,
+        "vertices_inside_over_1mm": 13,
+        "max_depth_m": 0.027868513017892838,
+        "min_surface_distance_m": 0.00021764071425423026
+      },
+      "R": {
+        "sampled_vertices": 98,
+        "vertices_inside_over_1mm": 14,
+        "max_depth_m": 0.03219572827219963,
+        "min_surface_distance_m": 0.0005678184097632766
+      }
+    },
+    "parameters": [
+      -0.13,
+      1.58,
+      -0.25,
+      -0.65,
+      -1.15
+    ],
+    "score": 176.30002345271407
+  }
+]

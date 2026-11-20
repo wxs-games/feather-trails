@@ -1,0 +1,8 @@
+{
+  "triangles": 8598,
+  "vertices": 4301,
+  "uv_layers": 1,
+  "unweighted": 0,
+  "groups": 19,
+  "limitations": "Voxel union of full character; weights transferred automatically; visual continuity and pose deformation need review."
+}

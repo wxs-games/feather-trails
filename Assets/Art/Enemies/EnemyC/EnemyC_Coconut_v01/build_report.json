@@ -1,0 +1,42 @@
+{
+ "raw": {
+  "verts": 11064,
+  "tris": 20940,
+  "boundaryEdges": 1712
+ },
+ "scan_center": [
+  0.7919,
+  -0.5446,
+  0.4534
+ ],
+ "scan_radius": 0.1114,
+ "base": {
+  "verts": 642,
+  "tris": 1280,
+  "boundaryEdges": 0
+ },
+ "low": {
+  "verts": 452,
+  "tris": 900,
+  "boundaryEdges": 0
+ },
+ "dims": [
+  0.213,
+  0.2291,
+  0.2195
+ ],
+ "normal": "E:\\desktop\\UnityXiangMu\\Weixin\\Temp\\coconut_build3\\coconut_normal_512.png",
+ "final_bbox": [
+  [
+   -0.1065,
+   -0.1146,
+   -0.1097
+  ],
+  [
+   0.1065,
+   0.1146,
+   0.1097
+  ]
+ ],
+ "fbx_mb": 0.04
+}

@@ -1,0 +1,12 @@
+frame=4 original_min=0.00455 root_correction=0.00045
+frame=5 original_min=0.00228 root_correction=0.00272
+frame=6 original_min=0.00109 root_correction=0.00391
+frame=7 original_min=0.00144 root_correction=0.00356
+frame=8 original_min=0.00338 root_correction=0.00162
+frame=20 original_min=-0.01001 root_correction=0.01501
+frame=42 original_min=-0.04128 root_correction=0.04628
+frame=43 original_min=-0.02467 root_correction=0.02967
+frame=45 original_min=0.00109 root_correction=0.00391
+frame=46 original_min=-0.01217 root_correction=0.01717
+frame=47 original_min=-0.01252 root_correction=0.01752
+frame=48 original_min=0.00071 root_correction=0.00429

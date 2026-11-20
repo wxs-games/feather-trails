@@ -1,0 +1,32 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+if(scene.path!="Assets/Art/Enemies/PigRider/UnityGripPreview_v01/PigRider_Grip_Preview.unity") throw new System.Exception("Wrong preview scene");
+UnityEngine.GameObject assembly=null; UnityEngine.Camera camera=null;
+foreach(var root in scene.GetRootGameObjects()) { if(root.name=="PigRider_Preview_Assembly") assembly=root; if(root.GetComponent<UnityEngine.Camera>()!=null) camera=root.GetComponent<UnityEngine.Camera>(); }
+var rider=assembly.transform.GetChild(0).gameObject;
+var assetPath="Assets/Art/Enemies/PigRider/UnityGripPreview_v01/Pig_Grip_Animated.fbx";
+UnityEngine.AnimationClip ride=null,release=null;
+foreach(var asset in UnityEditor.AssetDatabase.LoadAllAssetsAtPath(assetPath)){ var clip=asset as UnityEngine.AnimationClip;if(clip!=null&&clip.name=="Ride_Grip_Hold")ride=clip;if(clip!=null&&clip.name=="Dismount_Release_Hands")release=clip; }
+var folder="Assets/Art/Enemies/PigRider/UnityGripPreview_v01/Evidence";
+System.IO.Directory.CreateDirectory(folder);
+var initialPosition=camera.transform.position;var initialRotation=camera.transform.rotation;
+assembly.transform.rotation=UnityEngine.Quaternion.Euler(0,90,0);
+System.Action<string,int,int> capture=(name,width,height)=> {
+ var texture=new UnityEngine.RenderTexture(width,height,24,UnityEngine.RenderTextureFormat.ARGB32);
+ var previousActive=UnityEngine.RenderTexture.active;var previousTarget=camera.targetTexture;
+ var image=new UnityEngine.Texture2D(width,height,UnityEngine.TextureFormat.RGB24,false);
+ try {camera.targetTexture=texture;camera.Render();UnityEngine.RenderTexture.active=texture;image.ReadPixels(new UnityEngine.Rect(0,0,width,height),0,0);image.Apply();System.IO.File.WriteAllBytes(folder+"/"+name+".png",image.EncodeToPNG());}
+ finally {camera.targetTexture=previousTarget;UnityEngine.RenderTexture.active=previousActive;texture.Release();UnityEngine.Object.DestroyImmediate(texture);UnityEngine.Object.DestroyImmediate(image);}
+};
+ride.SampleAnimation(rider,0);capture("Unity_Phone_1080x1920_Ride",1080,1920);
+camera.transform.position=UnityEngine.Vector3.up+new UnityEngine.Vector3(0,4.5f,-4.5f/UnityEngine.Mathf.Tan(55*UnityEngine.Mathf.Deg2Rad));
+camera.transform.rotation=UnityEngine.Quaternion.Euler(55,0,0);
+for(int heading=0;heading<360;heading+=45) {
+ assembly.transform.rotation=UnityEngine.Quaternion.Euler(0,90+heading,0);
+ ride.SampleAnimation(rider,0);capture("Unity_"+heading.ToString("D3")+"_Ride",540,960);
+ release.SampleAnimation(rider,release.length*.5f);capture("Unity_"+heading.ToString("D3")+"_ReleaseMid",540,960);
+ release.SampleAnimation(rider,release.length);capture("Unity_"+heading.ToString("D3")+"_HandsClear",540,960);
+}
+ride.SampleAnimation(rider,0);assembly.transform.rotation=UnityEngine.Quaternion.Euler(0,90,0);camera.transform.position=initialPosition;camera.transform.rotation=initialRotation;
+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);
+UnityEditor.AssetDatabase.Refresh();
+return new{scene=scene.path,captures=25,rideLength=ride.length,releaseLength=release.length,pigTriangles=rider.GetComponentInChildren<UnityEngine.SkinnedMeshRenderer>().sharedMesh.triangles.Length/3};

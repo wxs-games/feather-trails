@@ -1,0 +1,28 @@
+{
+  "default_file": "Pig_Rider_Grip_States_v01.blend",
+  "default_action": "Ride_Grip_Hold",
+  "ride_frame_range": [
+    1,
+    61
+  ],
+  "ride_max_vertex_variation_m": 0.0,
+  "ride_bake_error_m": 2.6656007498500226e-07,
+  "release_action": "Dismount_Release_Hands",
+  "release_frame_range": [
+    1,
+    21
+  ],
+  "release_bake_max_error_m": 2.980232238769531e-07,
+  "baked_constraints": 4,
+  "runtime_external_ik_dependency": false,
+  "triangles": 7714,
+  "bones": 29,
+  "rules": {
+    "riding": "Always hold the handlebar. No opening/lifting keys in the riding action.",
+    "dismount": "Separate one-shot release/lift action; only selected when dismounting."
+  },
+  "limitations": [
+    "Hand release/lift only; full-body jump-off/vehicle entry/walk/attack not authored in this task.",
+    "Blender action previews only; no Unity Animator transition or gameplay integration made."
+  ]
+}

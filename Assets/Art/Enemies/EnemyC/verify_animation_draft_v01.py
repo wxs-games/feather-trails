@@ -1,0 +1,2 @@
+import bpy,os
+p=r'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyC\OptimizedGorilla_v02\AnimationDraft_v01';bpy.ops.wm.open_mainfile(filepath=os.path.join(p,'EnemyC_Animation_Draft.blend'));print('ACTIONS',[(a.name,tuple(a.frame_range)) for a in bpy.data.actions if a.name.startswith('EnemyC_')]);o=bpy.data.objects['Gorilla_Retopology_Test'];o.data.calc_loop_triangles();print('TRIANGLES',len(o.data.loop_triangles));print('IMAGES',[(n.image.name,tuple(n.image.size),n.image.has_data) for n in o.active_material.node_tree.nodes if n.type=='TEX_IMAGE' and n.image]);

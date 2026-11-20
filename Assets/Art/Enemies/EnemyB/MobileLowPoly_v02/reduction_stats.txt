@@ -1,0 +1,5 @@
+source_triangles=21484
+mobile_triangles=9940
+reduction_percent=53.7
+mesh_objects=60
+rig=none

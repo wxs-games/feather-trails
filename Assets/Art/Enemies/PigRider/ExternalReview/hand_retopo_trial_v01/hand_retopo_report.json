@@ -1,0 +1,21 @@
+{
+  "before": {
+    "vertices": 3454,
+    "polygons": 6904,
+    "triangles": 6904,
+    "quads": 0,
+    "hand_vertices": 194,
+    "uv_layers": 1
+  },
+  "after": {
+    "vertices": 3454,
+    "polygons": 6863,
+    "triangles": 6904,
+    "quads": 41,
+    "uv_layers": 1,
+    "unweighted": 0
+  },
+  "eligible_triangles": 349,
+  "quads_created": 41,
+  "scope": "local triangle-to-quad pass; no finger separation, no animation contact verification"
+}

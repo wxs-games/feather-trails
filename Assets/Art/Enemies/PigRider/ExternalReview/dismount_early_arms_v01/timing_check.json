@@ -1,0 +1,7 @@
+{
+  "motion_start_frame": 15,
+  "lowering_start_frame": 15,
+  "lowering_complete_frame": 23,
+  "fps": 30,
+  "limitation": "Trial requires Unity visual and vehicle overlap verification."
+}

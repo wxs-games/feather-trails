@@ -1,0 +1,18 @@
+if(!UnityEditor.EditorApplication.isPlaying)throw new System.Exception("Preview must be running");
+var a=UnityEngine.Object.FindFirstObjectByType<UnityEngine.Animator>();var camera=UnityEngine.Camera.main;
+var folder="Assets/Art/Enemies/PigRider/UnityWalkChargePreview_v01/Evidence/GripRefined";System.IO.Directory.CreateDirectory(folder);
+var requested=UnityEditor.EditorApplication.timeSinceStartup;double start=-1,last=-1;int index=0;var timeline=new System.Text.StringBuilder();UnityEditor.EditorApplication.CallbackFunction tick=null;
+tick=()=>{try{
+ if(!UnityEditor.EditorApplication.isPlaying||a==null){UnityEditor.EditorApplication.update-=tick;return;}
+ var now=UnityEditor.EditorApplication.timeSinceStartup;var state=a.GetCurrentAnimatorStateInfo(0);
+ if(start<0){if(state.IsName("Ride_Grip_Hold")&&state.normalizedTime<.2f)start=now;else if(now-requested>10)throw new System.Exception("Ride state did not begin");else return;}
+ if(now-last<1.0/15.0)return;last=now;
+ var rt=new UnityEngine.RenderTexture(540,960,24);var old=UnityEngine.RenderTexture.active;var oldTarget=camera.targetTexture;var image=new UnityEngine.Texture2D(540,960,UnityEngine.TextureFormat.RGB24,false);
+ try{camera.targetTexture=rt;camera.Render();UnityEngine.RenderTexture.active=rt;image.ReadPixels(new UnityEngine.Rect(0,0,540,960),0,0);image.Apply();System.IO.File.WriteAllBytes(folder+"/frame_"+index.ToString("D3")+".png",image.EncodeToPNG());}
+ finally{camera.targetTexture=oldTarget;UnityEngine.RenderTexture.active=old;rt.Release();UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(image);}
+ timeline.AppendLine(index+" elapsed="+(now-start).ToString("F3")+" state="+state.shortNameHash+" normalized="+state.normalizedTime.ToString("F3"));index++;
+ if(now-start>=8){UnityEditor.EditorApplication.update-=tick;System.IO.File.WriteAllText(folder+"/capture_timeline.txt",timeline.ToString());UnityEditor.AssetDatabase.Refresh();}
+}catch(System.Exception ex){UnityEditor.EditorApplication.update-=tick;UnityEngine.Debug.LogException(ex);System.IO.File.WriteAllText(folder+"/capture_error.txt",ex.ToString());}};
+UnityEditor.EditorApplication.update+=tick;return "Grip refined capture scheduled";
+
+

@@ -1,0 +1,22 @@
+var original="Assets/Art/Enemies/PigRider/UnityGripPreview_v01/PigRider_Grip_Preview.unity";
+var dest="Assets/Art/Enemies/PigRider/UnityDismountPreview_v02/PigRider_Dismount_Trial.unity";
+if(UnityEditor.EditorApplication.isPlaying)throw new System.Exception("Exit Play first");
+if(UnityEngine.SceneManagement.SceneManager.GetActiveScene().isDirty)throw new System.Exception("Unsaved scene preserved");
+if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(dest)!=null)throw new System.Exception("Preview exists");
+UnityEditor.AssetDatabase.Refresh(UnityEditor.ImportAssetOptions.ForceSynchronousImport);
+var modelPath="Assets/Art/Enemies/PigRider/UnityDismountPreview_v02/Pig_Dismount_Trial.fbx";
+var importer=(UnityEditor.ModelImporter)UnityEditor.AssetImporter.GetAtPath(modelPath);importer.animationType=UnityEditor.ModelImporterAnimationType.Generic;var definitions=importer.defaultClipAnimations;
+foreach(var clip in definitions){var i=clip.name.LastIndexOf('|');if(i>=0)clip.name=clip.name.Substring(i+1);clip.loopTime=clip.name=="Ride_Grip_Hold";}importer.clipAnimations=definitions;importer.SaveAndReimport();
+UnityEngine.AnimationClip ride=null,jump=null;foreach(var a in UnityEditor.AssetDatabase.LoadAllAssetsAtPath(modelPath)){var c=a as UnityEngine.AnimationClip;if(c!=null&&c.name=="Ride_Grip_Hold")ride=c;if(c!=null&&c.name=="Dismount_Arms_Down_Trial")jump=c;}
+if(ride==null||jump==null)throw new System.Exception("Missing imported animation");
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(original,UnityEditor.SceneManagement.OpenSceneMode.Single);
+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene,dest,true);scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(dest,UnityEditor.SceneManagement.OpenSceneMode.Single);
+UnityEngine.GameObject assembly=null;foreach(var go in scene.GetRootGameObjects())if(go.name=="PigRider_Preview_Assembly")assembly=go;
+var old=assembly.transform.Find("Pig_Animated_Separate");if(old==null)throw new System.Exception("Missing original preview rider");
+var replacement=(UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelPath));replacement.name="Pig_Dismount_Trial";replacement.transform.SetParent(assembly.transform,false);
+var material=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Material>("Assets/Art/Enemies/PigRider/UnityGripPreview_v01/Materials/Pig_Retopo_Baked.mat");foreach(var renderer in replacement.GetComponentsInChildren<UnityEngine.SkinnedMeshRenderer>()){renderer.sharedMaterial=material;renderer.quality=UnityEngine.SkinQuality.Bone4;renderer.updateWhenOffscreen=true;}
+var controller=UnityEditor.Animations.AnimatorController.CreateAnimatorControllerAtPath("Assets/Art/Enemies/PigRider/UnityDismountPreview_v02/Dismount_Trial.controller");var sm=controller.layers[0].stateMachine;var a1=sm.AddState("Ride_Grip_Hold");a1.motion=ride;var a2=sm.AddState("Dismount_Arms_Down_Trial");a2.motion=jump;sm.defaultState=a1;
+var animator=replacement.GetComponent<UnityEngine.Animator>();if(animator==null)animator=replacement.AddComponent<UnityEngine.Animator>();animator.runtimeAnimatorController=controller;animator.applyRootMotion=false;ride.SampleAnimation(replacement,0);
+UnityEngine.Object.DestroyImmediate(old.gameObject);UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);UnityEditor.AssetDatabase.SaveAssets();
+return new{scene=dest,ride=ride.length,jump=jump.length};
+

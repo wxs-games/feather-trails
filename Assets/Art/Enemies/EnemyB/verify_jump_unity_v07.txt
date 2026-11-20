@@ -1,0 +1,14 @@
+var path="Assets/Art/Enemies/EnemyB/JumpAnimationTrial_v07/Buffalo_Jump_Trial_v07.fbx";
+UnityEditor.AssetDatabase.ImportAsset(path,UnityEditor.ImportAssetOptions.ForceSynchronousImport);
+var asset=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(path);UnityEngine.AnimationClip clip=null;
+foreach(var a in UnityEditor.AssetDatabase.LoadAllAssetsAtPath(path)){var c=a as UnityEngine.AnimationClip;if(c!=null&&!c.name.StartsWith("__preview__"))clip=c;}
+if(asset==null||clip==null)throw new System.Exception("Missing model or clip");
+var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();var obj=(UnityEngine.GameObject)UnityEngine.Object.Instantiate(asset);UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(obj,scene);
+try{
+ UnityEngine.Transform thigh=null,shin=null,foot=null,root=null;foreach(var t in obj.GetComponentsInChildren<UnityEngine.Transform>(true)){if(t.name=="thigh.L")thigh=t;if(t.name=="shin.L")shin=t;if(t.name=="foot.L")foot=t;if(t.name=="root")root=t;}
+ if(thigh==null||shin==null||foot==null||root==null)throw new System.Exception("Missing leg bone");
+ clip.SampleAnimation(obj,0f);var thighRest=thigh.localRotation;var shinRest=shin.localRotation;var footRest=foot.localRotation;
+ var report=new System.Text.StringBuilder();foreach(float t in new[]{0f,.3f,.6f,.967f,1.333f,1.433f,1.6f}){clip.SampleAnimation(obj,t);report.AppendLine("time="+t.ToString("F3")+" thigh_delta_deg="+UnityEngine.Quaternion.Angle(thighRest,thigh.localRotation).ToString("F1")+" shin_delta_deg="+UnityEngine.Quaternion.Angle(shinRest,shin.localRotation).ToString("F1")+" foot_delta_deg="+UnityEngine.Quaternion.Angle(footRest,foot.localRotation).ToString("F1")+" root_world="+root.position.ToString("F4"));}
+ var result="clip="+clip.name+" len="+clip.length+" curves="+UnityEditor.AnimationUtility.GetCurveBindings(clip).Length+"\n"+report;
+ System.IO.File.WriteAllText("Assets/Art/Enemies/EnemyB/JumpAnimationTrial_v07/unity_animation_samples.txt",result);return result;
+}finally{UnityEngine.Object.DestroyImmediate(obj);UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);}

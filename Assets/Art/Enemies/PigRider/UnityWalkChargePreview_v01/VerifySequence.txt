@@ -1,0 +1,25 @@
+if(!UnityEditor.EditorApplication.isPlaying)throw new System.Exception("Play mode required");
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();UnityEngine.GameObject assembly=null;UnityEngine.Camera camera=null;
+foreach(var o in scene.GetRootGameObjects()){if(o.name=="PigRider_Preview_Assembly")assembly=o;if(o.GetComponent<UnityEngine.Camera>()!=null)camera=o.GetComponent<UnityEngine.Camera>();}
+var pig=assembly.transform.Find("Pig_Walk_Charge").gameObject;var animator=pig.GetComponent<UnityEngine.Animator>();UnityEngine.Transform weapon=null;foreach(var t in pig.GetComponentsInChildren<UnityEngine.Transform>(true))if(t.name=="RollingPin_Separate")weapon=t;
+if(weapon==null)throw new System.Exception("Separate weapon missing");
+camera.transform.position=UnityEngine.Vector3.up+new UnityEngine.Vector3(0,7f,-7f/UnityEngine.Mathf.Tan(55*UnityEngine.Mathf.Deg2Rad));camera.transform.rotation=UnityEngine.Quaternion.Euler(55,0,0);
+var folder="Assets/Art/Enemies/PigRider/UnityWalkChargePreview_v01/Evidence";System.IO.Directory.CreateDirectory(folder);
+var names=new[]{"Ride_Grip_Hold","Dismount_Early_Arms_Trial","Walk_InPlace_Trial","Charge_Attack_Trial"};var seen=new bool[4];var records=new System.Text.StringBuilder();var start=UnityEditor.EditorApplication.timeSinceStartup;bool haveWalkStart=false,haveWalkEnd=false,haveChargeEnd=false;UnityEngine.Vector3 walkStart=UnityEngine.Vector3.zero,walkEnd=UnityEngine.Vector3.zero,chargeStart=UnityEngine.Vector3.zero,chargeEnd=UnityEngine.Vector3.zero;
+animator.speed=1;animator.Play(names[0],0,0);UnityEditor.EditorApplication.CallbackFunction tick=null;
+tick=()=>{try{
+ if(!UnityEditor.EditorApplication.isPlaying||animator==null){UnityEditor.EditorApplication.update-=tick;return;}
+ var state=animator.GetCurrentAnimatorStateInfo(0);int which=-1;for(int i=0;i<names.Length;i++)if(state.IsName(names[i]))which=i;
+ if(which==2&&!haveWalkStart){walkStart=pig.transform.position;haveWalkStart=true;}
+ if(which==2&&state.normalizedTime>=1.7f){walkEnd=pig.transform.position;haveWalkEnd=true;}
+ if(which==3&&chargeStart==UnityEngine.Vector3.zero)chargeStart=pig.GetComponentInChildren<UnityEngine.SkinnedMeshRenderer>().bounds.center;
+ if(which==3&&state.normalizedTime>=.8f){chargeEnd=pig.GetComponentInChildren<UnityEngine.SkinnedMeshRenderer>().bounds.center;haveChargeEnd=true;}
+ if(which>=0&&!seen[which]&&state.normalizedTime>=.15f){
+  seen[which]=true;records.AppendLine(names[which]+" normalized="+state.normalizedTime.ToString("F3")+" rider="+pig.transform.position.ToString("F4")+" weapon="+weapon.gameObject.activeInHierarchy+" hand="+weapon.position.ToString("F4"));
+  var rt=new UnityEngine.RenderTexture(540,960,24);var previous=UnityEngine.RenderTexture.active;camera.targetTexture=rt;camera.Render();UnityEngine.RenderTexture.active=rt;var img=new UnityEngine.Texture2D(540,960,UnityEngine.TextureFormat.RGB24,false);img.ReadPixels(new UnityEngine.Rect(0,0,540,960),0,0);img.Apply();System.IO.File.WriteAllBytes(folder+"/"+which+"_"+names[which]+".png",img.EncodeToPNG());camera.targetTexture=null;UnityEngine.RenderTexture.active=previous;rt.Release();UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(img);
+ }
+ if((seen[0]&&seen[1]&&seen[2]&&seen[3]&&haveWalkEnd&&haveChargeEnd)||UnityEditor.EditorApplication.timeSinceStartup-start>14){
+  UnityEditor.EditorApplication.update-=tick;records.AppendLine("walk_distance="+UnityEngine.Vector3.Distance(walkStart,walkEnd).ToString("F4")+" walk_end_seen="+haveWalkEnd);records.AppendLine("charge_center_distance="+UnityEngine.Vector3.Distance(chargeStart,chargeEnd).ToString("F4")+" charge_end_seen="+haveChargeEnd);records.AppendLine("all_states="+string.Join(",",seen));System.IO.File.WriteAllText(folder+"/sequence_validation.txt",records.ToString());UnityEditor.AssetDatabase.Refresh();
+ }
+}catch(System.Exception ex){UnityEditor.EditorApplication.update-=tick;UnityEngine.Debug.LogException(ex);System.IO.File.WriteAllText(folder+"/sequence_error.txt",ex.ToString());}};
+UnityEditor.EditorApplication.update+=tick;return "Sequence verification scheduled";

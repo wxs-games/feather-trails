@@ -1,0 +1,8 @@
+clip=BuffaloJump_Trial_Rig|Buffalo_Jump_Attack_Trial len=1.6 curves=120
+time=0.000 thigh_delta_deg=0.0 shin_delta_deg=0.0 foot_delta_deg=0.0 root_world=(0.0000, 0.0000, 0.0000)
+time=0.300 thigh_delta_deg=24.2 shin_delta_deg=48.8 foot_delta_deg=24.2 root_world=(0.0000, -0.0603, 0.0000)
+time=0.600 thigh_delta_deg=39.4 shin_delta_deg=78.8 foot_delta_deg=39.4 root_world=(0.0000, -0.1500, 0.0000)
+time=0.967 thigh_delta_deg=24.1 shin_delta_deg=48.1 foot_delta_deg=24.1 root_world=(0.0000, 1.0998, 1.0514)
+time=1.333 thigh_delta_deg=0.0 shin_delta_deg=0.0 foot_delta_deg=0.0 root_world=(0.0000, 0.0009, 2.1997)
+time=1.433 thigh_delta_deg=31.9 shin_delta_deg=63.9 foot_delta_deg=31.9 root_world=(0.0000, -0.0996, 2.2000)
+time=1.600 thigh_delta_deg=0.0 shin_delta_deg=0.0 foot_delta_deg=0.0 root_world=(0.0000, 0.0000, 2.2000)

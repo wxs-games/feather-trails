@@ -1,0 +1,17 @@
+00:00.610  blend            | Read blend: "E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\PigRider\ExternalReview\grip_repair_v06\Pig_Grip_Repair_Work.blend"
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+PATH {"twist": -1.8, "lift_z": 0.12, "lift_x": 0, "max_pen": 0, "cross": 0, "edge_max": 2.217487664288254, "score": 0.8349753285765078}
+PATH {"twist": -1.8, "lift_z": 0.08, "lift_x": 0, "max_pen": 0, "cross": 0, "edge_max": 2.219523735966246, "score": 0.8390474719324916}
+PATH {"twist": -1.8, "lift_z": 0.08, "lift_x": 0.04, "max_pen": 0, "cross": 0, "edge_max": 2.3770655168106027, "score": 1.1541310336212054}
+PATH {"twist": -1.8, "lift_z": 0.12, "lift_x": 0.04, "max_pen": 0, "cross": 0, "edge_max": 2.40317484477104, "score": 1.2063496895420802}
+PATH {"twist": -0.6, "lift_z": 0.04, "lift_x": 0.08, "max_pen": 0, "cross": 0, "edge_max": 2.441719662891802, "score": 1.2834393257836036}
+PATH {"twist": -1.8, "lift_z": 0.12, "lift_x": 0.08, "max_pen": 0, "cross": 0, "edge_max": 2.5200949157131793, "score": 1.4401898314263586}
+PATH {"twist": -0.6, "lift_z": 0.08, "lift_x": 0.08, "max_pen": 0, "cross": 0, "edge_max": 2.7101744635511675, "score": 1.820348927102335}
+PATH {"twist": -1.8, "lift_z": 0.02, "lift_x": 0.08, "max_pen": 0, "cross": 6, "edge_max": 2.2935269445240802, "score": 6.987053889048161}
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

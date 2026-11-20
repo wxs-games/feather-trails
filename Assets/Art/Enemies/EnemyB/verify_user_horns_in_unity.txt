@@ -1,0 +1,17 @@
+var folder="Assets/Art/Enemies/EnemyB/UserBlenderJumpPreview_v01";var staticPath=folder+"/UserBuffalo_StaticReference_v01.fbx";var animPath=folder+"/UserBuffalo_Jump_v01.fbx";
+UnityEditor.AssetDatabase.ImportAsset(staticPath,UnityEditor.ImportAssetOptions.ForceSynchronousImport);
+var staticAsset=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(staticPath);var animAsset=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(animPath);UnityEngine.AnimationClip clip=null;foreach(var x in UnityEditor.AssetDatabase.LoadAllAssetsAtPath(animPath)){var c=x as UnityEngine.AnimationClip;if(c!=null&&!c.name.StartsWith("__preview__"))clip=c;}if(staticAsset==null||animAsset==null||clip==null)throw new System.Exception("Missing comparison assets");
+var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();var so=(UnityEngine.GameObject)UnityEngine.Object.Instantiate(staticAsset);var ao=(UnityEngine.GameObject)UnityEngine.Object.Instantiate(animAsset);UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(so,scene);UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(ao,scene);
+try{
+ clip.SampleAnimation(ao,0f);var report=new System.Text.StringBuilder();
+ foreach(var name in new[]{"L horn","R horn"}){
+  UnityEngine.MeshFilter original=null;foreach(var m in so.GetComponentsInChildren<UnityEngine.MeshFilter>(true))if(m.name==name)original=m;
+  UnityEngine.SkinnedMeshRenderer animated=null;foreach(var m in ao.GetComponentsInChildren<UnityEngine.SkinnedMeshRenderer>(true))if(m.name==name)animated=m;
+  if(original==null||animated==null)throw new System.Exception("Horn mesh missing: "+name);
+  var mn=new UnityEngine.Vector3(float.PositiveInfinity,float.PositiveInfinity,float.PositiveInfinity);var mx=new UnityEngine.Vector3(float.NegativeInfinity,float.NegativeInfinity,float.NegativeInfinity);
+  foreach(var v in original.sharedMesh.vertices){var p=original.transform.TransformPoint(v);mn=UnityEngine.Vector3.Min(mn,p);mx=UnityEngine.Vector3.Max(mx,p);}
+  var baked=new UnityEngine.Mesh();animated.BakeMesh(baked);var an=new UnityEngine.Vector3(float.PositiveInfinity,float.PositiveInfinity,float.PositiveInfinity);var ax=new UnityEngine.Vector3(float.NegativeInfinity,float.NegativeInfinity,float.NegativeInfinity);foreach(var v in baked.vertices){var p=animated.transform.TransformPoint(v);an=UnityEngine.Vector3.Min(an,p);ax=UnityEngine.Vector3.Max(ax,p);}UnityEngine.Object.DestroyImmediate(baked);
+  var error=UnityEngine.Mathf.Max(UnityEngine.Vector3.Distance(mn,an),UnityEngine.Vector3.Distance(mx,ax));report.AppendLine(name+" static_min="+mn.ToString("F5")+" static_max="+mx.ToString("F5")+" anim_min="+an.ToString("F5")+" anim_max="+ax.ToString("F5")+" max_bound_error="+error.ToString("F7"));
+ }
+ System.IO.File.WriteAllText(folder+"/Evidence/unity_horn_comparison.txt",report.ToString());return report.ToString();
+}finally{UnityEngine.Object.DestroyImmediate(so);UnityEngine.Object.DestroyImmediate(ao);UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);}

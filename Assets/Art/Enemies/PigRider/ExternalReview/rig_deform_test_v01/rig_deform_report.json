@@ -1,0 +1,12 @@
+{
+  "mesh_vertices": 3454,
+  "triangles": 6904,
+  "bones": 11,
+  "vertex_groups": 11,
+  "unweighted_vertices": 0,
+  "poses": [
+    "rest",
+    "arms",
+    "legs"
+  ]
+}

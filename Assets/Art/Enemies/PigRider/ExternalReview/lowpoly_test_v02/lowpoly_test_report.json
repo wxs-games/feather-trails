@@ -1,0 +1,29 @@
+{
+  "source_triangles": 500000,
+  "test_triangles": 60000,
+  "test_vertices": 62890,
+  "images": [
+    {
+      "name": "Diffuse Texture",
+      "size": [
+        2048,
+        2048
+      ],
+      "path": "E:\\desktop\\UnityXiangMu\\Weixin\\Assets\\Art\\Enemies\\PigRider\\ExternalReview\\lowpoly_test_v02\\Pig_Texture_00.png",
+      "bytes": 3344381
+    },
+    {
+      "name": "Diffuse Texture.001",
+      "size": [
+        2048,
+        2048
+      ],
+      "path": "E:\\desktop\\UnityXiangMu\\Weixin\\Assets\\Art\\Enemies\\PigRider\\ExternalReview\\lowpoly_test_v02\\Pig_Texture_01.png",
+      "bytes": 5739082
+    }
+  ],
+  "fbx_bytes": 8962444,
+  "uv_layers": [
+    "UVMap"
+  ]
+}

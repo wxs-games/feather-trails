@@ -1,0 +1,5 @@
+import bpy,os
+p=r'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Enemies\EnemyC\OptimizedGorilla_v02\AnimationRepair_v02';bpy.ops.wm.open_mainfile(filepath=os.path.join(p,'EnemyC_AnimationRepair_v02.blend'));s=bpy.context.scene;r=bpy.data.objects['Gorilla_Rig_Test'];o=bpy.data.objects['Gorilla_Retopology_Test'];r.animation_data.action=bpy.data.actions['EnemyC_Move_Draft'];feet={side:[v.index for v in o.data.vertices if v.co.z<-.285 and ((v.co.x<-.355) if side=='L' else (v.co.x>=-.355))] for side in ('L','R')};print('counts',[(k,len(v)) for k,v in feet.items()]);samples=[]
+for f in range(1,32):
+ s.frame_set(f);bpy.context.view_layer.update();ev=o.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh();z={k:min((ev.matrix_world@me.vertices[i].co).z for i in v) for k,v in feet.items()};ev.to_mesh_clear();samples.append((f,z))
+print('samples',samples[::5]);print('worst_closest_foot_gap',max(min(z.values())+.32113236 for f,z in samples),'penetration',min(min(z.values())+.32113236 for f,z in samples))

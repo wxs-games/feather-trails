@@ -1,0 +1,12 @@
+{
+  "snapshot_objects": 60,
+  "rest_pose_max_vertex_error": 4.924151790695877e-07,
+  "unchanged_user_horn_transforms": [
+    "L horn",
+    "R horn"
+  ],
+  "source_action": "Buffalo_Jump_Attack_Trial",
+  "limitations": [
+    "Automatic weights are a trial; altered geometry and animation interaction still need visual validation."
+  ]
+}

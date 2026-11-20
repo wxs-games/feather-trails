@@ -1,0 +1,17 @@
+{
+  "target_vertices": 525,
+  "before": {
+    "edges": 1512,
+    "p95": 2.0761767952781183,
+    "maximum": 9.887604837184263,
+    "over_2": 81
+  },
+  "after": {
+    "edges": 1512,
+    "p95": 1.4398312364144552,
+    "maximum": 6.328433657762724,
+    "over_2": 18
+  },
+  "unweighted_vertices": 0,
+  "triangles": 8598
+}

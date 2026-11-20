@@ -1,0 +1,9 @@
+Shirt front vertices=25 ray_misses=0 desired_offset=0.014 max_error=0.000000
+Jacket front panel vertices=55 ray_misses=0 desired_offset=0.007 max_error=0.000000
+Suit lapel vertices=55 ray_misses=0 desired_offset=0.025 max_error=0.000000
+Shirt collar vertices=25 ray_misses=0 desired_offset=0.036 max_error=0.000000
+Pocket flap vertices=25 ray_misses=0 desired_offset=0.027 max_error=0.000000
+Jacket front panel.001 vertices=55 ray_misses=0 desired_offset=0.007 max_error=0.000000
+Suit lapel.001 vertices=55 ray_misses=0 desired_offset=0.025 max_error=0.000000
+Shirt collar.001 vertices=25 ray_misses=0 desired_offset=0.036 max_error=0.000000
+Pocket flap.001 vertices=25 ray_misses=0 desired_offset=0.027 max_error=0.000000
