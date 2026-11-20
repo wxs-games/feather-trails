@@ -1,0 +1,5 @@
+Gameplay relief test; real Game view clicks; per Editor update ground-height samples
+EVENT 1 click=(17.7384, 0.0906, 8.5692) target=(17.7384, 0.0906, 8.5692) player=(0.0000, 0.0000, 0.0000) moving=True
+ARRIVAL position=(17.7384, 0.0906, 8.5692) target=(17.7384, 0.0906, 8.5692) distance=0.00000 samples=9331 minY=-0.08839 maxY=0.09313 maxGroundError=0.000000
+EVENT 2 click=(6.4111, -0.0226, 4.1099) target=(6.4111, -0.0226, 4.1099) player=(17.7384, 0.0906, 8.5692) moving=True
+ARRIVAL position=(6.4111, -0.0226, 4.1099) target=(6.4111, -0.0226, 4.1099) distance=0.00000 samples=12551 minY=-0.09174 maxY=0.09313 maxGroundError=0.000000

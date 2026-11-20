@@ -1,0 +1,5 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Stop play mode before building";
+var scenes=System.Array.ConvertAll(System.Array.FindAll(UnityEditor.EditorBuildSettings.scenes,s=>s.enabled),s=>s.path);
+var output=System.IO.Path.Combine(System.IO.Path.GetTempPath(),"WeixinLightingTest_20261113.apk");
+var report=UnityEditor.BuildPipeline.BuildPlayer(scenes,output,UnityEditor.BuildTarget.Android,UnityEditor.BuildOptions.Development);
+return "result="+report.summary.result+" errors="+report.summary.totalErrors+" warnings="+report.summary.totalWarnings+" path="+output;

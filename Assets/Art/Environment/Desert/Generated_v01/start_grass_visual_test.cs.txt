@@ -1,0 +1,2 @@
+if(!UnityEngine.Application.isPlaying){ UnityEditor.EditorApplication.isPlaying=true; return "Starting play mode"; }
+return "Already playing";

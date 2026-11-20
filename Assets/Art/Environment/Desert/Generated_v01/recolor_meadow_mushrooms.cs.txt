@@ -1,0 +1,4 @@
+var mat=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Material>("Assets/Art/Environment/Props/MeadowMushroom_Cap_v01.mat");
+if(mat==null)return "Material missing";
+mat.color=new UnityEngine.Color(.95f,.62f,.08f); UnityEditor.EditorUtility.SetDirty(mat);UnityEditor.AssetDatabase.SaveAssets();
+return "Mushroom caps recolored warm yellow";

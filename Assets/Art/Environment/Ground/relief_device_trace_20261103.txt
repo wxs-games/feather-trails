@@ -1,0 +1,35 @@
+Android 真机立体地面点击移动坐标采样（第二轮：游戏内 DeviceTraceProbe 坐标轨迹）
+日期：2026-11-03
+设备：小米 25053RT47C，Android 16，分辨率 1280×2772（与 G4 §18 所记 OPPO onyx 型号归属存疑，以 dumpsys 型号 25053RT47C 为准）
+包：com.DefaultCompany.Weixin v0.1（versionCode 1），Debug 签名，adb install -r 覆盖安装（未卸载、未清数据）
+APK：%TEMP%\WeixinReliefTrace_20261103.apk（Development 构建，含临时探针），BuildPipeline result=Succeeded errors=0，size=137350369 字节
+探针：场景 Player 挂临时 DeviceTraceProbe（0.25s 周期采样 + MOVE_START/MOVE_END 事件），验证后已删除；场景恢复后与挂探针前备份 SHA256 一致（A65123845DC541923D261A5F44EA6649CC7AB2947967611BFC0EE10799C51363）
+注入方式：adb shell input touchscreen tap —— 系统注入，非真实手指硬件触摸
+
+== 第一轮 tap 测试（F3 精度，16:04–16:05） ==
+inject1=16:04:58.603 → MOVE_START 16:04:58.478 probe=176.843 pos=(0,0,6.679) target=(0,0,-1.832)
+  MOVE_END 16:05:00.178 probe=178.543 pos=(0,0,-1.832) = target，水平误差 0；速度 8.511/1.700=5.01 单位/s
+inject2=16:05:01.221 → MOVE_START 16:05:01.076 probe=179.441 pos=(0,0,-1.832) target=(0,0,4.930)
+  MOVE_END 16:05:02.444 probe=180.808 pos=(0,0,4.930) = target，水平误差 0；速度 6.762/1.367=4.95 单位/s
+时延口径：两次 MOVE_START 的 wall 时间均早于 adb 命令返回时刻（差约 -125ms/-145ms），即游戏在注入完成瞬间开始移动，
+响应时延小于 adb 命令返回开销（约 150ms）。该口径仅覆盖系统注入→游戏内开始移动，不含真实触摸硬件路径。
+
+== 第二轮 F4 贴地采样（16:15，精度提高后重建包） ==
+tap (300,2300) → MOVE_START 16:15:26.272 probe=370.505 pos=(1.4726,0.1036,-6.7944) target=(-1.1378,-0.0194,-15.2750)
+MOVE_END 16:15:28.023 probe=372.255 pos=(-1.1378,-0.0194,-15.2750) 与 target 完全一致（含 Y 轴，误差 0）
+移动路径 Y 采样（moving=True）：0.1144 → 0.0801 → 0.0241 → 0.0000 → 0.0193 → 0.0413 → 0.0000 → -0.0194（终点）
+→ 根节点 Y 随起伏地面连续变化（量级与编辑器采样 -0.092～0.093 一致），贴地跟随在真机生效。
+
+== 性能（Unity Profiler 直连 Android 播放器，Development 构建，含 Profiler 开销） ==
+负载：1 角色 + Relief_Ground（约 52,480 三角面），无敌人、无特效
+300 帧统计：avgFrameMs=33.41（avgFps=30.0），maxFrameMs=50.38，minFps=19.9；GPU 计时器该设备不上报（恒 0）
+注：均帧紧凑落在 33.4ms，疑为系统/ROM 帧率策略锁定（工程未设置 targetFrameRate）；当前负载远低于
+NF-VIS-001（20 敌人 + 1 Boss + 特效 ≥30 FPS）满载条件，满载性能未验证。
+内存（dumpsys meminfo，运行中）：TOTAL PSS≈389,773 KB；Native Heap≈37.9 MB；Unknown（含图形驱动）≈181.7 MB；EGL mtrack≈28 MB
+
+== 局限与未覆盖 ==
+- 运动中改向（第二次点击时 IsMoving=true 的场景）、真实手指触摸时延、逐脚 IK 接触、满载性能未覆盖。
+- 设备上当前安装的 APK 内含临时探针日志代码；工程源已恢复干净，如需干净包须重建。
+- adb 注入期间设备曾出现前台被设置页/QQ 抢占，均已确认后拉回游戏前台再采数；tap 注入均发生在游戏确认前台之后。
+
+配套截图：relief_device_idle_tap1_20261103.png、relief_device_move_tap1_20261103.png、relief_device_move_tap2_20261103.png、relief_device_arrived_f4_20261103.png（同目录）

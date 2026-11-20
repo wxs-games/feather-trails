@@ -1,0 +1,3 @@
+var sb=new System.Text.StringBuilder();sb.AppendLine("dataPath="+UnityEngine.Application.dataPath);
+foreach(var s in UnityEditor.EditorBuildSettings.scenes)sb.AppendLine("build="+s.path+" enabled="+s.enabled);
+var a=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();sb.AppendLine("scene="+a.path+" dirty="+a.isDirty+" playing="+UnityEngine.Application.isPlaying);return sb.ToString();

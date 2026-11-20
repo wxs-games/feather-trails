@@ -1,0 +1,15 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";var c=UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();if(c==null||c.CurrentLevel!=2)return "Not level two";
+var t=typeof(CasualPrototype.WaveSystem.WaveSystemController);var f=System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance;
+var wave=t.GetField("_currentWaveIndex",f);var pending=t.GetField("_pendingC",f);var count=t.GetField("_spawnedCCount",f);var spawned=t.GetField("_spawnedEnemies",f);var advance=t.GetMethod("AdvanceWave",f);var spawn=t.GetMethod("SpawnOneFromQueue",f);var aliveC=t.GetMethod("CountAliveC",f);var player=t.GetField("_player",f).GetValue(c) as UnityEngine.Transform;
+if(player==null)return "Player missing";var log=new System.Text.StringBuilder();
+for(int step=(int)wave.GetValue(c);step<4;step++){
+ if(step>(int)wave.GetValue(c))advance.Invoke(c,null);
+ for(int j=0;j<50;j++){
+  var enemies=(System.Collections.Generic.List<UnityEngine.GameObject>)spawned.GetValue(c);
+  foreach(var e in enemies)if(e!=null)e.transform.position=player.position+new UnityEngine.Vector3(180f,0,180f);
+  spawn.Invoke(c,null);
+ }
+ int current=(int)aliveC.Invoke(c,null);log.AppendLine("wave="+((int)wave.GetValue(c)+1)+" totalC="+count.GetValue(c)+" liveC="+current+" pendingC="+pending.GetValue(c)+" totalAlive="+c.AliveEnemies);
+ if(current>3||c.AliveEnemies>20)return "CAP FAILED "+log;
+}
+UnityEditor.EditorApplication.isPaused=true;return log.ToString();

@@ -1,0 +1,9 @@
+Android environment props performance check — 2026-11-03
+Device model: 25053RT47C; connected over adb, device online.
+Build: Unity Android development build, Gameplay scene, optimized flowers; build-c362f7a5fb succeeded, 0 errors, 5 warnings. APK installed with adb install -r successfully.
+Foreground: com.DefaultCompany.Weixin / UnityPlayerActivity.
+Workload: idle initial gameplay view, 721 environment props in scene, optimized total 253820 triangles; not a full combat workload.
+SurfaceFlinger presentation timestamps: latest 100 valid presented frames across 3.297 s, 30.03 FPS; median interval 33.30 ms, p95 41.63 ms, maximum 41.63 ms, 0 intervals above 50 ms; display refresh period 8.333333 ms. System layer presentation intervals, not Unity CPU/GPU timings.
+Memory: adb dumpsys meminfo TOTAL PSS 394407 KiB, RSS 441764 KiB; development build.
+Logcat: no Unity:E or AndroidRuntime:E in queried process log.
+Limitations: single short idle sample, not a controlled before/after device comparison, not a battle-load or sustained/thermal test; no individual CPU/GPU profiling.

@@ -1,0 +1,4 @@
+var b=new System.Text.StringBuilder();foreach(var n in new[]{"EnemyCoconut_Held","EnemyCoconut_Projectile"}){
+ var p=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>("Assets/Prefabs/Enemies/"+n+".prefab");if(p==null){b.AppendLine(n+" missing");continue;}
+ var mesh=p.GetComponent<UnityEngine.MeshFilter>();var projectile=p.GetComponent<CasualPrototype.EnemyAI.EnemyProjectile>();b.Append(n+" scale="+p.transform.localScale+" meshBounds="+(mesh&&mesh.sharedMesh?mesh.sharedMesh.bounds.size.ToString():"missing"));if(projectile!=null)b.Append(" hitRadius="+new UnityEditor.SerializedObject(projectile).FindProperty("_radius").floatValue);b.AppendLine();
+}return b.ToString();

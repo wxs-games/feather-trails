@@ -1,0 +1,22 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();
+if(scene.path!="Assets/Scenes/Production/Level_02_Desert.unity"||scene.isDirty)return "Wrong scene or unsaved changes; aborted";
+var fbx="Assets/Art/Environment/Desert/SkillsGate_Compare_v01/DesertGate_Skills_v02_Unity.fbx";
+var model=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(fbx);if(model==null)return "New gate FBX missing";
+UnityEngine.Transform gate=null;CasualPrototype.Core.MovementController movement=null;
+foreach(var root in scene.GetRootGameObjects()){if(root.name=="Level2_DesertEnvironment")gate=root.transform.Find("Art_v02_BlenderModels/AncientGate_v07_Blender");if(root.name=="Player")movement=root.GetComponentInChildren<CasualPrototype.Core.MovementController>(true);}
+if(gate==null||movement==null)return "Gate or movement controller missing";
+if(gate.Find("Gate_Skills_v02_Visual")!=null)return "New gate already present; no changes";
+var left=gate.Find("GatePostCollider_Left");var right=gate.Find("GatePostCollider_Right");if(left==null||right==null)return "Gate post colliders missing";
+var lc=left.GetComponent<UnityEngine.BoxCollider>();var rc=right.GetComponent<UnityEngine.BoxCollider>();if(lc==null||rc==null)return "Gate box colliders missing";
+var old=gate.GetComponentsInChildren<UnityEngine.Renderer>(true);if(old.Length==0)return "Old gate renderers missing";
+var assetPaths="Assets/Scenes/Testing/Level_02_Before_SkillsGate_v02.unity";
+if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(assetPaths)!=null)return "Backup already exists; no changes";
+if(!UnityEditor.AssetDatabase.CopyAsset(scene.path,assetPaths))return "Could not create backup; no changes";
+var newGate=(UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(model,scene);if(newGate==null)return "Instantiation failed; backup created";
+newGate.name="Gate_Skills_v02_Visual";newGate.transform.SetParent(gate,false);newGate.transform.localPosition=UnityEngine.Vector3.zero;newGate.transform.localRotation=UnityEngine.Quaternion.identity;newGate.transform.localScale=UnityEngine.Vector3.one;
+foreach(var r in old){r.enabled=false;UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(r);}
+lc.center=new UnityEngine.Vector3(-2.42f,1.35f,0);rc.center=new UnityEngine.Vector3(2.42f,1.35f,0);lc.size=rc.size=new UnityEngine.Vector3(1.10f,2.70f,1.20f);
+UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(lc);UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(rc);
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);bool saved=UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);UnityEditor.AssetDatabase.SaveAssets();
+return "newRenderers="+newGate.GetComponentsInChildren<UnityEngine.Renderer>(true).Length+" oldRenderersDisabled="+old.Length+" postCenters="+lc.center+","+rc.center+" saved="+saved+" backup="+assetPaths;

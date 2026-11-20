@@ -1,0 +1,57 @@
+{
+  "samples": [
+    {
+      "sample": 0,
+      "fraction": 0.0,
+      "surface_intersections": []
+    },
+    {
+      "sample": 1,
+      "fraction": 0.1111,
+      "surface_intersections": []
+    },
+    {
+      "sample": 2,
+      "fraction": 0.2222,
+      "surface_intersections": []
+    },
+    {
+      "sample": 3,
+      "fraction": 0.3333,
+      "surface_intersections": []
+    },
+    {
+      "sample": 4,
+      "fraction": 0.4444,
+      "surface_intersections": []
+    },
+    {
+      "sample": 5,
+      "fraction": 0.5556,
+      "surface_intersections": []
+    },
+    {
+      "sample": 6,
+      "fraction": 0.6667,
+      "surface_intersections": []
+    },
+    {
+      "sample": 7,
+      "fraction": 0.7778,
+      "surface_intersections": []
+    },
+    {
+      "sample": 8,
+      "fraction": 0.8889,
+      "surface_intersections": []
+    },
+    {
+      "sample": 9,
+      "fraction": 1.0,
+      "surface_intersections": []
+    }
+  ],
+  "method": "evaluated mesh surface triangle intersections, not volume containment; body feather intersections not included",
+  "rig": "Player_Rig.001",
+  "saved_source": false
+}

@@ -1,0 +1,18 @@
+if(EditorApplication.isPlayingOrWillChangePlaymode) throw new System.Exception("Exit Play first");
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+if(scene.path!="Assets/Scenes/Gameplay.unity" || scene.isDirty) throw new System.Exception("Expected saved Gameplay scene");
+string backup="Assets/Scenes/Gameplay_BeforeGrass.unity", matPath="Assets/Art/Environment/Ground/env_ch01_grass_200m_Mat.mat";
+if(System.IO.File.Exists(backup)||System.IO.File.Exists(matPath)) throw new System.Exception("Output already exists");
+var roots=scene.GetRootGameObjects();var white=roots.Single(g=>g.name=="WHITEBOX_Ground");var player=roots.Single(g=>g.name=="Player");var cam=roots.Single(g=>g.name=="Main Camera");var input=roots.Single(g=>g.name=="InputDetector");
+if(!white.activeSelf||white.GetComponent<Collider>()==null||roots.Any(g=>g.name=="Grass_Ground")) throw new System.Exception("Unexpected ground state");
+var move=player.GetComponent("MovementController");var cc=cam.GetComponent("CameraController");var cameraSO=new SerializedObject(cc);var moveSO=new SerializedObject(move);
+if(move==null||cc==null||cameraSO.FindProperty("_target").objectReferenceValue!=player.transform||cameraSO.FindProperty("_config").objectReferenceValue==null||moveSO.FindProperty("_combatConfig").objectReferenceValue==null||input.GetComponent("InputDetector")==null) throw new System.Exception("Missing references");
+var model=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Art/Environment/Ground/env_ch01_grass_tile_v01.prefab");var baseMat=AssetDatabase.LoadAssetAtPath<Material>("Assets/Art/Environment/Ground/env_ch01_grass_Mat.mat");if(model==null||baseMat==null) throw new System.Exception("Grass assets missing");
+if(!AssetDatabase.CopyAsset(scene.path,backup)) throw new System.Exception("Backup failed");
+var mat=new Material(baseMat);mat.name="env_ch01_grass_200m_Mat";mat.mainTextureScale=new Vector2(20,20);AssetDatabase.CreateAsset(mat,matPath);
+var grass=(GameObject)PrefabUtility.InstantiatePrefab(model,scene);grass.name="Grass_Ground";grass.transform.localScale*=20f;grass.transform.position=white.transform.position;
+var renderer=grass.GetComponentInChildren<MeshRenderer>();var collider=grass.GetComponentInChildren<MeshCollider>();renderer.sharedMaterial=mat;
+var bounds=renderer.bounds;if(Mathf.Abs(bounds.size.x-200)>.1f||Mathf.Abs(bounds.size.z-200)>.1f||collider==null) throw new System.Exception("Bad grass dimensions/collider "+bounds);
+white.SetActive(false); Physics.SyncTransforms();RaycastHit hit;if(!Physics.Raycast(new Vector3(3,10,3),Vector3.down,out hit,20f)||hit.collider!=collider) throw new System.Exception("Grass collision failed");
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))throw new System.Exception("Scene save failed");AssetDatabase.SaveAssets();
+return "saved="+scene.path+"; backup="+backup+"; whitebox inactive="+(!white.activeSelf)+"; grass bounds="+bounds.size.ToString("F2")+"; raycast="+hit.collider.name+"; player camera input references intact";

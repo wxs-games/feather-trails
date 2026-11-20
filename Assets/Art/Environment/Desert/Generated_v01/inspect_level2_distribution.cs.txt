@@ -1,0 +1,8 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+var s=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(s.isDirty)return "Unsaved scene; aborted";
+s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Level_02_Desert.unity");var b=new System.Text.StringBuilder();
+foreach(var root in s.GetRootGameObjects()){
+ if(root.name=="Relief_Ground"){var r=root.GetComponent<UnityEngine.Renderer>();b.AppendLine("ground="+(r?r.bounds.ToString():"missing"));}
+ if(root.name=="Player")b.AppendLine("player="+root.transform.position);
+ if(root.name=="Level2_DesertEnvironment")foreach(UnityEngine.Transform t in root.transform){if(t.name=="Art_v02_BlenderModels")foreach(UnityEngine.Transform art in t)b.AppendLine("art "+art.name+" "+art.position.ToString("F1"));else if(t.gameObject.activeSelf)b.AppendLine("legacy "+t.name+" "+t.position.ToString("F1")+" collider="+(t.GetComponent<UnityEngine.Collider>()!=null));}
+}return b.ToString();

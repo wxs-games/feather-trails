@@ -1,0 +1,18 @@
+{
+  "source_scene": "Goose_Polished_v02",
+  "elevation_above_horizon_deg": 55,
+  "unity_pitch_deg": 55,
+  "projection": "orthographic close-up for silhouette testing; not Unity gameplay capture",
+  "render_canvas_px": [
+    1100,
+    160,
+    80
+  ],
+  "model_modified": false,
+  "source_blend_saved": false,
+  "files": [
+    "Player_Goose_55deg_Large.png",
+    "Player_Goose_55deg_160px.png",
+    "Player_Goose_55deg_80px.png"
+  ]
+}

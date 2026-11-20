@@ -1,0 +1,11 @@
+Android 触屏验收准备记录 2026-11-03
+adb devices -l 检测到一台状态 device 的设备，型号 25053RT47C，代号 onyx。
+Unity 2022.3.62f3c1 已安装 AndroidPlayer 模块。
+尝试通过 Unity MCP 构建 Gameplay 开发包，MCP 返回 Timeout receiving Unity response；检查时临时目录下未发现预定 APK。超时不证明构建已停止。
+尚未安装、启动或执行触屏操作；移动中改向、响应时间均未验证。不得将编辑器鼠标测试当成真机结果。
+
+2026-11-03 排查：Weixin Unity MCP 控制台返回 UnityException: Android SDK not found。Unity Hub 显示 Android Build Support 与 OpenJDK 已安装，Android SDK & NDK Tools 未安装。已打开该工具的官方安装流程，但安装界面要求接受 Google Android SDK 和 NDK 许可协议，尚未接受、尚未安装。等待用户查看并处理许可后继续。设备仍由 adb 识别为 device。
+
+2026-11-03 用户安装依赖后续测：Unity SDK、NDK、OpenJDK 目录均存在。Gameplay Android Development APK 构建成功，0 个构建错误，38,661,130 字节；SHA-256 27512560A9E431CDCFE1A4CB2AB206B0865D26C9CD732AE72A4403545E1D5EDF；测试包位于系统临时目录 WeixinTouchValidation_20261103.apk。应用 ID com.DefaultCompany.Weixin，安装前未发现同 ID 应用。adb install 返回 INSTALL_FAILED_USER_RESTRICTED: Install canceled by user；设备未安装应用，尚无真机触屏或响应结果。构建后 Unity MCP 控制台 Error=0。需用户在设备上处理 USB 安装限制并重试。
+
+2026-11-03 用户处理限制后：同一 APK 安装成功并启动 Gameplay。设备型号 25053RT47C，Android 16，物理分辨率 1280×2772。通过 adb input touchscreen 注入 (1050,650)、(220,2050)，两次命令退出码均为 0；录屏中角色方向和动画出现变化。证据：Android_Touch_Test/redirect.mp4、contact.png、injections.json、game.png。画面由跟随相机居中角色，录屏无世界坐标或点击与首个位移的同步时间戳，不能确认第二次注入时 IsMoving 或证明 200ms；ADB 注入也不覆盖真实手指触摸硬件。Unity 和 AndroidRuntime 的近期 error logcat 查询无输出。结论：设备安装、启动及注入后的可见响应通过；移动中改向条件与时延、真实手指触摸仍待验证。

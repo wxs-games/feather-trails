@@ -1,0 +1,3 @@
+var ui=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.GameUiController>();if(ui==null)return "UI missing";
+typeof(CasualPrototype.UI.GameUiController).GetMethod("OnMainMenuClicked",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(ui,null);
+UnityEditor.EditorApplication.Step();return "Invoked return to menu";

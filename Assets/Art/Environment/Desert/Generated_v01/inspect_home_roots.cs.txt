@@ -1,0 +1,6 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing";
+var s=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(s.isDirty)return "Unsaved scene";
+s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Gameplay.unity");
+var b=new System.Text.StringBuilder();foreach(var root in s.GetRootGameObjects()){
+ b.Append(root.name+": ");foreach(var c in root.GetComponents<UnityEngine.Component>())b.Append((c?c.GetType().Name:"Missing")+" ");b.AppendLine();
+}return b.ToString();

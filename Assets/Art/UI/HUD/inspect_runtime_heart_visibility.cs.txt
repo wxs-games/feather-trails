@@ -1,0 +1,4 @@
+var h=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.HudView>();if(h==null)return "No HUD";
+var a=new UnityEditor.SerializedObject(h).FindProperty("_hearts");var sb=new System.Text.StringBuilder();
+for(int i=0;i<a.arraySize;i++){var im=a.GetArrayElementAtIndex(i).objectReferenceValue as UnityEngine.UI.Image;if(im==null)continue;var rt=im.rectTransform;var canv=im.canvas;var corners=new UnityEngine.Vector3[4];rt.GetWorldCorners(corners);sb.AppendLine(im.name+" enabled="+im.enabled+" active="+im.gameObject.activeInHierarchy+" color="+im.color+" parent="+im.transform.parent.name+" canvas="+(canv?canv.name:"null")+" corners="+corners[0]+" to "+corners[2]+" rendererAlpha="+im.canvasRenderer.GetAlpha());}
+return sb.ToString();

@@ -1,0 +1,6 @@
+if (UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode) return "Play mode active; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();
+if(scene.isDirty) return "Unsaved changes; aborted";
+UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/BootstrapLoading_v01.unity");
+UnityEditor.EditorApplication.isPlaying=true;
+return "Started normal bootstrap";

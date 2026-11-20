@@ -1,0 +1,3 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Already playing";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Scene has unsaved changes";
+var scene=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>("Assets/Scenes/Production/BootstrapLoading_v01.unity"); UnityEditor.SceneManagement.EditorSceneManager.playModeStartScene=scene; UnityEditor.EditorApplication.isPlaying=true; return "Starting login preview";

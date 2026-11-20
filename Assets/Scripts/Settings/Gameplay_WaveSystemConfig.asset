@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a13a47ecf22ed14fa691fe2d21f055c, type: 3}
+  m_Name: Gameplay_WaveSystemConfig
+  m_EditorClassIdentifier: 
+  _survivalDuration: 60
+  _nextLevelConfig: {fileID: 11400000, guid: 87fbfce4b59114b42b80824a927734b6, type: 2}
+  _environmentPrefab: {fileID: 0}
+  _groundMaterial: {fileID: 0}
+  _hideSceneRoots: []
+  _groundRootName: 
+  _waveInterval: 15
+  _waves:
+  - CountA: 3
+    CountB: 0
+    CountC: 0
+  - CountA: 4
+    CountB: 2
+    CountC: 0
+  - CountA: 4
+    CountB: 3
+    CountC: 2
+  - CountA: 5
+    CountB: 3
+    CountC: 3
+  _maxConcurrentEnemies: 20
+  _spawnStagger: 0.15
+  _spawnRadius: 14
+  _spawnAngleJitter: 180

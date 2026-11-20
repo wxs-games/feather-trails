@@ -1,0 +1,2 @@
+var controllers = UnityEngine.Object.FindObjectsOfType<CasualPrototype.WaveSystem.WaveSystemController>();
+return "playing=" + UnityEngine.Application.isPlaying + " controllers=" + controllers.Length + (controllers.Length > 0 ? " level=" + controllers[0].CurrentLevel + " running=" + controllers[0].IsRunning + " remaining=" + controllers[0].RemainingTime : "");

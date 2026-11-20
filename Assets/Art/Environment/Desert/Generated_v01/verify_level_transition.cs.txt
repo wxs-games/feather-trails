@@ -1,0 +1,2 @@
+var c=UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();var hp=UnityEngine.Object.FindObjectOfType<CasualPrototype.Combat.PlayerHealth>();
+return "scene="+UnityEngine.SceneManagement.SceneManager.GetActiveScene().name+" level="+(c!=null?c.CurrentLevel:-1)+" running="+(c!=null&&c.IsRunning)+" hp="+(hp!=null?hp.CurrentHP:-1);

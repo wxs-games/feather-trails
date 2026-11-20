@@ -1,0 +1,9 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity"); int count=0;
+foreach(var root in scene.GetRootGameObjects())if(root.name=="Environment_Props_New"){
+ foreach(UnityEngine.Transform t in root.transform){
+  if(t.name.StartsWith("env_new_grass_") || t.name=="SpawnArea_GrassFlower_v01"){
+   foreach(var r in t.GetComponentsInChildren<UnityEngine.Renderer>())if(t.name.StartsWith("env_new_grass_") || r.transform.parent.name.StartsWith("SpawnGrass") || r.name.StartsWith("SpawnGrass")){r.enabled=false;count++;}
+  }
+ }
+}
+UnityEditor.EditorApplication.Step(); return "Temporarily hidden grass renderers="+count;

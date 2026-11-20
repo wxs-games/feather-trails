@@ -1,0 +1,31 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Play mode active";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Gameplay.unity");
+UnityEngine.GameObject props=null,ground=null; foreach(var root in scene.GetRootGameObjects()){if(root.name=="Environment_Props_New")props=root;if(root.name=="Relief_Ground")ground=root;}
+if(props==null||ground==null)return "Missing props or ground";
+if(props.transform.Find("Meadow_Mushroom_Clusters_v01")!=null)return "Already present; aborted";
+var gc=ground.GetComponent<UnityEngine.Collider>();if(gc==null)return "Missing ground collider";
+string folder="Assets/Art/Environment/Props/";
+System.Func<string,UnityEngine.Color,UnityEngine.Material> material=(name,color)=>{
+ var path=folder+name+".mat";var m=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Material>(path);
+ if(m==null){m=new UnityEngine.Material(UnityEngine.Shader.Find("Standard"));m.color=color;m.SetFloat("_Glossiness",.28f);UnityEditor.AssetDatabase.CreateAsset(m,path);}return m;
+};
+var stem=material("MeadowMushroom_Stem_v01",new UnityEngine.Color(.95f,.80f,.57f));
+var cap=material("MeadowMushroom_Cap_v01",new UnityEngine.Color(.92f,.24f,.09f));
+var spot=material("MeadowMushroom_Spot_v01",new UnityEngine.Color(1f,.92f,.68f));
+var clusterRoot=new UnityEngine.GameObject("Meadow_Mushroom_Clusters_v01");clusterRoot.transform.SetParent(props.transform,false);
+var positions=new UnityEngine.Vector2[]{new UnityEngine.Vector2(-8,-8),new UnityEngine.Vector2(8,-7),new UnityEngine.Vector2(-11,8),new UnityEngine.Vector2(10,10),new UnityEngine.Vector2(0,16),new UnityEngine.Vector2(-16,0)};
+int clusters=0,blocked=0;
+for(int i=0;i<positions.Length;i++){
+ var p=positions[i];UnityEngine.RaycastHit hit;if(!gc.Raycast(new UnityEngine.Ray(new UnityEngine.Vector3(p.x,30,p.y),UnityEngine.Vector3.down),out hit,60))continue;
+ bool near=false;foreach(var col in props.GetComponentsInChildren<UnityEngine.Collider>())if(col.enabled&&col.gameObject.activeInHierarchy&&col.bounds.SqrDistance(hit.point)<4f){near=true;break;}if(near){blocked++;continue;}
+ var g=new UnityEngine.GameObject("MushroomCluster_"+i);g.transform.SetParent(clusterRoot.transform,false);g.transform.position=hit.point;clusters++;
+ for(int j=0;j<2;j++){
+  float s=j==0?1f:.66f;var x=j==0?0f:.9f;
+  var trunk=UnityEngine.GameObject.CreatePrimitive(UnityEngine.PrimitiveType.Cylinder);trunk.name="Stem";UnityEngine.Object.DestroyImmediate(trunk.GetComponent<UnityEngine.Collider>());trunk.transform.SetParent(g.transform,false);trunk.transform.localPosition=new UnityEngine.Vector3(x,.34f*s,0);trunk.transform.localScale=new UnityEngine.Vector3(.27f*s,.34f*s,.27f*s);trunk.GetComponent<UnityEngine.Renderer>().sharedMaterial=stem;
+  var top=UnityEngine.GameObject.CreatePrimitive(UnityEngine.PrimitiveType.Sphere);top.name="Cap";UnityEngine.Object.DestroyImmediate(top.GetComponent<UnityEngine.Collider>());top.transform.SetParent(g.transform,false);top.transform.localPosition=new UnityEngine.Vector3(x,.69f*s,0);top.transform.localScale=new UnityEngine.Vector3(.85f*s,.45f*s,.85f*s);top.GetComponent<UnityEngine.Renderer>().sharedMaterial=cap;
+  for(int k=0;k<3;k++){float a=k*2.094f;var dot=UnityEngine.GameObject.CreatePrimitive(UnityEngine.PrimitiveType.Sphere);dot.name="Spot";UnityEngine.Object.DestroyImmediate(dot.GetComponent<UnityEngine.Collider>());dot.transform.SetParent(g.transform,false);dot.transform.localPosition=new UnityEngine.Vector3(x+UnityEngine.Mathf.Cos(a)*.20f*s,.865f*s,UnityEngine.Mathf.Sin(a)*.20f*s);dot.transform.localScale=new UnityEngine.Vector3(.15f*s,.06f*s,.15f*s);dot.GetComponent<UnityEngine.Renderer>().sharedMaterial=spot;}
+ }
+}
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);UnityEditor.AssetDatabase.SaveAssets();
+return "clusters="+clusters+" skippedNearObstacles="+blocked+" saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);

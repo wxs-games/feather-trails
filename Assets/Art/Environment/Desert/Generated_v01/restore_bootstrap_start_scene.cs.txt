@@ -1,0 +1,4 @@
+var start=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>("Assets/Scenes/Production/BootstrapLoading_v01.unity");
+if(start==null)return "Bootstrap asset missing";
+UnityEditor.SceneManagement.EditorSceneManager.playModeStartScene=start;
+return "Restored BootstrapLoading_v01 as play-mode start scene";

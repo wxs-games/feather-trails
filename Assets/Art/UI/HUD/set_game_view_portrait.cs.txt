@@ -1,0 +1,26 @@
+var asm=typeof(UnityEditor.Editor).Assembly;
+var sizesType=asm.GetType("UnityEditor.GameViewSizes");
+var groupType=asm.GetType("UnityEditor.GameViewSizeGroupType");
+var sizeType=asm.GetType("UnityEditor.GameViewSize");
+var modeType=asm.GetType("UnityEditor.GameViewSizeType");
+var gameViewType=asm.GetType("UnityEditor.GameView");
+if(sizesType==null||groupType==null||sizeType==null||modeType==null||gameViewType==null)return "Missing Game view editor API";
+var singleton=typeof(UnityEditor.ScriptableSingleton<>).MakeGenericType(sizesType).GetProperty("instance").GetValue(null,null);
+var groupKey=System.Enum.Parse(groupType,"Android");
+var group=sizesType.GetMethod("GetGroup").Invoke(singleton,new object[]{groupKey});
+var flags=System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance;
+var type=group.GetType();int count=(int)type.GetMethod("GetTotalCount",flags).Invoke(group,null);int selected=-1;
+for(int i=0;i<count;i++){
+ var size=type.GetMethod("GetGameViewSize",flags).Invoke(group,new object[]{i});
+ int w=(int)sizeType.GetProperty("width",flags).GetValue(size,null);int h=(int)sizeType.GetProperty("height",flags).GetValue(size,null);
+ if((w==1080&&h==2340)||(w==9&&h==19.5f)){selected=i;break;}
+}
+if(selected<0){
+ var ctor=sizeType.GetConstructor(flags,null,new[]{modeType,typeof(int),typeof(int),typeof(string)},null);
+ var size=ctor.Invoke(new object[]{System.Enum.Parse(modeType,"AspectRatio"),6,13,"9:19.5"});
+ type.GetMethod("AddCustomSize",flags).Invoke(group,new[]{size});selected=(int)type.GetMethod("GetTotalCount",flags).Invoke(group,null)-1;
+}
+var view=UnityEditor.EditorWindow.GetWindow(gameViewType);var property=gameViewType.GetProperty("selectedSizeIndex",flags);
+if(property==null)return "Game view size selector unavailable";
+property.SetValue(view,selected,null);view.Repaint();
+return "Android Game view selected index="+selected+" (9:19.5 portrait)";

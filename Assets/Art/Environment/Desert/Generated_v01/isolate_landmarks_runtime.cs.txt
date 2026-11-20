@@ -1,0 +1,3 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity");
+foreach(var root in scene.GetRootGameObjects())if(root.name=="Environment_Landmarks"){root.SetActive(false); UnityEditor.EditorApplication.Step();return "Hidden landmarks for test";}
+return "Landmarks missing";

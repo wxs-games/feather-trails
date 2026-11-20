@@ -1,0 +1,8 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";
+var player=UnityEngine.Object.FindObjectOfType<CasualPrototype.Core.MovementController>();var hp=UnityEngine.Object.FindObjectOfType<CasualPrototype.Combat.PlayerHealth>();if(player==null||hp==null)return "Player missing";
+foreach(var ai in UnityEngine.Object.FindObjectsOfType<CasualPrototype.EnemyAI.EnemyAIController>())ai.gameObject.SetActive(false);
+player.transform.position=new UnityEngine.Vector3(0,.15f,0);hp.RestoreForLevelTransition(3);
+var hit=player.GetComponent<CasualPrototype.UI.PlayerHitFxView>();if(hit!=null)typeof(CasualPrototype.UI.PlayerHitFxView).GetMethod("RestoreBodyVisibility",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(hit,null);
+var ui=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.GameUiController>();if(ui!=null)typeof(CasualPrototype.UI.GameUiController).GetMethod("ShowOnly",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(ui,new object[]{null});
+UnityEngine.Time.timeScale=0f;UnityEditor.EditorApplication.isPaused=true;UnityEditor.EditorApplication.Step();
+var light=UnityEngine.RenderSettings.sun;return "scene="+UnityEngine.SceneManagement.SceneManager.GetActiveScene().name+" quality="+UnityEngine.QualitySettings.names[UnityEngine.QualitySettings.GetQualityLevel()]+" qualityShadows="+UnityEngine.QualitySettings.shadows+" sun="+(light?light.name:"missing")+" shadow="+(light?light.shadows.ToString():"missing");

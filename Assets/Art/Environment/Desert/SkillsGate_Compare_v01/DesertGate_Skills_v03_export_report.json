@@ -1,0 +1,25 @@
+{
+  "source": "DesertGate_Skills_v03_NormalsFixed.blend",
+  "fbx": "DesertGate_Skills_v03_Unity.fbx",
+  "evaluated_triangles": 6164,
+  "export_meshes": 11,
+  "materials": [
+    "MAT_Cactus",
+    "MAT_CactusRib_-1",
+    "MAT_CactusRib_1",
+    "MAT_Cactus_Flower",
+    "MAT_Sandstone_Cream",
+    "MAT_Sandstone_Honey",
+    "MAT_Sandstone_Light",
+    "MAT_Sandstone_Recess",
+    "MAT_Terracotta_Cloth",
+    "MAT_Turquoise_Inlay",
+    "MAT_Warm_Gold"
+  ],
+  "evaluated_geometry_issues": [],
+  "units": "metres",
+  "fbx_global_scale": 1.0,
+  "forward": "-Z",
+  "up": "Y",
+  "collision": "Unity box colliders"
+}

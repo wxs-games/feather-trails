@@ -1,0 +1,1 @@
+systems=2 root_loop=False star_loop=False duration=0.6 count_at_0.2=13 count_at_0.7=0

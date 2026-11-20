@@ -1,0 +1,25 @@
+if (UnityEditor.EditorApplication.isPlaying) return "Stop Play before art preview";
+var current = UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();
+if (current.isDirty) return "Current scene has unsaved edits; preview cancelled";
+var scene = UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Gameplay.unity", UnityEditor.SceneManagement.OpenSceneMode.Single);
+if (!scene.IsValid()) return "Gameplay scene failed to load";
+var prefab = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>("Assets/Art/Environment/Desert/DesertLevel_Environment_v02.prefab");
+var sand = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Material>("Assets/Art/Environment/Desert/Ground_v02/Desert_Sand_v02.mat");
+if (prefab == null || sand == null) return "Missing preview prefab or material";
+UnityEngine.Renderer ground = null;
+foreach (var root in scene.GetRootGameObjects())
+    if (root.name == "Relief_Ground") ground = root.GetComponent<UnityEngine.Renderer>();
+if (ground == null) return "Relief_Ground renderer missing";
+ground.sharedMaterial = sand;
+var environment = (UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(prefab, scene);
+environment.name = "PREVIEW_ONLY_DesertLevel_v02";
+environment.transform.position = UnityEngine.Vector3.zero;
+var view = UnityEditor.SceneView.lastActiveSceneView;
+if (view != null) {
+    view.pivot = new UnityEngine.Vector3(0f, 0f, 4f);
+    view.rotation = UnityEngine.Quaternion.Euler(58f, 0f, 0f);
+    view.size = 25f;
+    view.Repaint();
+}
+return "Temporary second-level preview ready; scene intentionally unsaved; art children=" +
+       environment.transform.Find("Art_v02_BlenderModels").childCount;

@@ -1,0 +1,21 @@
+E:\desktop\UnityXiangMu\Weixin\Assets\Art\Promo\create_keyart.py:66: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  ground_mat.use_nodes = True
+E:\desktop\UnityXiangMu\Weixin\Assets\Art\Promo\create_keyart.py:111: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  coco_mat.use_nodes = True
+E:\desktop\UnityXiangMu\Weixin\Assets\Art\Promo\create_keyart.py:148: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  bmat.use_nodes = True
+E:\desktop\UnityXiangMu\Weixin\Assets\Art\Promo\create_keyart.py:188: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+00:40.703  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Promo\keyart_portrait_1080x1920.png'
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+KEYART E:/desktop/UnityXiangMu/Weixin\Assets/Art/Promo\keyart_portrait_1080x1920.png
+00:45.141  render           | Saved: 'E:\desktop\UnityXiangMu\Weixin\Assets\Art\Promo\icon_store_512x512.png'
+ICON E:/desktop/UnityXiangMu/Weixin\Assets/Art/Promo\icon_store_512x512.png
+Info: Saved as "keyart_compose.blend"
+ACTIONS duck= Player_Rig.001|Player_Rig.001|Player_Idle
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

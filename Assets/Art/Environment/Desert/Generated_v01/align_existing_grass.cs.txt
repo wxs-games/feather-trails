@@ -1,0 +1,16 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Play mode active";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Gameplay.unity");
+UnityEngine.GameObject props=null,ground=null;
+foreach(var root in scene.GetRootGameObjects()){if(root.name=="Environment_Props_New")props=root;if(root.name=="Relief_Ground")ground=root;}
+if(props==null||ground==null)return "Missing scene roots";
+var gc=ground.GetComponent<UnityEngine.Collider>(); if(gc==null)return "Missing ground collider";
+int aligned=0,missed=0;
+foreach(UnityEngine.Transform t in props.transform)if(t.name.StartsWith("env_new_grass_")){
+ var r=t.GetComponentInChildren<UnityEngine.Renderer>(); if(r==null){missed++;continue;}
+ var b=r.bounds; UnityEngine.RaycastHit hit;
+ if(!gc.Raycast(new UnityEngine.Ray(new UnityEngine.Vector3(b.center.x,30f,b.center.z),UnityEngine.Vector3.down),out hit,60f)){missed++;continue;}
+ t.position+=UnityEngine.Vector3.up*(hit.point.y-b.min.y-0.03f); aligned++;
+}
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+return "aligned="+aligned+" missed="+missed+" saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);

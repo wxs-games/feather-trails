@@ -1,0 +1,9 @@
+Unity Editor 2022.3.62f3c1, Gameplay Game view, 2026-11-03
+Injected via sky.click, screen coordinates (220, 800).
+Node Date.now() immediately before call: 1793683755634 ms UTC Unix epoch
+Node Date.now() immediately after call:  1793683755769 ms UTC Unix epoch
+Unity DateTimeOffset.UtcNow at input event: 1793683755785 ms
+Unity DateTimeOffset.UtcNow at first observed movement toward new target: 1793683755795 ms
+Conservative upper bound from call start to observed displacement: 161 ms.
+Input event to observed displacement: 10 ms.
+The actual OS injection occurs during the click call; its exact timestamp is not recorded. The upper bound includes call overhead and assumes the shared host UTC clock did not jump during the measurement. The initial moving target was set programmatically in Play mode; the redirect was an actual mouse click. This is one editor mouse sample, not a touch, build, rendering-display, or hardware latency measurement.

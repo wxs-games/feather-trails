@@ -1,0 +1,7 @@
+var c=UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();if(c==null||c.CurrentLevel!=2)return "Not level two";
+var type=typeof(CasualPrototype.WaveSystem.WaveSystemController);var f=System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance;
+var enemies=(System.Collections.Generic.List<UnityEngine.GameObject>)type.GetField("_spawnedEnemies",f).GetValue(c);var ais=(System.Collections.Generic.List<CasualPrototype.EnemyAI.EnemyAIController>)type.GetField("_spawnedAi",f).GetValue(c);var player=(UnityEngine.Transform)type.GetField("_player",f).GetValue(c);
+int nearby=0;for(int i=0;i<enemies.Count;i++)if(enemies[i]!=null&&ais[i]!=null&&ais[i].Type==CasualPrototype.EnemyAI.EnemyType.C){enemies[i].transform.position=player.position+new UnityEngine.Vector3(1+nearby,0,1);nearby++;}
+type.GetField("_pendingA",f).SetValue(c,0);type.GetField("_pendingB",f).SetValue(c,0);type.GetField("_pendingC",f).SetValue(c,1);type.GetField("_spawnQueueActive",f).SetValue(c,true);
+type.GetMethod("SpawnOneFromQueue",f).Invoke(c,null);
+return "nearbyC="+nearby+" activeC="+type.GetMethod("CountAliveC",f).Invoke(c,null)+" pendingC="+type.GetField("_pendingC",f).GetValue(c)+" totalAlive="+c.AliveEnemies;

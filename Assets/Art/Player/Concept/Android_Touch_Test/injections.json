@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "x": 1050,
+      "y": 650,
+      "start_unix_ms": 1793685465451,
+      "end_unix_ms": 1793685466216,
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "x": 220,
+      "y": 2050,
+      "start_unix_ms": 1793685466917,
+      "end_unix_ms": 1793685467059,
+      "exit": 0,
+      "stderr": ""
+    }
+  ],
+  "record_exit": 0,
+  "record_stderr": ""
+}

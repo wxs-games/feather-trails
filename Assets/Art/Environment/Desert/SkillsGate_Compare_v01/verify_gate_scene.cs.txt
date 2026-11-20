@@ -1,0 +1,9 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing";
+var s=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(s.isDirty)return "Unsaved current scene";
+s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Level_02_Desert.unity");UnityEngine.Transform gate=null;CasualPrototype.Core.MovementController movement=null;
+foreach(var root in s.GetRootGameObjects()){if(root.name=="Level2_DesertEnvironment")gate=root.transform.Find("Art_v02_BlenderModels/AncientGate_v07_Blender");if(root.name=="Player")movement=root.GetComponentInChildren<CasualPrototype.Core.MovementController>(true);}
+if(gate==null||movement==null)return "Missing references";var visual=gate.Find("Gate_Skills_v02_Visual");if(visual==null)return "New visual missing";
+int newer=0,older=0,missing=0;var bounds=new UnityEngine.Bounds(visual.position,UnityEngine.Vector3.zero);
+foreach(var r in gate.GetComponentsInChildren<UnityEngine.Renderer>(true)){if(r.transform.IsChildOf(visual)){if(r.enabled)newer++;bounds.Encapsulate(r.bounds);foreach(var m in r.sharedMaterials)if(m==null)missing++;}else if(r.enabled)older++;}
+var so=new UnityEditor.SerializedObject(movement);var a=so.FindProperty("_rockObstacles");int nulls=0,posts=0;for(int i=0;i<a.arraySize;i++){var c=a.GetArrayElementAtIndex(i).objectReferenceValue as UnityEngine.Collider;if(c==null)nulls++;else if(c.transform.IsChildOf(gate))posts++;}
+return "scene="+s.path+" newVisible="+newer+" oldVisible="+older+" missingMaterials="+missing+" bounds="+bounds.size+" floorY="+bounds.min.y+" gateOrigin="+gate.position+" facing="+visual.localEulerAngles+" obstacleRefs="+a.arraySize+" nullRefs="+nulls+" gatePostRefs="+posts;

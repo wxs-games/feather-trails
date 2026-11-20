@@ -1,0 +1,9 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity");
+var sb=new System.Text.StringBuilder();
+foreach(var root in scene.GetRootGameObjects()) if(root.name=="Environment_Props_New"){
+ var grass=new System.Collections.Generic.List<UnityEngine.Transform>();
+ foreach(UnityEngine.Transform t in root.transform) if(t.name.StartsWith("env_new_grass_")&&new UnityEngine.Vector2(t.position.x,t.position.z).magnitude<25)grass.Add(t);
+ var g=root.transform.Find("SpawnArea_GrassFlower_v01"); if(g!=null)foreach(UnityEngine.Transform t in g)if(t.name.StartsWith("SpawnGrass"))grass.Add(t);
+ foreach(var t in grass){var r=t.GetComponentInChildren<UnityEngine.Renderer>(); if(r)sb.AppendLine(t.name+" pos="+t.position.ToString("F1")+" bounds="+r.bounds.center.ToString("F1")+" size="+r.bounds.size.ToString("F1"));}
+}
+return sb.ToString();

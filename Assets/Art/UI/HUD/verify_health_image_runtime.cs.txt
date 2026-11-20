@@ -1,0 +1,6 @@
+var h=UnityEngine.Object.FindObjectOfType<CasualPrototype.Combat.PlayerHealth>();var hud=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.HudView>();
+if(h==null||hud==null)return "Missing runtime health or HUD";
+h.RestoreForLevelTransition(3);typeof(CasualPrototype.Combat.PlayerHealth).GetField("_invincibleTimer",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).SetValue(h,0f);
+h.TakeDamage(1,null);var ui=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.GameUiController>();if(ui!=null)typeof(CasualPrototype.UI.GameUiController).GetMethod("ShowOnly",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(ui,new object[]{null});var a=new UnityEditor.SerializedObject(hud).FindProperty("_hearts");var b=new System.Text.StringBuilder();
+for(int i=0;i<a.arraySize;i++){var image=a.GetArrayElementAtIndex(i).objectReferenceValue as UnityEngine.UI.Image;b.Append(" "+i+"="+(image!=null&&image.enabled)+":"+(image&&image.sprite?image.sprite.name:"missing"));}
+UnityEditor.EditorApplication.isPaused=true;UnityEditor.EditorApplication.Step();return "scene="+UnityEngine.SceneManagement.SceneManager.GetActiveScene().name+" hp="+h.CurrentHP+b;

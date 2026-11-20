@@ -1,0 +1,29 @@
+if (UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode) return "Play mode active; aborted";
+var current = UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();
+if (current.isDirty) return "Current scene has unsaved changes; aborted";
+var scene = UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Gameplay.unity", UnityEditor.SceneManagement.OpenSceneMode.Single);
+UnityEngine.GameObject props = null, ground = null;
+foreach (var root in scene.GetRootGameObjects()) { if (root.name == "Environment_Props_New") props = root; if (root.name == "Relief_Ground") ground = root; }
+if (props == null || ground == null) return "Required environment root or ground missing; aborted";
+if (props.transform.Find("SpawnArea_GrassFlower_v01") != null) return "Spawn detail group already exists; aborted";
+UnityEngine.Transform grass=null, flower=null;
+foreach(UnityEngine.Transform t in props.transform) { if(grass==null && t.name.StartsWith("env_new_grass_")) grass=t; if(flower==null && t.name.StartsWith("env_new_flower_")) flower=t; }
+var groundCollider=ground.GetComponent<UnityEngine.Collider>();
+if(grass==null || flower==null || groundCollider==null) return "Source or ground collider missing; aborted";
+var group=new UnityEngine.GameObject("SpawnArea_GrassFlower_v01"); group.transform.SetParent(props.transform,false);
+int added=0;
+for(int i=0;i<24;i++) {
+ float angle=i*2.399963f; float radius=6.8f+(i%4)*2.2f;
+ var p=new UnityEngine.Vector3(UnityEngine.Mathf.Cos(angle)*radius,30f,UnityEngine.Mathf.Sin(angle)*radius);
+ UnityEngine.RaycastHit hit;
+ if(!groundCollider.Raycast(new UnityEngine.Ray(p,UnityEngine.Vector3.down),out hit,60f)) continue;
+ bool nearObstacle=false;
+ foreach(var col in props.GetComponentsInChildren<UnityEngine.Collider>()) if(col.enabled && col.gameObject.activeInHierarchy && col.bounds.SqrDistance(hit.point)<2.25f) { nearObstacle=true; break; }
+ if(nearObstacle)continue;
+ var source=i%3==0?flower:grass;
+ var obj=UnityEngine.Object.Instantiate(source.gameObject,group.transform); obj.name=(i%3==0?"SpawnFlower_":"SpawnGrass_")+i.ToString("00");
+ obj.transform.position=hit.point; obj.transform.rotation=UnityEngine.Quaternion.Euler(0,i*137.5f,0); obj.transform.localScale=source.localScale*(i%3==0?1.45f:1.35f); added++;
+}
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+bool saved=UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);
+return "added="+added+" saved="+saved+" scene="+scene.path;

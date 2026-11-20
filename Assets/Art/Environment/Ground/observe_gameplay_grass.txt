@@ -1,0 +1,12 @@
+if(!EditorApplication.isPlaying) throw new System.Exception("Play required");
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene(); if(scene.path!="Assets/Scenes/Gameplay.unity")throw new System.Exception("Wrong scene");
+var player=scene.GetRootGameObjects().Single(g=>g.name=="Player");var movement=player.GetComponent("MovementController");var type=movement.GetType();
+var inputType=System.AppDomain.CurrentDomain.GetAssemblies().Select(a=>a.GetType("CasualPrototype.Core.InputDetector")).First(t=>t!=null);var input=inputType.GetProperty("Instance").GetValue(null,null); if(input==null)throw new System.Exception("Input not initialized");
+var field=inputType.GetField("OnScreenClicked",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic);var subscribers=(System.Delegate)field.GetValue(input);if(subscribers==null||!subscribers.GetInvocationList().Any(d=>d.Target==movement))throw new System.Exception("Player not subscribed");
+var path=System.IO.Path.Combine(Application.dataPath,"Art/Environment/Ground/gameplay_click_trace.txt");if(System.IO.File.Exists(path))throw new System.Exception("Trace exists");
+System.IO.File.WriteAllText(path,"Gameplay grass validation; actual Game view mouse click\n");
+int count=0,observed=0;Vector3 from=Vector3.zero,target=Vector3.zero;float eventTime=0;
+System.Action<Vector3> onClick=(Vector3 t)=>{count++;target=t;from=player.transform.position;eventTime=Time.realtimeSinceStartup;System.IO.File.AppendAllText(path,"EVENT "+count+" time="+eventTime.ToString("F4")+" from="+from.ToString("F4")+" target="+t.ToString("F4")+" moving="+type.GetProperty("IsMoving").GetValue(movement,null)+"\n");};
+inputType.GetEvent("OnScreenClicked").AddEventHandler(input,onClick);EditorApplication.CallbackFunction tick=null;
+tick=()=>{if(!EditorApplication.isPlaying||player==null){EditorApplication.update-=tick;return;}if(count>observed){var delta=player.transform.position-from;float dot=Vector3.Dot(delta,target-from);if(dot>0.00001f||Time.realtimeSinceStartup-eventTime>1f){System.IO.File.AppendAllText(path,"RESPONSE "+count+" elapsed="+(Time.realtimeSinceStartup-eventTime).ToString("F4")+" delta="+delta.ToString("F4")+" toward="+(dot>0.00001f)+"\n");observed=count;}}};EditorApplication.update+=tick;
+return "observer installed; player input subscribed; speed="+type.GetProperty("MoveSpeed").GetValue(movement,null);

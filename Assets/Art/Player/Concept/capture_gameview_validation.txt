@@ -1,0 +1,47 @@
+if (!EditorApplication.isPlaying) throw new System.Exception("This capture must run in Play mode.");
+GameObject player = null; Camera camera = null;
+for (int i = 0; i < UnityEngine.SceneManagement.SceneManager.sceneCount; i++)
+    foreach (var root in UnityEngine.SceneManagement.SceneManager.GetSceneAt(i).GetRootGameObjects()) {
+        if (root.name == "__GameViewValidationPlayer__") player = root;
+        if (root.name == "__GameViewValidationCamera__") camera = root.GetComponent<Camera>();
+    }
+if (player == null || camera == null) throw new System.Exception("Temporary player or camera not found.");
+var animator = player.GetComponent<Animator>();
+if (animator == null) throw new System.Exception("Animator is missing.");
+var path = System.IO.Path.Combine(Application.dataPath, "Art/Player/Concept/Game_View_Validation");
+var names = new[] { "Idle_Yaw000", "Idle_Yaw090", "Idle_Yaw180", "Idle_Yaw270", "Run_Yaw000", "Die_Yaw000" };
+foreach (var n in names) if (System.IO.File.Exists(System.IO.Path.Combine(path, n + ".png"))) throw new System.Exception("Capture exists; refusing overwrite: " + n);
+var rt = new RenderTexture(1080, 1920, 24, RenderTextureFormat.ARGB32); rt.Create();
+var previousActive = RenderTexture.active; var previousTarget = camera.targetTexture;
+var tex = new Texture2D(1080, 1920, TextureFormat.RGB24, false);
+var report = new System.Collections.Generic.List<string>();
+try {
+    camera.targetTexture = rt;
+    for (int i = 0; i < names.Length; i++) {
+        float yaw = i < 4 ? i * 90f : 0f;
+        player.transform.rotation = Quaternion.Euler(0f, yaw, 0f);
+        string state = i < 4 ? "Idle" : (i == 4 ? "Run" : "Die");
+        animator.SetFloat("MoveSpeed", state == "Run" ? 1f : 0f);
+        animator.Play(state, 0, state == "Die" ? 0.75f : 0.25f); animator.Update(0f);
+        var stateInfo = animator.GetCurrentAnimatorStateInfo(0);
+        if (!stateInfo.IsName(state)) throw new System.Exception("Unexpected Animator state for " + names[i]);
+        camera.Render(); RenderTexture.active = rt;
+        tex.ReadPixels(new Rect(0, 0, 1080, 1920), 0, 0); tex.Apply();
+        System.IO.File.WriteAllBytes(System.IO.Path.Combine(path, names[i] + ".png"), tex.EncodeToPNG());
+        float minX = 10f, minY = 10f, maxX = -10f, maxY = -10f; bool inFront = true; int rendererCount = 0;
+        foreach (var rend in player.GetComponentsInChildren<Renderer>(false)) {
+            if (!rend.enabled) continue; rendererCount++;
+            var b = rend.bounds;
+            for (int x = -1; x <= 1; x += 2) for (int y = -1; y <= 1; y += 2) for (int z = -1; z <= 1; z += 2) {
+                var point = b.center + Vector3.Scale(b.extents, new Vector3(x, y, z));
+                var v = camera.WorldToViewportPoint(point); if (v.z <= 0) inFront = false;
+                minX = Mathf.Min(minX, v.x); maxX = Mathf.Max(maxX, v.x); minY = Mathf.Min(minY, v.y); maxY = Mathf.Max(maxY, v.y);
+            }
+        }
+        report.Add(names[i] + ": state=" + state + " yaw=" + yaw + " visibleBounds=" + minX.ToString("F4") + "," + minY.ToString("F4") + "," + maxX.ToString("F4") + "," + maxY.ToString("F4") + " sizePx=" + ((maxX-minX)*1080).ToString("F1") + "x" + ((maxY-minY)*1920).ToString("F1") + " inFront=" + inFront + " renderers=" + rendererCount);
+    }
+} finally {
+    camera.targetTexture = previousTarget; RenderTexture.active = previousActive;
+    rt.Release(); UnityEngine.Object.DestroyImmediate(rt); UnityEngine.Object.DestroyImmediate(tex);
+}
+return "cameraPosition=" + camera.transform.position + "; cameraRotation=" + camera.transform.eulerAngles + "; fov=" + camera.fieldOfView + "; output=1080x1920; " + string.Join(" | ", report.ToArray());

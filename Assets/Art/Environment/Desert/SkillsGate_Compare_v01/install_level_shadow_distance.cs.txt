@@ -1,0 +1,6 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Still playing";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Active scene has unsaved changes; stopped";
+var type=System.AppDomain.CurrentDomain.GetAssemblies().Select(a=>a.GetType("LevelShadowDistance")).FirstOrDefault(t=>t!=null); if(type==null){UnityEditor.AssetDatabase.Refresh(); return "Waiting for component compilation";}
+string[] paths={"Assets/Scenes/Production/Level_01_Grassland.unity","Assets/Scenes/Production/Level_02_Desert.unity"};
+foreach(var p in paths){var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(p); var sun=UnityEngine.RenderSettings.sun; if(sun==null)return "Missing sun in "+p; if(sun.GetComponent(type)==null)sun.gameObject.AddComponent(type); UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene); if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))return "Save failed: "+p;}
+return "Saved shadow distance component in both levels";

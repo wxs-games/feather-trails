@@ -1,0 +1,18 @@
+var c = UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();
+var movement = UnityEngine.Object.FindObjectOfType<CasualPrototype.Core.MovementController>();
+if (c == null || movement == null) return "Missing runtime controller or movement";
+var flags = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic;
+var obstacles = (UnityEngine.Collider[])typeof(CasualPrototype.Core.MovementController).GetField("_rockObstacles", flags).GetValue(movement);
+int active = 0, hits = 0, blocked = 0;
+foreach (var col in obstacles) {
+    if (col == null || !col.enabled || !col.gameObject.activeInHierarchy) continue;
+    active++;
+    var b = col.bounds;
+    UnityEngine.RaycastHit hit;
+    if (col.Raycast(new UnityEngine.Ray(b.center + UnityEngine.Vector3.up * (b.extents.y + 2f), UnityEngine.Vector3.down), out hit, b.size.y + 4f)) hits++;
+    var from = new UnityEngine.Vector3(b.min.x - 1f, b.min.y, b.center.z);
+    var to = new UnityEngine.Vector3(b.max.x + 1f, b.min.y, b.center.z);
+    UnityEngine.Collider obstruction;
+    if (movement.TryGetBlockingRock(from, to, 0.3f, 0.3f, out obstruction)) blocked++;
+}
+return "level=" + c.CurrentLevel + " activeObstacles=" + active + " directColliderRayHits=" + hits + " movementObstructionChecks=" + blocked;

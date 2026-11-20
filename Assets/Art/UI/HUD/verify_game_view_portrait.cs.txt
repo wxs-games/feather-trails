@@ -1,0 +1,6 @@
+var asm=typeof(UnityEditor.Editor).Assembly;var sizesType=asm.GetType("UnityEditor.GameViewSizes");var groupType=asm.GetType("UnityEditor.GameViewSizeGroupType");var sizeType=asm.GetType("UnityEditor.GameViewSize");var viewType=asm.GetType("UnityEditor.GameView");
+var flags=System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance;
+var singleton=typeof(UnityEditor.ScriptableSingleton<>).MakeGenericType(sizesType).GetProperty("instance").GetValue(null,null);
+var group=sizesType.GetMethod("GetGroup").Invoke(singleton,new object[]{System.Enum.Parse(groupType,"Android")});var view=UnityEditor.EditorWindow.GetWindow(viewType);
+int index=(int)viewType.GetProperty("selectedSizeIndex",flags).GetValue(view,null);var size=group.GetType().GetMethod("GetGameViewSize",flags).Invoke(group,new object[]{index});
+return "index="+index+" width="+sizeType.GetProperty("width",flags).GetValue(size,null)+" height="+sizeType.GetProperty("height",flags).GetValue(size,null)+" playing="+UnityEngine.Application.isPlaying;

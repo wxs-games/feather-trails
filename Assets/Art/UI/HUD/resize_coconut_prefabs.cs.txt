@@ -1,0 +1,8 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+string[] paths={"Assets/Prefabs/Enemies/EnemyCoconut_Held.prefab","Assets/Prefabs/Enemies/EnemyCoconut_Projectile.prefab"};
+foreach(var path in paths){var p=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(path);if(p==null|| (p.transform.localScale-UnityEngine.Vector3.one).sqrMagnitude>0.0001f)return "Missing prefab or unexpected scale: "+path;}
+var output=new System.Text.StringBuilder();foreach(var path in paths){var root=UnityEditor.PrefabUtility.LoadPrefabContents(path);try{
+ root.transform.localScale=UnityEngine.Vector3.one*1.25f;var projectile=root.GetComponent<CasualPrototype.EnemyAI.EnemyProjectile>();if(projectile!=null){var so=new UnityEditor.SerializedObject(projectile);var radius=so.FindProperty("_radius");radius.floatValue*=1.25f;so.ApplyModifiedPropertiesWithoutUndo();}
+ var saved=UnityEditor.PrefabUtility.SaveAsPrefabAsset(root,path);if(saved==null)return "Failed to save "+path;output.AppendLine(path+" scale="+root.transform.localScale+(projectile!=null?" hitRadius="+new UnityEditor.SerializedObject(projectile).FindProperty("_radius").floatValue:""));
+}finally{UnityEditor.PrefabUtility.UnloadPrefabContents(root);}}
+UnityEditor.AssetDatabase.SaveAssets();return output.ToString();

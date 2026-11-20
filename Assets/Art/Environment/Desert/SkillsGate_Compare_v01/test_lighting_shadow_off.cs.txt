@@ -1,0 +1,2 @@
+if(!UnityEngine.Application.isPlaying||UnityEngine.RenderSettings.sun==null)return "No running sun";
+UnityEngine.RenderSettings.sun.shadows=UnityEngine.LightShadows.None;UnityEditor.EditorApplication.Step();return "Disabled shadows temporarily for comparison";

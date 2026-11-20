@@ -1,0 +1,43 @@
+if (!EditorApplication.isPlaying) throw new System.Exception("Play mode required.");
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+if(scene.path!="Assets/Scenes/Gameplay.unity") throw new System.Exception("Wrong scene.");
+var player=scene.GetRootGameObjects().Single(g=>g.name=="Player");
+var movement=player.GetComponent("MovementController"); var type=movement.GetType();
+var animator=player.GetComponentInChildren<Animator>(true);
+var inputType=System.AppDomain.CurrentDomain.GetAssemblies().Select(a=>a.GetType("CasualPrototype.Core.InputDetector")).First(t=>t!=null);
+var input=inputType.GetProperty("Instance").GetValue(null,null);
+if(input==null || UnityEngine.EventSystems.EventSystem.current==null) throw new System.Exception("Input or test EventSystem missing.");
+string path=System.IO.Path.Combine(Application.dataPath,"Art/Player/Concept/Movement_Input_Acceptance/InputTrace.txt");
+if(System.IO.File.Exists(path)) throw new System.Exception("Trace exists; refusing overwrite.");
+System.IO.File.WriteAllText(path,"Editor real mouse movement validation\n");
+var movingProperty=type.GetProperty("IsMoving");var targetProperty=type.GetProperty("CurrentTarget");
+bool priorMoving=(bool)movingProperty.GetValue(movement,null); Vector3 lastTarget=(Vector3)targetProperty.GetValue(movement,null);
+int eventCount=0; int sampledCount=0; float eventTime=0; Vector3 eventPosition=Vector3.zero; Vector3 eventTarget=Vector3.zero;
+string previousState=""; bool lastMoving=priorMoving;
+System.Action<Vector3> onClick=(Vector3 target)=>{
+    eventCount++; eventTime=Time.realtimeSinceStartup; eventPosition=player.transform.position; eventTarget=target;
+    var line="EVENT "+eventCount+" time="+eventTime.ToString("F4",System.Globalization.CultureInfo.InvariantCulture)+" priorMoving="+priorMoving+" position="+eventPosition.ToString("F4")+" previousTarget="+lastTarget.ToString("F4")+" newTarget="+target.ToString("F4")+" targetNow="+((Vector3)targetProperty.GetValue(movement,null)).ToString("F4")+"\n";
+    System.IO.File.AppendAllText(path,line); lastTarget=target;
+};
+inputType.GetEvent("OnScreenClicked").AddEventHandler(input,onClick);
+EditorApplication.CallbackFunction tick=null;
+tick=()=>{
+    if (!EditorApplication.isPlaying || player==null) { EditorApplication.update-=tick; return; }
+    bool moving=(bool)movingProperty.GetValue(movement,null); var state=animator.GetCurrentAnimatorStateInfo(0);
+    string stateName=state.IsName("Run")?"Run":state.IsName("Idle")?"Idle":state.IsName("Die")?"Die":"Other";
+    if(moving!=lastMoving || stateName!=previousState) {
+        System.IO.File.AppendAllText(path,"STATE time="+Time.realtimeSinceStartup.ToString("F4",System.Globalization.CultureInfo.InvariantCulture)+" moving="+moving+" animator="+stateName+" speed="+animator.GetFloat("MoveSpeed").ToString("F3",System.Globalization.CultureInfo.InvariantCulture)+" position="+player.transform.position.ToString("F4")+" target="+((Vector3)targetProperty.GetValue(movement,null)).ToString("F4")+"\n");
+        lastMoving=moving; previousState=stateName;
+    }
+    if(eventCount>sampledCount){
+        float elapsed=Time.realtimeSinceStartup-eventTime;
+        Vector3 delta=player.transform.position-eventPosition;
+        if(Vector3.Dot(delta,eventTarget-eventPosition)>0.00001f || elapsed>=0.2f){
+            System.IO.File.AppendAllText(path,"RESPONSE event="+eventCount+" elapsed="+elapsed.ToString("F4",System.Globalization.CultureInfo.InvariantCulture)+" delta="+delta.ToString("F4")+" towardNewTarget="+(Vector3.Dot(delta,eventTarget-eventPosition)>0.00001f)+"\n");
+            sampledCount=eventCount;
+        }
+    }
+    priorMoving=moving;
+};
+EditorApplication.update+=tick;
+return "observer installed; real mouse clicks will generate trace; inputSubscriberCount="+((System.Delegate)inputType.GetField("OnScreenClicked",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).GetValue(input)).GetInvocationList().Length;

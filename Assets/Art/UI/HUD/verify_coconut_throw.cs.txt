@@ -1,0 +1,12 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";
+CasualPrototype.EnemyAI.EnemyAIController gorilla=null;foreach(var ai in UnityEngine.Object.FindObjectsOfType<CasualPrototype.EnemyAI.EnemyAIController>())if(ai.Type==CasualPrototype.EnemyAI.EnemyType.C){gorilla=ai;break;}
+if(gorilla==null)return "No gorilla generated yet";
+var type=typeof(CasualPrototype.EnemyAI.EnemyAIController);var flags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic;
+type.GetMethod("BeginThrow",flags).Invoke(gorilla,null);var held=type.GetField("_heldProp",flags).GetValue(gorilla) as UnityEngine.GameObject;if(held==null)return "Held coconut missing";
+var heldRenderer=held.GetComponentInChildren<UnityEngine.Renderer>();var heldBounds=heldRenderer.bounds.size;var heldScale=held.transform.lossyScale;var heldPosition=held.transform.position;
+type.GetMethod("FireProjectile",flags).Invoke(gorilla,null);
+var projectiles=gorilla.GetComponentsInChildren<CasualPrototype.EnemyAI.EnemyProjectile>(true);CasualPrototype.EnemyAI.EnemyProjectile active=null;float closest=float.PositiveInfinity;int liveCount=0;foreach(var p in projectiles)if(p.gameObject.activeInHierarchy&&p.IsActive){liveCount++;float d=UnityEngine.Vector3.Distance(heldPosition,p.transform.position);if(d<closest){closest=d;active=p;}}
+if(active==null)return "No active projectile after throw; heldBounds="+heldBounds;
+var radius=new UnityEditor.SerializedObject(active).FindProperty("_radius").floatValue;var r=active.GetComponentInChildren<UnityEngine.Renderer>();
+UnityEditor.EditorApplication.isPaused=true;
+return "heldBeforeRelease="+heldBounds+" heldWorldScale="+heldScale+" heldAfterRelease="+held.activeSelf+" projectileBounds="+r.bounds.size+" projectileWorldScale="+active.transform.lossyScale+" hitRadius="+radius+" liveProjectiles="+liveCount+" nearestSpawnDistanceFromHand="+closest;

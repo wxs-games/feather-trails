@@ -1,0 +1,9 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";
+var c=UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();var hp=UnityEngine.Object.FindObjectOfType<CasualPrototype.Combat.PlayerHealth>();
+if(c==null||hp==null||c.CurrentLevel!=1)return "Not in level one";
+hp.RestoreForLevelTransition(2);
+UnityEngine.Events.UnityAction<UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode> handler=null;
+handler=(scene,mode)=>{if(scene.name!="Level_02_Desert")return;UnityEngine.SceneManagement.SceneManager.sceneLoaded-=handler;UnityEditor.EditorApplication.isPaused=true;};
+UnityEngine.SceneManagement.SceneManager.sceneLoaded+=handler;
+typeof(CasualPrototype.WaveSystem.WaveSystemController).GetMethod("ResolveSurvival",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(c,null);
+return "Simulated first-level completion with 2 HP; activeScene="+UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;

@@ -1,0 +1,6 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+var s=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(s.path!="Assets/Scenes/Production/Level_02_Desert.unity"||s.isDirty)return "Wrong scene or unsaved edits";
+var names=new System.Collections.Generic.HashSet<string>{"WHITEBOX_Ground","Grass_Ground","Environment_Props_New","Grass_Decals","Environment_Landmarks"};
+foreach(var root in s.GetRootGameObjects())if(names.Contains(root.name)&&root.activeSelf)return "Expected hidden root is active: "+root.name;
+int n=0;foreach(var root in s.GetRootGameObjects())if(names.Contains(root.name)){UnityEngine.Object.DestroyImmediate(root);n++;}
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(s);return "Removed hidden grassland roots="+n+" saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(s);

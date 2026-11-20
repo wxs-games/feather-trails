@@ -1,0 +1,7 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing";
+var active=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(active.isDirty)return "Unsaved scene";
+var s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Level_01_Grassland.unity");
+var b=new System.Text.StringBuilder();foreach(var root in s.GetRootGameObjects()){
+ var hud=root.GetComponentInChildren<CasualPrototype.UI.HudView>(true);if(hud!=null){var so=new UnityEditor.SerializedObject(hud);var a=so.FindProperty("_hearts");b.AppendLine("HUD="+root.name+" count="+a.arraySize);for(int i=0;i<a.arraySize;i++){var im=a.GetArrayElementAtIndex(i).objectReferenceValue as UnityEngine.UI.Image;if(im!=null)b.AppendLine(im.name+" rect="+im.rectTransform.rect+" color="+im.color+" sprite="+(im.sprite?im.sprite.name:"none"));}}
+ var h=root.GetComponentInChildren<CasualPrototype.UI.HudHeart3DView>(true);if(h!=null)b.AppendLine("3D="+h.gameObject.name+" enabled="+h.enabled);
+}return b.ToString();

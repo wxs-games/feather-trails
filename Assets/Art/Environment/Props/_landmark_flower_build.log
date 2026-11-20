@@ -1,0 +1,11 @@
+E:\desktop\UnityXiangMu\Weixin\Assets\Art\Environment\Props\create_landmark_flower_cluster_v01.py:21: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+TRIS 544
+Info: Saved as "env_ch01_landmark_flower_cluster_v01.blend"
+
+FBX export starting... 'E:/desktop/UnityXiangMu/Weixin/Assets/Art/Environment/Props\\env_ch01_landmark_flower_cluster_v01.fbx'
+export finished in 0.0146 sec.
+EXPORTED E:/desktop/UnityXiangMu/Weixin/Assets/Art/Environment/Props\env_ch01_landmark_flower_cluster_v01.fbx tris 544
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

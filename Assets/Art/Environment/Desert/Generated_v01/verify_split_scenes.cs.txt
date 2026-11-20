@@ -1,0 +1,16 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+var sb=new System.Text.StringBuilder();string dir="Assets/Scenes/Production/";
+foreach(var name in new[]{"BootstrapLoading_v01","Home","Level_01_Grassland","Level_02_Desert"}){
+ var s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(dir+name+".unity");int missing=0,objects=0;CasualPrototype.UI.GameUiController ui=null;CasualPrototype.WaveSystem.WaveSystemController wave=null;CasualPrototype.UI.RealLoadingScreen loader=null;
+ foreach(var root in s.GetRootGameObjects())foreach(var t in root.GetComponentsInChildren<UnityEngine.Transform>(true)){
+  objects++;missing+=UnityEditor.GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject);
+  if(ui==null)ui=t.GetComponent<CasualPrototype.UI.GameUiController>();if(wave==null)wave=t.GetComponent<CasualPrototype.WaveSystem.WaveSystemController>();if(loader==null)loader=t.GetComponent<CasualPrototype.UI.RealLoadingScreen>();
+ }
+ sb.Append(name+" objects="+objects+" missingScripts="+missing+" ui="+(ui!=null)+" wave="+(wave!=null));
+ if(ui!=null){var so=new UnityEditor.SerializedObject(ui);sb.Append(" homeOnly="+so.FindProperty("_homeSceneOnly").boolValue+" mainPanel="+(so.FindProperty("_mainMenuPanel").objectReferenceValue!=null));}
+ if(wave!=null){var so=new UnityEditor.SerializedObject(wave);sb.Append(" level="+so.FindProperty("_sceneLevel").intValue+" config="+(so.FindProperty("_config").objectReferenceValue!=null)+" player="+(so.FindProperty("_player").objectReferenceValue!=null));}
+ if(loader!=null){var so=new UnityEditor.SerializedObject(loader);sb.Append(" next="+so.FindProperty("_nextScene").stringValue+" comic="+so.FindProperty("_comicPanels").arraySize);}
+ sb.AppendLine();
+}
+return sb.ToString();

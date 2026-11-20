@@ -1,0 +1,1 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing"; UnityEngine.Time.timeScale=1f; UnityEngine.SceneManagement.SceneManager.LoadScene("Home"); return "Loaded Home";

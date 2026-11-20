@@ -1,0 +1,1 @@
+UnityEditor.SceneManagement.EditorSceneManager.playModeStartScene=null; UnityEditor.EditorApplication.isPlaying=false; return "Stopped preview";

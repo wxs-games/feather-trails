@@ -1,0 +1,7 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity"); int changed=0;
+foreach(var root in scene.GetRootGameObjects())if(root.name=="Environment_Landmarks")foreach(var r in root.GetComponentsInChildren<UnityEngine.Renderer>(true)){
+ if(r.name.StartsWith("Grass_")){
+ var ms=r.materials; for(int i=0;i<ms.Length;i++){var m=new UnityEngine.Material(UnityEngine.Shader.Find("Unlit/Color"));m.color=new UnityEngine.Color(.35f,.72f,.12f);ms[i]=m;}r.materials=ms;changed++;
+ }
+}
+UnityEditor.EditorApplication.Step(); return "Temporary bright grass renderers="+changed;

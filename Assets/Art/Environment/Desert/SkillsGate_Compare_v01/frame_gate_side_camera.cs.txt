@@ -1,0 +1,1 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";var c=UnityEngine.Camera.main;if(!c)return "No camera";c.transform.position=new UnityEngine.Vector3(8,8,3);c.transform.rotation=UnityEngine.Quaternion.LookRotation(new UnityEngine.Vector3(0,2.8f,10)-c.transform.position);UnityEditor.EditorApplication.Step();return "Side angle set";

@@ -1,0 +1,10 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";
+var controller=UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();var player=UnityEngine.Object.FindObjectOfType<CasualPrototype.Core.MovementController>();if(controller==null||player==null)return "Controller or player missing";
+var ws=new UnityEditor.SerializedObject(controller);var prefab=ws.FindProperty("_enemyCPrefab").objectReferenceValue as UnityEngine.GameObject;if(prefab==null)return "Enemy C not configured";
+var gorilla=UnityEngine.Object.Instantiate(prefab,player.transform.position+new UnityEngine.Vector3(2f,0f,3f),UnityEngine.Quaternion.identity);gorilla.name="TEST_Gorilla_Size";
+var ai=gorilla.GetComponent<CasualPrototype.EnemyAI.EnemyAIController>();var anim=gorilla.GetComponent<UnityEngine.Animator>();var collider=gorilla.GetComponent<UnityEngine.Collider>();if(ai==null||anim==null||collider==null)return "Missing runtime components";
+ai.SetTarget(player.transform);var so=new UnityEditor.SerializedObject(ai);var hand=so.FindProperty("_projectileSpawnPoint").objectReferenceValue as UnityEngine.Transform;var controllerAsset=anim.runtimeAnimatorController;
+anim.Play(UnityEngine.Animator.StringToHash("Gorilla_Rig_Test|EnemyC_Throw"),0,0.35f);anim.Update(0.01f);
+var ui=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.GameUiController>();if(ui!=null)typeof(CasualPrototype.UI.GameUiController).GetMethod("ShowOnly",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic).Invoke(ui,new object[]{null});
+UnityEditor.EditorApplication.isPaused=true;UnityEditor.EditorApplication.Step();
+return "scene="+UnityEngine.SceneManagement.SceneManager.GetActiveScene().name+" rootScale="+gorilla.transform.localScale+" collider="+collider.bounds.size+" animator="+(controllerAsset?controllerAsset.name:"missing")+" hand="+(hand?hand.name:"missing")+" handIsChild="+(hand!=null&&hand.IsChildOf(gorilla.transform))+" state="+anim.GetCurrentAnimatorStateInfo(0).shortNameHash;

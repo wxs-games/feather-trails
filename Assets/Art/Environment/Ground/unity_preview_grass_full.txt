@@ -1,0 +1,17 @@
+var original=UnityEngine.SceneManagement.SceneManager.GetActiveScene(); if(original.path!="Assets/Scenes/Gameplay.unity"||original.isDirty||EditorApplication.isPlaying) throw new System.Exception("Expected saved Gameplay scene");
+var path=System.IO.Path.Combine(Application.dataPath,"Art/Environment/Ground/env_ch01_grass_gameview_full_v02.png"); if(System.IO.File.Exists(path)) throw new System.Exception("Output exists");
+var tile=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Art/Environment/Ground/env_ch01_grass_tile_v01.prefab"); var playerPrefab=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Art/Player/Player.prefab");
+var temp=UnityEditor.SceneManagement.EditorSceneManager.NewScene(UnityEditor.SceneManagement.NewSceneSetup.EmptyScene,UnityEditor.SceneManagement.NewSceneMode.Additive);
+Material mat=null;
+try {
+ UnityEngine.SceneManagement.SceneManager.SetActiveScene(temp);
+ var ground=(GameObject)PrefabUtility.InstantiatePrefab(tile,temp); ground.transform.localScale*=40; var mr=ground.GetComponentInChildren<MeshRenderer>(); mat=new Material(mr.sharedMaterial); mat.mainTextureScale=new Vector2(40,40); mr.sharedMaterial=mat;
+ var player=(GameObject)PrefabUtility.InstantiatePrefab(playerPrefab,temp); player.transform.position=Vector3.zero;
+ var srcCam=original.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<Camera>(true)).First(c=>c.CompareTag("MainCamera")); var cg=new GameObject("PreviewCamera"); var cam=cg.AddComponent<Camera>(); EditorUtility.CopySerialized(srcCam,cam); cg.transform.position=srcCam.transform.position; cg.transform.rotation=srcCam.transform.rotation;
+ var srcLight=original.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<Light>(true)).First(l=>l.type==LightType.Directional); var lg=new GameObject("PreviewLight");var light=lg.AddComponent<Light>();EditorUtility.CopySerialized(srcLight,light);lg.transform.rotation=srcLight.transform.rotation;
+ foreach(var obj in temp.GetRootGameObjects()) foreach(var tr in obj.GetComponentsInChildren<Transform>(true)) tr.gameObject.layer=31; cam.cullingMask=1<<31; light.cullingMask=1<<31;
+ var rt=new RenderTexture(1080,1920,24); var tex=new Texture2D(1080,1920,TextureFormat.RGB24,false);var previous=RenderTexture.active;
+ try{rt.Create();cam.targetTexture=rt;cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1080,1920),0,0);tex.Apply();System.IO.File.WriteAllBytes(path,tex.EncodeToPNG());}
+ finally{cam.targetTexture=null;RenderTexture.active=previous;rt.Release();UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(tex);}
+ return "full preview rendered at 1080x1920, camera="+cg.transform.position.ToString("F2")+", tile UV repetitions=40x40";
+} finally{UnityEngine.SceneManagement.SceneManager.SetActiveScene(original);UnityEditor.SceneManagement.EditorSceneManager.CloseScene(temp,true);if(mat!=null)UnityEngine.Object.DestroyImmediate(mat);}

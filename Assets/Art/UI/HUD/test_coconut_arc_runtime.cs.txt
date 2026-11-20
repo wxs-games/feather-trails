@@ -1,0 +1,11 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";
+var prefab=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>("Assets/Prefabs/Enemies/EnemyCoconut_Projectile.prefab");if(prefab==null)return "Projectile prefab missing";
+var owner=new UnityEngine.GameObject("TEST_Arc_Owner");owner.transform.position=new UnityEngine.Vector3(100,5,100);
+var item=UnityEngine.Object.Instantiate(prefab,owner.transform);item.transform.position=owner.transform.position;
+var p=item.GetComponent<CasualPrototype.EnemyAI.EnemyProjectile>();var so=new UnityEditor.SerializedObject(p);so.FindProperty("_hitMask").intValue=0;so.ApplyModifiedPropertiesWithoutUndo();
+var origin=item.transform.position;var offset=new UnityEngine.Vector3(8,0,0);var velocity=CasualPrototype.EnemyAI.EnemyAIController.CalculateArcVelocity(offset,p.Gravity,8,1.5f,2.5f);float duration=offset.x/velocity.x;
+UnityEngine.Time.timeScale=1f;UnityEditor.EditorApplication.isPaused=false;p.Launch(velocity.normalized,1,velocity.magnitude,owner);owner.transform.position+=UnityEngine.Vector3.right*3f;
+float start=UnityEngine.Time.time,maxY=origin.y,minError=float.PositiveInfinity;UnityEditor.EditorApplication.CallbackFunction tick=null;
+tick=()=>{if(!UnityEngine.Application.isPlaying||p==null){UnityEditor.EditorApplication.update-=tick;return;}float elapsed=UnityEngine.Time.time-start;var at=p.transform.position;maxY=UnityEngine.Mathf.Max(maxY,at.y);minError=UnityEngine.Mathf.Min(minError,UnityEngine.Vector3.Distance(at,origin+offset));
+ if(elapsed>=duration+0.08f){UnityEditor.EditorApplication.update-=tick;UnityEngine.Debug.Log("[CoconutArcTest] apex="+(maxY-origin.y).ToString("F2")+" nearestTarget="+minError.ToString("F2")+" parentMoved=3");UnityEngine.Object.Destroy(owner);UnityEngine.Time.timeScale=0;UnityEditor.EditorApplication.isPaused=true;}};
+UnityEditor.EditorApplication.update+=tick;return "Runtime arc probe started; duration="+duration.ToString("F2");

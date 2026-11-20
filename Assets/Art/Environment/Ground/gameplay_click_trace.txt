@@ -1,0 +1,4 @@
+Gameplay grass validation; actual Game view mouse click
+EVENT 1 time=38.5362 from=(0.0000, 0.0000, 0.0000) target=(17.8234, 0.0000, 8.6740) moving=True
+RESPONSE 1 elapsed=0.0045 delta=(0.1926, 0.0000, 0.0937) toward=True
+ARRIVAL position=(17.8234, 0.0000, 8.6740) target=(17.8234, 0.0000, 8.6740) distance=0.0000 moving=False; captured gameplay_grass_play.png

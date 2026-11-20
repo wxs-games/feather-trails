@@ -1,0 +1,1 @@
+systems=2 root_loop=False flash_loop=False duration=0.3 early_count=8 early_avg_radius=0.4340 late_count=8 late_avg_radius=0.2500 particles_at_0.36=0

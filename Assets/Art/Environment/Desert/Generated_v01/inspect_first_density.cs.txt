@@ -1,0 +1,11 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity");
+var sb=new System.Text.StringBuilder();
+foreach(var root in scene.GetRootGameObjects()) if(root.name=="Environment_Props_New") {
+ var groups=new System.Collections.Generic.Dictionary<string,int[]>();
+ foreach(UnityEngine.Transform t in root.transform) {
+  string n=t.name; int i=n.LastIndexOf('_'); if(i>0)n=n.Substring(0,i);
+  if(!groups.ContainsKey(n))groups[n]=new int[3]; var g=groups[n]; g[0]++; var p=t.position; float d=new UnityEngine.Vector2(p.x,p.z).magnitude; if(d<10)g[1]++; if(d<20)g[2]++;
+ }
+ foreach(var kv in groups)sb.AppendLine(kv.Key+" total="+kv.Value[0]+" within10="+kv.Value[1]+" within20="+kv.Value[2]);
+}
+return sb.ToString();

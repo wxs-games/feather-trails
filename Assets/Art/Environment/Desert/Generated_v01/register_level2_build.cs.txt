@@ -1,0 +1,7 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; no changes";
+string dest="Assets/Scenes/Gameplay_Level2.unity";
+if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(dest)==null)return "Level two scene missing";
+var list=new System.Collections.Generic.List<UnityEditor.EditorBuildSettingsScene>(UnityEditor.EditorBuildSettings.scenes);
+bool found=false;foreach(var item in list)if(item.path==dest){item.enabled=true;found=true;}
+if(!found)list.Add(new UnityEditor.EditorBuildSettingsScene(dest,true));
+UnityEditor.EditorBuildSettings.scenes=list.ToArray();return "Registered level two in build; total="+list.Count;

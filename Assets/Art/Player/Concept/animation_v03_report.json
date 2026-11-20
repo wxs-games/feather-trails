@@ -1,0 +1,43 @@
+{
+  "scene": "Player_Animated_v03_Final",
+  "rig": "Player_Rig.001",
+  "bones": [
+    "Root",
+    "Body",
+    "Neck",
+    "Head",
+    "Wing.L",
+    "Wing.R",
+    "Leg.L",
+    "Foot.L",
+    "Leg.R",
+    "Foot.R"
+  ],
+  "actions": [
+    {
+      "name": "Player_Idle",
+      "frame_start": 1.0,
+      "frame_end": 31.0,
+      "preview_frame": 16
+    },
+    {
+      "name": "Player_Run",
+      "frame_start": 1.0,
+      "frame_end": 31.0,
+      "preview_frame": 9
+    },
+    {
+      "name": "Player_Die",
+      "frame_start": 1.0,
+      "frame_end": 20.0,
+      "preview_frame": 20
+    }
+  ],
+  "fps": 30,
+  "fbx": "Player_Goose_Animated_v03.fbx",
+  "blend": "Player_Goose_Animated_v03.blend",
+  "bound_objects": 67,
+  "scope": "generic rig, Idle/Run/Die; Unity import pending",
+  "run_pose_review": "leg swing revised; webbing guide curves hidden",
+  "fbx_reexported": true
+}

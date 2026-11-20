@@ -1,0 +1,485 @@
+{
+  "objects": 71,
+  "non_manifold_base_meshes": [
+    "SM_Banner"
+  ],
+  "note": "Banner base is intentionally an open sheet with Solidify; other objects should be closed.",
+  "items": {
+    "SM_Foundation": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_Footing": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCore": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCourse": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCourse.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCourse.002": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCourse.003": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCap_Lower": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCap_Upper": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_InlayBacking": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_InlayDiamond": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_InlayDiamond.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_InlayDiamond.002": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_Foundation.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_Footing.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCore.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCourse.004": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCourse.005": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCourse.006": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCourse.007": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCap_Lower.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ColumnCap_Upper.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_InlayBacking.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_InlayDiamond.003": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_InlayDiamond.004": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_InlayDiamond.005": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_00": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_01": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_02": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_03": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_04": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_05": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_06": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_07": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_08": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_09": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_ArchStone_10": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_Keystone": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_KeystoneInset": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_SunMedallion": {
+      "vertices": 86,
+      "faces": 96,
+      "modifiers": []
+    },
+    "SM_SunRay": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_SunRay.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_SunRay.002": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_SunRay.003": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_SunRay.004": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_SunRay.005": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_SunRay.006": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_SunRay.007": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_BannerRail": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_Banner": {
+      "vertices": 34,
+      "faces": 16,
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL"
+      ]
+    },
+    "SM_BannerLoop": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_BannerLoop.001": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_BannerLoop.002": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_BannerLoop.003": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_BannerLoop.004": {
+      "vertices": 8,
+      "faces": 6,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_BannerTassel": {
+      "vertices": 86,
+      "faces": 96,
+      "modifiers": []
+    },
+    "SM_BannerTassel.001": {
+      "vertices": 86,
+      "faces": 96,
+      "modifiers": []
+    },
+    "SM_CactusStem": {
+      "vertices": 20,
+      "faces": 12,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_CactusArm": {
+      "vertices": 18,
+      "faces": 11,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_CactusArm.001": {
+      "vertices": 18,
+      "faces": 11,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_CactusBloom": {
+      "vertices": 86,
+      "faces": 96,
+      "modifiers": []
+    },
+    "SM_CactusBloomPetal": {
+      "vertices": 34,
+      "faces": 40,
+      "modifiers": []
+    },
+    "SM_CactusBloomPetal.001": {
+      "vertices": 34,
+      "faces": 40,
+      "modifiers": []
+    },
+    "SM_CactusBloomPetal.002": {
+      "vertices": 34,
+      "faces": 40,
+      "modifiers": []
+    },
+    "SM_CactusStem.001": {
+      "vertices": 20,
+      "faces": 12,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_CactusArm.002": {
+      "vertices": 18,
+      "faces": 11,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_CactusArm.003": {
+      "vertices": 18,
+      "faces": 11,
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    "SM_CactusBloom.001": {
+      "vertices": 86,
+      "faces": 96,
+      "modifiers": []
+    },
+    "SM_CactusBloomPetal.003": {
+      "vertices": 34,
+      "faces": 40,
+      "modifiers": []
+    },
+    "SM_CactusBloomPetal.004": {
+      "vertices": 34,
+      "faces": 40,
+      "modifiers": []
+    },
+    "SM_CactusBloomPetal.005": {
+      "vertices": 34,
+      "faces": 40,
+      "modifiers": []
+    }
+  }
+}

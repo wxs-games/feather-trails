@@ -1,0 +1,4 @@
+var c=UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();
+if(!UnityEngine.Application.isPlaying || c==null || c.IsRunning || c.CurrentLevel!=1) return "Not at first-level menu; no change";
+typeof(CasualPrototype.WaveSystem.WaveSystemController).GetField("_highestUnlockedLevel",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic).SetValue(c,1);
+return "Selected level 1 for this play session; saved unlock unchanged";

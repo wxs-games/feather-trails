@@ -1,0 +1,21 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+string dir="Assets/Scenes/Production/", backupDir="Assets/Scenes/Testing/";var names=new[]{"Level_01_Grassland","Level_02_Desert"};
+foreach(var name in names){string source=dir+name+".unity",backup=backupDir+name+"_BeforeLighting_20261113.unity";if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(source)==null)return "Missing "+source;if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(backup)!=null)return "Backup already exists: "+backup;}
+foreach(var name in names)if(!UnityEditor.AssetDatabase.CopyAsset(dir+name+".unity",backupDir+name+"_BeforeLighting_20261113.unity"))return "Backup failed: "+name;
+var output=new System.Text.StringBuilder();foreach(var name in names){
+ var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(dir+name+".unity");UnityEngine.Light sun=null;
+ foreach(var root in scene.GetRootGameObjects())if(root.name=="Directional Light")sun=root.GetComponent<UnityEngine.Light>();
+ if(sun==null||sun.type!=UnityEngine.LightType.Directional)return "Main directional light missing: "+name;
+ bool desert=name.Contains("Desert");sun.color=desert?new UnityEngine.Color(1f,.91f,.76f):new UnityEngine.Color(1f,.95f,.84f);
+ sun.intensity=desert?1.05f:1.0f;sun.shadows=UnityEngine.LightShadows.Soft;sun.shadowStrength=desert?.48f:.52f;sun.shadowBias=.05f;sun.shadowNormalBias=.4f;
+ sun.transform.rotation=UnityEngine.Quaternion.Euler(desert?52f:50f,desert?320f:330f,0f);
+ UnityEngine.RenderSettings.sun=sun;UnityEngine.RenderSettings.ambientMode=UnityEngine.Rendering.AmbientMode.Trilight;
+ UnityEngine.RenderSettings.ambientSkyColor=desert?new UnityEngine.Color(.64f,.69f,.72f):new UnityEngine.Color(.60f,.71f,.78f);
+ UnityEngine.RenderSettings.ambientEquatorColor=desert?new UnityEngine.Color(.56f,.52f,.43f):new UnityEngine.Color(.52f,.57f,.42f);
+ UnityEngine.RenderSettings.ambientGroundColor=desert?new UnityEngine.Color(.39f,.32f,.23f):new UnityEngine.Color(.32f,.34f,.23f);
+ UnityEngine.RenderSettings.ambientIntensity=1f;
+ UnityEditor.EditorUtility.SetDirty(sun);UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+ if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))return "Save failed: "+name;
+ output.AppendLine(name+" sun="+sun.intensity+" shadow="+sun.shadows+" strength="+sun.shadowStrength+" saved");
+}UnityEditor.AssetDatabase.SaveAssets();return output.ToString();

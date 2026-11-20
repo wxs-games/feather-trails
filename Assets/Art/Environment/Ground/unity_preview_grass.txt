@@ -1,0 +1,35 @@
+if(EditorApplication.isPlayingOrWillChangePlaymode) throw new System.Exception("Exit Play mode first.");
+var original=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+if(original.path!="Assets/Scenes/Gameplay.unity" || original.isDirty) throw new System.Exception("Expected saved Gameplay scene.");
+string dir="Assets/Art/Environment/Ground/";
+string matPath=dir+"env_ch01_grass_Mat.mat", prefabPath=dir+"env_ch01_grass_tile_v01.prefab";
+string imagePath=System.IO.Path.Combine(Application.dataPath,"Art/Environment/Ground/env_ch01_grass_gameview_v01.png");
+if(System.IO.File.Exists(matPath)||System.IO.File.Exists(prefabPath)||System.IO.File.Exists(imagePath)) throw new System.Exception("Output exists");
+AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+var model=AssetDatabase.LoadAssetAtPath<GameObject>(dir+"env_ch01_grass_tile_v01.fbx");
+var texture=AssetDatabase.LoadAssetAtPath<Texture2D>(dir+"env_ch01_grass_tile_v01_albedo.png");
+if(model==null||texture==null) throw new System.Exception("Model or texture missing");
+var mat=new Material(Shader.Find("Standard")); mat.name="env_ch01_grass_Mat"; mat.mainTexture=texture; mat.SetFloat("_Glossiness",0f); AssetDatabase.CreateAsset(mat,matPath);
+var temp=UnityEditor.SceneManagement.EditorSceneManager.NewScene(UnityEditor.SceneManagement.NewSceneSetup.EmptyScene,UnityEditor.SceneManagement.NewSceneMode.Additive);
+try {
+ UnityEngine.SceneManagement.SceneManager.SetActiveScene(temp);
+ var root=(GameObject)PrefabUtility.InstantiatePrefab(model,temp); root.name="env_ch01_grass_tile_v01";
+ var filters=root.GetComponentsInChildren<MeshFilter>(); if(filters.Length!=1 || filters[0].sharedMesh==null) throw new System.Exception("Expected one imported ground mesh");
+ var filter=filters[0]; var renderer=filter.GetComponent<MeshRenderer>(); renderer.sharedMaterial=mat; var collider=filter.gameObject.AddComponent<MeshCollider>(); collider.sharedMesh=filter.sharedMesh;
+ var bounds=renderer.bounds; if(Mathf.Abs(bounds.size.x-10f)>.05f || Mathf.Abs(bounds.size.z-10f)>.05f || bounds.size.y>.05f) throw new System.Exception("Unexpected bounds "+bounds);
+ var prefab=PrefabUtility.SaveAsPrefabAsset(root,prefabPath); if(prefab==null) throw new System.Exception("Prefab save failed");
+ for(int x=-2;x<=2;x++) for(int z=-2;z<=2;z++) if(x!=0||z!=0){var tile=(GameObject)PrefabUtility.InstantiatePrefab(prefab,temp);tile.transform.position=new Vector3(x*10,0,z*10);}
+ var playerPrefab=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Art/Player/Player.prefab"); var player=(GameObject)PrefabUtility.InstantiatePrefab(playerPrefab,temp); player.transform.position=Vector3.zero;
+ var sourceCam=original.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<Camera>(true)).First(c=>c.CompareTag("MainCamera"));
+ var camGo=new GameObject("PreviewCamera"); var cam=camGo.AddComponent<Camera>(); EditorUtility.CopySerialized(sourceCam,cam); camGo.transform.position=sourceCam.transform.position; camGo.transform.rotation=sourceCam.transform.rotation;
+ var sourceLight=original.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<Light>(true)).First(l=>l.type==LightType.Directional);
+ var lg=new GameObject("PreviewLight"); var light=lg.AddComponent<Light>(); EditorUtility.CopySerialized(sourceLight,light); lg.transform.rotation=sourceLight.transform.rotation;
+ foreach(var obj in temp.GetRootGameObjects()) foreach(var tr in obj.GetComponentsInChildren<Transform>(true)) tr.gameObject.layer=31;
+ cam.cullingMask=1<<31; light.cullingMask=1<<31;
+ Physics.SyncTransforms(); RaycastHit hit; if(!Physics.Raycast(new Vector3(3,10,3),Vector3.down,out hit,20f,1<<31)||hit.collider.GetComponent<MeshCollider>()==null) throw new System.Exception("Ground raycast failed");
+ var rt=new RenderTexture(1080,1920,24); var tex=new Texture2D(1080,1920,TextureFormat.RGB24,false); var previous=RenderTexture.active;
+ try {rt.Create();cam.targetTexture=rt;cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1080,1920),0,0);tex.Apply();System.IO.File.WriteAllBytes(imagePath,tex.EncodeToPNG());}
+ finally {cam.targetTexture=null;RenderTexture.active=previous;rt.Release();UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(tex);}
+ AssetDatabase.SaveAssets();
+ return "model bounds="+bounds.size.ToString("F3")+"; mesh triangles="+(filter.sharedMesh.triangles.Length/3)+"; tiles=25; collider raycast="+hit.point.ToString("F3")+"; image="+imagePath+"; prefab="+prefabPath;
+} finally {UnityEngine.SceneManagement.SceneManager.SetActiveScene(original);UnityEditor.SceneManagement.EditorSceneManager.CloseScene(temp,true);}

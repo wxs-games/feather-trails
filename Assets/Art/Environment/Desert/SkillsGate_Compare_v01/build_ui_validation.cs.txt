@@ -1,0 +1,4 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Stop play mode before building";
+var group=UnityEditor.BuildTargetGroup.Android; var previous=UnityEditor.PlayerSettings.GetApplicationIdentifier(group);
+try { UnityEditor.PlayerSettings.SetApplicationIdentifier(group,"com.DefaultCompany.WeixinUiValidation"); var scenes=System.Array.ConvertAll(System.Array.FindAll(UnityEditor.EditorBuildSettings.scenes,s=>s.enabled),s=>s.path); var output=System.IO.Path.Combine(System.IO.Path.GetTempPath(),"WeixinUiValidation.apk"); var report=UnityEditor.BuildPipeline.BuildPlayer(scenes,output,UnityEditor.BuildTarget.Android,UnityEditor.BuildOptions.Development); return "result="+report.summary.result+" errors="+report.summary.totalErrors+" path="+output; }
+finally { UnityEditor.PlayerSettings.SetApplicationIdentifier(group,previous); }

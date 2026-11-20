@@ -1,0 +1,2 @@
+if (UnityEditor.EditorApplication.isPlaying) { UnityEditor.EditorApplication.isPlaying = false; return "Stopped play mode"; }
+return "Already in edit mode";

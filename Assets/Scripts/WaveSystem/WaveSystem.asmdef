@@ -1,0 +1,20 @@
+{
+    "name": "CasualPrototype.WaveSystem",
+    "rootNamespace": "CasualPrototype.WaveSystem",
+    "references": [
+        "CasualPrototype.Core",
+        "CasualPrototype.Combat",
+        "CasualPrototype.EnemyAI",
+        "UnityEngine.CoreModule",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

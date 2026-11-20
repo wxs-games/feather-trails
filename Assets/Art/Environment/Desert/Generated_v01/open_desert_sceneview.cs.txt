@@ -1,0 +1,8 @@
+var view = UnityEditor.EditorWindow.GetWindow<UnityEditor.SceneView>();
+view.Show();
+view.Focus();
+view.pivot = new UnityEngine.Vector3(0f, 0f, 3f);
+view.rotation = UnityEngine.Quaternion.Euler(65f, 0f, 0f);
+view.size = 11f;
+view.Repaint();
+return "Scene View opened for desert art preview";

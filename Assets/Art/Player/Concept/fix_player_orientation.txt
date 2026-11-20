@@ -1,0 +1,29 @@
+string path = "Assets/Art/Player/Player.prefab";
+string backup = "Assets/Art/Player/Player_BeforeOrientation.prefab";
+string modelPath = "Assets/Art/Player/Concept/Player_Goose_Animated_v03.fbx";
+if (EditorApplication.isPlayingOrWillChangePlaymode) throw new System.Exception("Exit Play mode first.");
+var old = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+var model = AssetDatabase.LoadAssetAtPath<GameObject>(modelPath);
+if (old == null || model == null) throw new System.Exception("Missing original prefab or model.");
+if (AssetDatabase.LoadAssetAtPath<GameObject>(backup) != null) throw new System.Exception("Backup already exists; refusing overwrite.");
+var movement = old.GetComponent("MovementController"); var oldAnimator = old.GetComponent<Animator>();
+if (old.GetComponents<Component>().Length != 3 || movement == null || oldAnimator == null || old.transform.childCount != 1 || oldAnimator.runtimeAnimatorController == null)
+    throw new System.Exception("Original prefab structure changed; inspect before rebuilding.");
+string guid = AssetDatabase.AssetPathToGUID(path);
+if (!AssetDatabase.CopyAsset(path, backup)) throw new System.Exception("Prefab backup failed.");
+var root = new GameObject("Player");
+try {
+    var visual = (GameObject)PrefabUtility.InstantiatePrefab(model);
+    visual.name = "Visual"; visual.transform.SetParent(root.transform, false);
+    visual.transform.localPosition = old.transform.localPosition;
+    visual.transform.localRotation = old.transform.localRotation;
+    visual.transform.localScale = old.transform.localScale;
+    var animator = visual.GetComponent<Animator>(); if (animator == null) animator = visual.AddComponent<Animator>();
+    EditorUtility.CopySerialized(oldAnimator, animator);
+    var newMovement = root.AddComponent(movement.GetType()); EditorUtility.CopySerialized(movement, newMovement);
+    var saved = PrefabUtility.SaveAsPrefabAsset(root, path);
+    if (saved == null) throw new System.Exception("Prefab save failed.");
+    AssetDatabase.SaveAssets();
+    if (AssetDatabase.AssetPathToGUID(path) != guid) throw new System.Exception("Prefab GUID changed; review references.");
+    return "prefab=" + path + "; backup=" + backup + "; guid=" + guid + "; rootRotation=" + saved.transform.localEulerAngles + "; visualRotation=" + saved.transform.GetChild(0).localEulerAngles + "; animator=" + (saved.GetComponentInChildren<Animator>(true) != null) + "; movement=" + (saved.GetComponent(movement.GetType()) != null);
+} finally { UnityEngine.Object.DestroyImmediate(root); }

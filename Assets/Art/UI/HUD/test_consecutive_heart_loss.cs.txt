@@ -1,0 +1,5 @@
+var h=UnityEngine.Object.FindObjectOfType<CasualPrototype.Combat.PlayerHealth>();var hud=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.HudView>();if(h==null||hud==null)return "Missing HUD";
+var inv=typeof(CasualPrototype.Combat.PlayerHealth).GetField("_invincibleTimer",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance);
+h.RestoreForLevelTransition(3);inv.SetValue(h,0f);h.TakeDamage(1,null);inv.SetValue(h,0f);h.TakeDamage(1,null);
+var a=new UnityEditor.SerializedObject(hud).FindProperty("_hearts");var times=(float[])typeof(CasualPrototype.UI.HudView).GetField("_heartLossRemaining",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).GetValue(hud);
+return "hp="+h.CurrentHP+" pulse2="+times[1]+" pulse3="+times[2]+" visible2="+((UnityEngine.UI.Image)a.GetArrayElementAtIndex(1).objectReferenceValue).enabled+" visible3="+((UnityEngine.UI.Image)a.GetArrayElementAtIndex(2).objectReferenceValue).enabled;

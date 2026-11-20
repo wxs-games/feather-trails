@@ -1,0 +1,38 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved current scene; aborted";
+string dir="Assets/Scenes/Production/", old1=dir+"Gameplay.unity", old2=dir+"Gameplay_Level2.unity";
+string home=dir+"Home.unity",level1=dir+"Level_01_Grassland.unity",level2=dir+"Level_02_Desert.unity",boot=dir+"BootstrapLoading_v01.unity";
+foreach(var p in new[]{home,level1,level2})if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(p)!=null)return "Destination exists: "+p;
+foreach(var p in new[]{old1,old2,boot})if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(p)==null)return "Source missing: "+p;
+var first=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(old1);
+if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(first,home,true) || !UnityEditor.SceneManagement.EditorSceneManager.SaveScene(first,level1,true))return "Could not save first scene copies";
+var second=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(old2);
+if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(second,level2,true))return "Could not save second scene copy";
+var homeScene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(home);
+var keep=new System.Collections.Generic.HashSet<string>{"Main Camera","MenuCanvas","EventSystem","UIAudio","BackgroundMusic"};
+CasualPrototype.UI.GameUiController homeUi=null;
+foreach(var root in homeScene.GetRootGameObjects()){
+ if(!keep.Contains(root.name)){UnityEngine.Object.DestroyImmediate(root);continue;}
+ if(root.name=="Main Camera")foreach(var behaviour in root.GetComponents<UnityEngine.MonoBehaviour>())behaviour.enabled=false;
+ if(root.name=="MenuCanvas")homeUi=root.GetComponent<CasualPrototype.UI.GameUiController>();
+}
+if(homeUi==null)return "Home UI missing; not saved";
+var hs=new UnityEditor.SerializedObject(homeUi);hs.FindProperty("_homeSceneOnly").boolValue=true;hs.FindProperty("_waveSystem").objectReferenceValue=null;hs.FindProperty("_pauseButton").objectReferenceValue=null;hs.ApplyModifiedPropertiesWithoutUndo();
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(homeScene);if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(homeScene))return "Home save failed";
+foreach(var path in new[]{level1,level2}){
+ var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(path);CasualPrototype.UI.GameUiController ui=null;CasualPrototype.WaveSystem.WaveSystemController wave=null;
+ foreach(var root in scene.GetRootGameObjects()){if(ui==null)ui=root.GetComponentInChildren<CasualPrototype.UI.GameUiController>(true);if(wave==null)wave=root.GetComponentInChildren<CasualPrototype.WaveSystem.WaveSystemController>(true);}
+ if(ui==null||wave==null)return "Missing UI or wave system in "+path;
+ var u=new UnityEditor.SerializedObject(ui);var panel=u.FindProperty("_mainMenuPanel").objectReferenceValue as UnityEngine.GameObject;
+ foreach(var name in new[]{"_mainMenuPanel","_startButton","_mainSettingsButton","_exitButton","_homeLevelText"})u.FindProperty(name).objectReferenceValue=null;
+ u.FindProperty("_homeSceneOnly").boolValue=false;u.ApplyModifiedPropertiesWithoutUndo();if(panel!=null)UnityEngine.Object.DestroyImmediate(panel);
+ var w=new UnityEditor.SerializedObject(wave);w.FindProperty("_sceneLevel").intValue=path==level1?1:2;w.FindProperty("_nextLevelScene").stringValue="Level_02_Desert";w.ApplyModifiedPropertiesWithoutUndo();
+ UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))return "Save failed: "+path;
+}
+var bootScene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(boot);CasualPrototype.UI.RealLoadingScreen loader=null;
+foreach(var root in bootScene.GetRootGameObjects())if(loader==null)loader=root.GetComponentInChildren<CasualPrototype.UI.RealLoadingScreen>(true);
+if(loader==null)return "Loading controller missing";
+var ls=new UnityEditor.SerializedObject(loader);ls.FindProperty("_nextScene").stringValue="Home";ls.ApplyModifiedPropertiesWithoutUndo();UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(bootScene);if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(bootScene))return "Bootstrap save failed";
+UnityEditor.EditorBuildSettings.scenes=new[]{new UnityEditor.EditorBuildSettingsScene(boot,true),new UnityEditor.EditorBuildSettingsScene(home,true),new UnityEditor.EditorBuildSettingsScene(level1,true),new UnityEditor.EditorBuildSettingsScene(level2,true)};
+UnityEditor.AssetDatabase.SaveAssets();
+return "Created Home, Level_01_Grassland and Level_02_Desert; bootstrap and build settings updated; original scenes retained";

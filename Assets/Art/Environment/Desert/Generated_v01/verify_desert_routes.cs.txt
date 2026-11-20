@@ -1,0 +1,7 @@
+var m=UnityEngine.Object.FindObjectOfType<CasualPrototype.Core.MovementController>();if(m==null)return "Missing movement controller";
+var flags=System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance;var all=(UnityEngine.Collider[])typeof(CasualPrototype.Core.MovementController).GetField("_rockObstacles",flags).GetValue(m);
+var b=new System.Text.StringBuilder();UnityEngine.Collider hit;
+var dirs=new[]{new UnityEngine.Vector3(0,0,22),new UnityEngine.Vector3(22,0,0),new UnityEngine.Vector3(-22,0,0),new UnityEngine.Vector3(0,0,-22)};
+foreach(var end in dirs){bool blocked=m.TryGetBlockingRock(UnityEngine.Vector3.zero,end,.3f,.3f,out hit);b.AppendLine("0 -> "+end+" blocked="+blocked+" obstacle="+(hit?hit.name:"none"));}
+int active=0,missing=0;foreach(var c in all){if(c==null){missing++;continue;}if(c.enabled&&c.gameObject.activeInHierarchy)active++;}
+return b+"active="+active+" missing="+missing;

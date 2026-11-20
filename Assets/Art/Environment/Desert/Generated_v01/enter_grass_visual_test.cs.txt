@@ -1,0 +1,8 @@
+var c=UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();
+var ui=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.GameUiController>();
+if(!UnityEngine.Application.isPlaying||c==null||ui==null)return "Missing play mode or controllers";
+var flags=System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance;
+typeof(CasualPrototype.WaveSystem.WaveSystemController).GetField("_highestUnlockedLevel",flags).SetValue(c,1);
+typeof(CasualPrototype.UI.GameUiController).GetMethod("StartGame",flags).Invoke(ui,null);
+UnityEditor.EditorApplication.isPaused=true;
+return "Started level="+c.CurrentLevel+" and paused for visual review";

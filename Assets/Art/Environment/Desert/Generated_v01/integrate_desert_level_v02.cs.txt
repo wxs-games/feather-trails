@@ -1,0 +1,113 @@
+var sourcePath = "Assets/Art/Environment/Desert/DesertLevel_Environment.prefab";
+var outputPath = "Assets/Art/Environment/Desert/DesertLevel_Environment_v02.prefab";
+var configPath = "Assets/Scripts/Settings/Gameplay_Level2_WaveSystemConfig.asset";
+var modelsPath = "Assets/Art/Environment/Desert/Generated_v01/";
+if (UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(outputPath) != null)
+    return "V02 prefab already exists; no asset overwritten";
+var gateModel = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelsPath + "DesertGate_v07.fbx");
+var palmModel = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelsPath + "PalmTree_v02.fbx");
+var rockModels = new UnityEngine.GameObject[] {
+    UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelsPath + "RockSmall_v02.fbx"),
+    UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelsPath + "RockMedium_v02.fbx"),
+    UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelsPath + "RockLarge_v02.fbx")
+};
+var signModel = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelsPath + "Signpost_v02.fbx");
+var bagModel = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(modelsPath + "Backpack_v02.fbx");
+if (gateModel == null || palmModel == null || signModel == null || bagModel == null ||
+    rockModels[0] == null || rockModels[1] == null || rockModels[2] == null)
+    return "Missing one or more imported FBX models";
+var root = UnityEditor.PrefabUtility.LoadPrefabContents(sourcePath);
+if (root == null) return "Could not load source desert prefab";
+try {
+    root.name = "DesertLevel_Environment_v02";
+    var art = new UnityEngine.GameObject("Art_v02_BlenderModels");
+    art.transform.SetParent(root.transform, false);
+    int replacedRocks = 0;
+    int disabledOld = 0;
+    foreach (UnityEngine.Transform child in root.transform) {
+        if (child == art.transform) continue;
+        if (child.name.StartsWith("AncientGate_") || child.name == "Gate_RedCloth" ||
+            child.name.StartsWith("Cactus_") || child.name.StartsWith("CactusArm_")) {
+            child.gameObject.SetActive(false);
+            disabledOld++;
+            continue;
+        }
+        if (!child.name.StartsWith("SandstoneRock_")) continue;
+        var renderer = child.GetComponent<UnityEngine.MeshRenderer>();
+        if (renderer != null) renderer.enabled = false;
+        int index;
+        if (!int.TryParse(child.name.Substring("SandstoneRock_".Length), out index)) continue;
+        int variant = index % 3;
+        var sourceWidth = variant == 0 ? .85f : variant == 1 ? 1.47f : 2.05f;
+        var width = child.localScale.x * 2f;
+        var rock = (UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(rockModels[variant], root.scene);
+        rock.name = "Rock_v02_" + index;
+        rock.transform.SetParent(art.transform, false);
+        rock.transform.localPosition = new UnityEngine.Vector3(child.localPosition.x, 0f, child.localPosition.z);
+        var scale = width / sourceWidth;
+        rock.transform.localScale = new UnityEngine.Vector3(scale, scale, scale);
+        rock.transform.localRotation = UnityEngine.Quaternion.Euler(0f, index * 37f, 0f);
+        replacedRocks++;
+    }
+    var gate = (UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(gateModel, root.scene);
+    gate.name = "AncientGate_v07_Blender";
+    gate.transform.SetParent(art.transform, false);
+    gate.transform.localPosition = new UnityEngine.Vector3(0f, 0f, 10f);
+    gate.transform.localRotation = UnityEngine.Quaternion.identity;
+    foreach (float x in new float[] {-1.9f, 1.9f}) {
+        var post = new UnityEngine.GameObject(x < 0 ? "GatePostCollider_Left" : "GatePostCollider_Right");
+        post.transform.SetParent(gate.transform, false);
+        var collider = post.AddComponent<UnityEngine.BoxCollider>();
+        collider.center = new UnityEngine.Vector3(x, 1.55f, 0f);
+        collider.size = new UnityEngine.Vector3(1.10f, 3.10f, 1.20f);
+    }
+    var palmPositions = new UnityEngine.Vector3[] {
+        new UnityEngine.Vector3(-7.8f, 0f, -4.5f),
+        new UnityEngine.Vector3(7.8f, 0f, 4.5f),
+        new UnityEngine.Vector3(0f, 0f, -9f)
+    };
+    for (int i = 0; i < palmPositions.Length; i++) {
+        var palm = (UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(palmModel, root.scene);
+        palm.name = "PalmTree_v02_" + i;
+        palm.transform.SetParent(art.transform, false);
+        palm.transform.localPosition = palmPositions[i];
+        palm.transform.localRotation = UnityEngine.Quaternion.Euler(0f, i * 61f, 0f);
+        var collider = palm.AddComponent<UnityEngine.CapsuleCollider>();
+        collider.center = new UnityEngine.Vector3(.2f, 1.60f, 0f);
+        collider.radius = .27f;
+        collider.height = 3.20f;
+        collider.direction = 1;
+    }
+    var sign = (UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(signModel, root.scene);
+    sign.name = "Signpost_v02_Blender";
+    sign.transform.SetParent(art.transform, false);
+    sign.transform.localPosition = new UnityEngine.Vector3(-4.2f, 0f, 6.2f);
+    sign.transform.localRotation = UnityEngine.Quaternion.Euler(0f, -20f, 0f);
+    var signCollider = sign.AddComponent<UnityEngine.BoxCollider>();
+    signCollider.center = new UnityEngine.Vector3(0f, .85f, 0f);
+    signCollider.size = new UnityEngine.Vector3(.25f, 1.7f, .25f);
+    var bag = (UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(bagModel, root.scene);
+    bag.name = "Backpack_v02_Blender";
+    bag.transform.SetParent(art.transform, false);
+    bag.transform.localPosition = new UnityEngine.Vector3(4.0f, 0f, 6.1f);
+    bag.transform.localRotation = UnityEngine.Quaternion.Euler(0f, 25f, 0f);
+    var bagCollider = bag.AddComponent<UnityEngine.BoxCollider>();
+    bagCollider.center = new UnityEngine.Vector3(0f, .55f, 0f);
+    bagCollider.size = new UnityEngine.Vector3(1.2f, 1.1f, .85f);
+    var saved = UnityEditor.PrefabUtility.SaveAsPrefabAsset(root, outputPath);
+    if (saved == null) return "Failed to save new desert prefab";
+    var config = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.ScriptableObject>(configPath);
+    if (config == null) return "Prefab saved, but level 2 config was not found";
+    var serialized = new UnityEditor.SerializedObject(config);
+    var reference = serialized.FindProperty("_environmentPrefab");
+    if (reference == null) return "Prefab saved, but environment reference was not found";
+    reference.objectReferenceValue = saved;
+    serialized.ApplyModifiedPropertiesWithoutUndo();
+    UnityEditor.EditorUtility.SetDirty(config);
+    UnityEditor.AssetDatabase.SaveAssets();
+    return "Saved " + outputPath + "; replaced rocks=" + replacedRocks +
+           "; disabled old gate/cactus=" + disabledOld +
+           "; added gate=1 palms=3 sign=1 bag=1; level 2 config updated";
+} finally {
+    UnityEditor.PrefabUtility.UnloadPrefabContents(root);
+}

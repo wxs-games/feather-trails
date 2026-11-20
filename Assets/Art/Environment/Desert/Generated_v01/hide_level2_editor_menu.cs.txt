@@ -1,0 +1,10 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();
+if(scene.path!="Assets/Scenes/Gameplay_Level2.unity" || scene.isDirty)return "Wrong scene or unsaved edits; aborted";
+CasualPrototype.UI.GameUiController ui=null;
+foreach(var root in scene.GetRootGameObjects())if(ui==null)ui=root.GetComponentInChildren<CasualPrototype.UI.GameUiController>(true);
+if(ui==null)return "UI controller missing";
+var so=new UnityEditor.SerializedObject(ui);var panel=so.FindProperty("_mainMenuPanel").objectReferenceValue as UnityEngine.GameObject;
+if(panel==null)return "Main menu panel missing";
+panel.SetActive(false);UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+return "Hidden panel="+panel.name+" saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);

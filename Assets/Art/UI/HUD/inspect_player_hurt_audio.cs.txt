@@ -1,0 +1,9 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene";
+var b=new System.Text.StringBuilder();foreach(var name in new[]{"Level_01_Grassland","Level_02_Desert"}){
+ var s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/"+name+".unity");CasualPrototype.UI.PlayerSoundEffects fx=null;
+ foreach(var root in s.GetRootGameObjects())if(fx==null)fx=root.GetComponentInChildren<CasualPrototype.UI.PlayerSoundEffects>(true);
+ if(fx==null){b.AppendLine(name+" missing PlayerSoundEffects");continue;}
+ var so=new UnityEditor.SerializedObject(fx);var clip=so.FindProperty("_hurt").objectReferenceValue as UnityEngine.AudioClip;
+ b.AppendLine(name+" enabled="+fx.enabled+" hurt="+(clip?UnityEditor.AssetDatabase.GetAssetPath(clip):"null")+" seconds="+(clip?clip.length:0)+" volume="+so.FindProperty("_volume").floatValue);
+}return b.ToString();

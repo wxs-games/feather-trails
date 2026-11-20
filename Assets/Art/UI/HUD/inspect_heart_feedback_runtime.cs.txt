@@ -1,0 +1,4 @@
+var hud=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.HudView>();var hp=UnityEngine.Object.FindObjectOfType<CasualPrototype.Combat.PlayerHealth>();if(hud==null||hp==null)return "Missing health or HUD";
+var a=new UnityEditor.SerializedObject(hud).FindProperty("_hearts");var b=new System.Text.StringBuilder();
+for(int i=0;i<a.arraySize;i++){var im=(UnityEngine.UI.Image)a.GetArrayElementAtIndex(i).objectReferenceValue;b.Append(" "+i+"="+im.enabled+" scale="+im.rectTransform.localScale.ToString("F2"));}
+return "scene="+UnityEngine.SceneManagement.SceneManager.GetActiveScene().name+" hp="+hp.CurrentHP+b;

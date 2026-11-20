@@ -1,0 +1,28 @@
+var prefabPath = "Assets/Art/Environment/Desert/DesertLevel_Environment_v02.prefab";
+var configPath = "Assets/Scripts/Settings/Gameplay_Level2_WaveSystemConfig.asset";
+var prefab = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(prefabPath);
+var config = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.ScriptableObject>(configPath);
+if (prefab == null || config == null) return "MISSING prefab or config";
+var serialized = new UnityEditor.SerializedObject(config);
+var reference = serialized.FindProperty("_environmentPrefab");
+var art = prefab.transform.Find("Art_v02_BlenderModels");
+if (art == null) return "MISSING Art_v02_BlenderModels";
+int enabledColliders = 0;
+int badMaterials = 0;
+int renderers = 0;
+foreach (var collider in prefab.GetComponentsInChildren<UnityEngine.Collider>(true))
+    if (collider.gameObject.activeSelf && collider.enabled) enabledColliders++;
+foreach (var renderer in art.GetComponentsInChildren<UnityEngine.Renderer>(true)) {
+    renderers++;
+    foreach (var material in renderer.sharedMaterials)
+        if (material == null) badMaterials++;
+}
+var sb = new System.Text.StringBuilder();
+sb.Append("configLinked=").Append(reference.objectReferenceValue == prefab);
+sb.Append(" newArtChildren=").Append(art.childCount);
+sb.Append(" enabledColliders=").Append(enabledColliders);
+sb.Append(" renderers=").Append(renderers);
+sb.Append(" nullMaterials=").Append(badMaterials);
+sb.Append(" names=");
+foreach (UnityEngine.Transform child in art) sb.Append(child.name).Append(",");
+return sb.ToString();

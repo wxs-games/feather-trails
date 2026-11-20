@@ -1,0 +1,8 @@
+if(!UnityEngine.Application.isPlaying || UnityEngine.SceneManagement.SceneManager.GetActiveScene().name!="Home")return "Home not running";
+var ui=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.GameUiController>();if(ui==null)return "Home controller missing";
+var had=UnityEngine.PlayerPrefs.HasKey("survival_unlocked_level");int saved=UnityEngine.PlayerPrefs.GetInt("survival_unlocked_level",1);
+UnityEngine.Events.UnityAction<UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode> handler=null;
+handler=(scene,mode)=>{if(scene.name!="Level_01_Grassland")return;UnityEngine.SceneManagement.SceneManager.sceneLoaded-=handler;UnityEditor.EditorApplication.isPaused=true;};UnityEngine.SceneManagement.SceneManager.sceneLoaded+=handler;
+try{UnityEngine.PlayerPrefs.SetInt("survival_unlocked_level",1);typeof(CasualPrototype.UI.GameUiController).GetMethod("OnStartClicked",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(ui,null);}
+finally{if(had)UnityEngine.PlayerPrefs.SetInt("survival_unlocked_level",saved);else UnityEngine.PlayerPrefs.DeleteKey("survival_unlocked_level");}
+return "Invoked Home start with level 1 selected temporarily; progress restored";

@@ -1,0 +1,1 @@
+if(!UnityEngine.Application.isPlaying)return "Not in play mode"; string key="codex_restart_probe_20261113"; int value=UnityEngine.PlayerPrefs.GetInt(key,-1); UnityEngine.PlayerPrefs.DeleteKey(key); UnityEngine.PlayerPrefs.Save(); return "After restart probe="+value+"; temporary probe removed";

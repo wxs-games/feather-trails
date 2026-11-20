@@ -1,0 +1,9 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; not opening scene";
+var active=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(active.isDirty)return "Current scene has unsaved changes; not opening";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Gameplay_Level2.unity");
+var sb=new System.Text.StringBuilder();
+foreach(var root in scene.GetRootGameObjects())if(root.name=="Level2_DesertEnvironment"||root.name=="Relief_Ground"||root.name=="Environment_Props_New"){
+ var r=root.GetComponent<UnityEngine.Renderer>();sb.AppendLine(root.name+" active="+root.activeSelf+" renderers="+root.GetComponentsInChildren<UnityEngine.Renderer>(true).Length+" material="+(r&&r.sharedMaterial?r.sharedMaterial.name:"none"));
+}
+var view=UnityEditor.EditorWindow.GetWindow<UnityEditor.SceneView>();view.Show();view.Focus();view.pivot=new UnityEngine.Vector3(0,0,3);view.rotation=UnityEngine.Quaternion.Euler(65,0,0);view.size=11;view.Repaint();
+return "Opened "+scene.path+" dirty="+scene.isDirty+"\n"+sb;

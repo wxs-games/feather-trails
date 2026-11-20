@@ -1,0 +1,4 @@
+Default-speed editor test; UTC Unix milliseconds; initial movement started via SetTarget in Play mode; redirect by real mouse injection.
+Speed=5 timeScale=1 start=(-75.0000, 0.0000, 0.0000)
+EVENT 1 utcMs=1793683755785 moving=True position=(-71.6269, 0.0000, 0.0000) target=(-80.7665, 0.0000, -0.9804) currentTarget=(-80.7665, 0.0000, -0.9804)
+RESPONSE event=1 utcMs=1793683755795 delta=(-0.3017, 0.0000, -0.0324) dot=2.789315

@@ -1,0 +1,6 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(scene.isDirty)return "Unsaved scene";
+scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Level_02_Desert.unity");
+UnityEngine.Transform tree=null;foreach(var root in scene.GetRootGameObjects())if(root.name=="Level2_DesertEnvironment")tree=root.transform.Find("Art_v02_BlenderModels/PalmTree_v02_2");
+if(tree==null)return "Tree missing";var p=tree.localPosition;p.x=-4f;tree.localPosition=p;UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(tree);
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);return "Moved southern palm to "+tree.localPosition+" saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);

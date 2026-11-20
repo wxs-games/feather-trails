@@ -1,0 +1,9 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing";if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved current scene";
+var b=new System.Text.StringBuilder();foreach(var name in new[]{"Level_01_Grassland","Level_02_Desert"}){
+ var s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/"+name+".unity");b.AppendLine(name+" ambient="+UnityEngine.RenderSettings.ambientMode+" sky="+UnityEngine.RenderSettings.ambientSkyColor+" equator="+UnityEngine.RenderSettings.ambientEquatorColor+" ground="+UnityEngine.RenderSettings.ambientGroundColor+" fog="+UnityEngine.RenderSettings.fog+" shadowQuality="+UnityEngine.QualitySettings.shadows+" shadowDistance="+UnityEngine.QualitySettings.shadowDistance);
+ foreach(var root in s.GetRootGameObjects()){
+  foreach(var l in root.GetComponentsInChildren<UnityEngine.Light>(true))b.AppendLine(" light="+l.name+" active="+l.isActiveAndEnabled+" type="+l.type+" intensity="+l.intensity+" color="+l.color+" shadows="+l.shadows+" strength="+l.shadowStrength+" rotation="+l.transform.eulerAngles+" mask="+l.cullingMask);
+  if(root.name=="Relief_Ground"){var r=root.GetComponent<UnityEngine.Renderer>();foreach(var m in r.sharedMaterials)if(m)b.AppendLine(" groundMat="+m.name+" shader="+m.shader.name+" receiveShadows="+r.receiveShadows);}
+  if(root.name=="Player"){int shadows=0,total=0;foreach(var r in root.GetComponentsInChildren<UnityEngine.Renderer>(true)){total++;if(r.shadowCastingMode!=UnityEngine.Rendering.ShadowCastingMode.Off)shadows++;}b.AppendLine(" playerRenderers="+total+" casting="+shadows);}
+ }
+}return b.ToString();

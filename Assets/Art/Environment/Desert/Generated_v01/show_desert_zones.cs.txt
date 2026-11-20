@@ -1,0 +1,2 @@
+var scene=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(scene.path!="Assets/Scenes/Production/Level_02_Desert.unity")return "Wrong scene";
+var view=UnityEditor.EditorWindow.GetWindow<UnityEditor.SceneView>();view.Show();view.Focus();view.pivot=new UnityEngine.Vector3(0,0,0);view.rotation=UnityEngine.Quaternion.Euler(70,0,0);view.size=65;view.Repaint();return "Framed desert layout";

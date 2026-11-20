@@ -1,0 +1,9 @@
+var sb = new System.Text.StringBuilder();
+var scene = UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity");
+foreach (var root in scene.GetRootGameObjects()) {
+ var rs = root.GetComponentsInChildren<UnityEngine.Renderer>(true);
+ var cols = root.GetComponentsInChildren<UnityEngine.Collider>(true);
+ sb.AppendLine(root.name + " active=" + root.activeSelf + " renderers=" + rs.Length + " colliders=" + cols.Length + " scale=" + root.transform.localScale);
+ foreach(var r in rs) if (root.name.Contains("Grass") || root.name.Contains("Rock")) sb.AppendLine("  " + r.name + " bounds=" + r.bounds.size + " scale=" + r.transform.lossyScale);
+}
+return sb.ToString();

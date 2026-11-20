@@ -1,0 +1,22 @@
+var original=UnityEngine.SceneManagement.SceneManager.GetActiveScene();if(original.path!="Assets/Scenes/Gameplay.unity"||original.isDirty||EditorApplication.isPlaying)throw new System.Exception("Expected saved Gameplay scene");
+string dir="Assets/Art/Environment/Ground/", prefabPath=dir+"env_ch01_ground_relief_v02.prefab", soilPath=dir+"env_ch01_soil_v02_Mat.mat";
+string screenshot=System.IO.Path.Combine(Application.dataPath,"Art/Environment/Ground/env_ch01_ground_relief_v02_gameview.png");
+if(System.IO.File.Exists(prefabPath)||System.IO.File.Exists(soilPath)||System.IO.File.Exists(screenshot))throw new System.Exception("Output exists");
+var model=AssetDatabase.LoadAssetAtPath<GameObject>(dir+"env_ch01_ground_relief_v02.fbx");var grass=AssetDatabase.LoadAssetAtPath<Material>(dir+"env_ch01_grass_Mat.mat");if(model==null||grass==null)throw new System.Exception("Missing source");
+var soil=new Material(Shader.Find("Standard"));soil.name="env_ch01_soil_v02_Mat";soil.color=new Color(.24f,.15f,.07f);soil.SetFloat("_Glossiness",0);AssetDatabase.CreateAsset(soil,soilPath);
+var temp=UnityEditor.SceneManagement.EditorSceneManager.NewScene(UnityEditor.SceneManagement.NewSceneSetup.EmptyScene,UnityEditor.SceneManagement.NewSceneMode.Additive);
+try{
+ UnityEngine.SceneManagement.SceneManager.SetActiveScene(temp);var root=(GameObject)PrefabUtility.InstantiatePrefab(model,temp);root.name="env_ch01_ground_relief_v02";
+ var f=root.GetComponentInChildren<MeshFilter>();var renderer=f.GetComponent<MeshRenderer>();var mats=renderer.sharedMaterials;for(int i=0;i<mats.Length;i++)mats[i]=mats[i].name.ToLower().Contains("soil")?soil:grass;renderer.sharedMaterials=mats;
+ var collider=f.gameObject.AddComponent<MeshCollider>();collider.sharedMesh=f.sharedMesh;var bounds=renderer.bounds;
+ if(Mathf.Abs(bounds.size.x-10)>.05f||Mathf.Abs(bounds.size.z-10)>.05f||bounds.size.y<.8f)throw new System.Exception("Bad 3D bounds "+bounds);
+ var prefab=PrefabUtility.SaveAsPrefabAsset(root,prefabPath);
+ for(int x=-4;x<=4;x++)for(int z=-4;z<=4;z++)if(x!=0||z!=0){var tile=(GameObject)PrefabUtility.InstantiatePrefab(prefab,temp);tile.transform.position=new Vector3(x*10,0,z*10);}
+ var player=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Art/Player/Player.prefab"),temp);player.transform.position=Vector3.zero;
+ var source=original.GetRootGameObjects().SelectMany(x=>x.GetComponentsInChildren<Camera>(true)).First(x=>x.CompareTag("MainCamera"));var camGo=new GameObject("PreviewCamera");var cam=camGo.AddComponent<Camera>();EditorUtility.CopySerialized(source,cam);camGo.transform.position=source.transform.position;camGo.transform.rotation=source.transform.rotation;
+ var sl=original.GetRootGameObjects().SelectMany(x=>x.GetComponentsInChildren<Light>(true)).First(x=>x.type==LightType.Directional);var lg=new GameObject("PreviewLight");var light=lg.AddComponent<Light>();EditorUtility.CopySerialized(sl,light);lg.transform.rotation=sl.transform.rotation;
+ foreach(var go in temp.GetRootGameObjects())foreach(var tr in go.GetComponentsInChildren<Transform>(true))tr.gameObject.layer=31;cam.cullingMask=1<<31;light.cullingMask=1<<31;Physics.SyncTransforms();RaycastHit hit;if(!Physics.Raycast(new Vector3(2,10,2),Vector3.down,out hit,20,1<<31))throw new System.Exception("Collision ray missed");
+ var rt=new RenderTexture(1080,1920,24);var tex=new Texture2D(1080,1920,TextureFormat.RGB24,false);var prev=RenderTexture.active;
+ try{rt.Create();cam.targetTexture=rt;cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1080,1920),0,0);tex.Apply();System.IO.File.WriteAllBytes(screenshot,tex.EncodeToPNG());}finally{cam.targetTexture=null;RenderTexture.active=prev;rt.Release();UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(tex);}
+ AssetDatabase.SaveAssets();return "bounds="+bounds.size.ToString("F3")+" triangles="+f.sharedMesh.triangles.Length/3+" ray="+hit.point.ToString("F4")+" preview="+screenshot;
+}finally{UnityEngine.SceneManagement.SceneManager.SetActiveScene(original);UnityEditor.SceneManagement.EditorSceneManager.CloseScene(temp,true);}

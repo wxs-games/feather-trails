@@ -1,0 +1,10 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Level_01_Grassland.unity");
+var sb=new System.Text.StringBuilder();
+foreach(var name in new[]{"Gameplay","Gameplay_Level2"}){
+ string from="Assets/Scenes/Production/"+name+".unity",to="Assets/Scenes/Testing/"+name+"_Legacy.unity";
+ if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(from)==null||UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(to)!=null)return "Missing source or destination exists: "+name;
+ string error=UnityEditor.AssetDatabase.MoveAsset(from,to);if(!string.IsNullOrEmpty(error))return "Move failed: "+error;sb.AppendLine(to);
+}
+UnityEditor.AssetDatabase.SaveAssets();return "Archived legacy scenes:\n"+sb;

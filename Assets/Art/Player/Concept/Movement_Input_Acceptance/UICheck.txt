@@ -1,0 +1,1 @@
+selected=__MovementValidationButton__; pointerOverUI=True; moving=False; position=(-6.3329, 0.0000, 1.1854); target=(-6.3329, 0.0000, 1.1854)

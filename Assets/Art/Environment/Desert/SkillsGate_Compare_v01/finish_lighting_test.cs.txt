@@ -1,0 +1,1 @@
+UnityEngine.QualitySettings.SetQualityLevel(5,true); UnityEngine.Time.timeScale=1f; UnityEditor.EditorApplication.isPlaying=false; return "Restored editor quality and stopped play";

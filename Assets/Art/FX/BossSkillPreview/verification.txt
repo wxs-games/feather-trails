@@ -1,0 +1,1 @@
+systems=2 ring_loop=False sparks_loop=False duration=0.5 ring_size_0.08=0.677 ring_size_0.35=1.953 particles_at_0.35=13 particles_at_0.55=0

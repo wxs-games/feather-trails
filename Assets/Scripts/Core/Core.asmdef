@@ -1,0 +1,17 @@
+{
+    "name": "CasualPrototype.Core",
+    "rootNamespace": "CasualPrototype.Core",
+    "references": [
+        "UnityEngine.CoreModule",
+        "UnityEngine.InputLegacyModule"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

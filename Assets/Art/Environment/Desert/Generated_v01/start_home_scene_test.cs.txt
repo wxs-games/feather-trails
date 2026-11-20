@@ -1,0 +1,3 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Already playing";
+var a=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>("Assets/Scenes/Production/Home.unity");if(a==null)return "Home missing";
+UnityEditor.SceneManagement.EditorSceneManager.playModeStartScene=a;UnityEditor.EditorApplication.isPlaying=true;return "Starting Home test";

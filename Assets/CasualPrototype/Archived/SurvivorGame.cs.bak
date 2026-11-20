@@ -1,0 +1,151 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+namespace CasualPrototype
+{
+    public class SurvivorGame : MonoBehaviour
+    {
+        private readonly List<Enemy> enemies = new List<Enemy>();
+        private Transform player;
+        private Camera view;
+        private float health = 100, elapsed, spawnTimer, shotTimer, xp, nextLevel = 5;
+        private int level = 1, damage = 20, kills;
+        private float shotInterval = 0.7f, speed = 5f;
+        private bool choosing, ended, won, bossSpawned;
+        private Vector2 joystickStart, joystick;
+        private int joystickFinger = -1;
+        private const float Duration = 180f;
+
+        private sealed class Enemy
+        {
+            public Transform transform;
+            public float health, speed, contact;
+            public bool boss;
+        }
+
+        private void Start()
+        {
+            Application.targetFrameRate = 60;
+            MakePrimitive(PrimitiveType.Plane, "Ground", Vector3.zero, new Vector3(3, 1, 3), new Color(0.25f, 0.36f, 0.27f));
+            player = MakePrimitive(PrimitiveType.Capsule, "Player", new Vector3(0, 1, 0), Vector3.one, new Color(0.25f, 0.7f, 1f));
+            var cameraObject = new GameObject("Prototype Camera");
+            view = cameraObject.AddComponent<Camera>();
+            cameraObject.AddComponent<AudioListener>();
+            view.orthographic = true;
+            view.orthographicSize = 11;
+            view.backgroundColor = new Color(0.1f, 0.16f, 0.2f);
+            view.clearFlags = CameraClearFlags.SolidColor;
+            var light = new GameObject("Sun").AddComponent<Light>();
+            light.type = LightType.Directional;
+            light.transform.rotation = Quaternion.Euler(50, -30, 0);
+        }
+
+        private void Update()
+        {
+            if (player == null) return;
+            if (!ended && !choosing)
+            {
+                float dt = Time.deltaTime;
+                elapsed += dt;
+                var input = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
+                UpdateTouch();
+                if (joystick.sqrMagnitude > input.sqrMagnitude) input = joystick;
+                input = Vector2.ClampMagnitude(input, 1);
+                player.position += new Vector3(input.x, 0, input.y) * speed * dt;
+                player.position = new Vector3(Mathf.Clamp(player.position.x, -14, 14), 1, Mathf.Clamp(player.position.z, -14, 14));
+                if (input.sqrMagnitude > 0.01f) player.rotation = Quaternion.LookRotation(new Vector3(input.x, 0, input.y));
+                spawnTimer -= dt;
+                if (spawnTimer <= 0 && elapsed < Duration) { Spawn(false); spawnTimer = Mathf.Max(0.25f, 1.1f - elapsed / 250f); }
+                if (elapsed >= Duration && !bossSpawned) { bossSpawned = true; Spawn(true); }
+                shotTimer -= dt;
+                if (shotTimer <= 0) { Attack(); shotTimer = shotInterval; }
+                for (int i = enemies.Count - 1; i >= 0; i--)
+                {
+                    Enemy e = enemies[i];
+                    Vector3 delta = player.position - e.transform.position; delta.y = 0;
+                    if (delta.sqrMagnitude > 1.8f) e.transform.position += delta.normalized * e.speed * dt;
+                    else { e.contact -= dt; if (e.contact <= 0) { health -= e.boss ? 20 : 8; e.contact = 1; } }
+                }
+                if (health <= 0) { ended = true; won = false; }
+            }
+            view.transform.position = player.position + new Vector3(0, 19, -13);
+            view.transform.rotation = Quaternion.Euler(55, 0, 0);
+        }
+
+        private void UpdateTouch()
+        {
+            foreach (Touch touch in Input.touches)
+            {
+                if (touch.phase == TouchPhase.Began && touch.position.x < Screen.width * 0.5f && joystickFinger < 0)
+                { joystickFinger = touch.fingerId; joystickStart = touch.position; }
+                if (touch.fingerId != joystickFinger) continue;
+                if (touch.phase == TouchPhase.Ended || touch.phase == TouchPhase.Canceled) { joystickFinger = -1; joystick = Vector2.zero; }
+                else joystick = Vector2.ClampMagnitude((touch.position - joystickStart) / 80f, 1);
+            }
+        }
+
+        private void Spawn(bool boss)
+        {
+            Vector2 offset = Random.insideUnitCircle.normalized * 10;
+            Vector3 pos = player.position + new Vector3(offset.x, 0, offset.y);
+            pos.x = Mathf.Clamp(pos.x, -14, 14); pos.z = Mathf.Clamp(pos.z, -14, 14);
+            bool fast = !boss && Random.value < 0.35f;
+            Transform t = MakePrimitive(PrimitiveType.Cube, boss ? "Boss" : "Enemy", pos,
+                boss ? new Vector3(2.5f, 2.5f, 2.5f) : Vector3.one * (fast ? 0.7f : 1.2f),
+                boss ? Color.magenta : fast ? new Color(1f, .65f, .1f) : new Color(.9f, .25f, .2f));
+            enemies.Add(new Enemy { transform = t, health = boss ? 500 : fast ? 20 : 40, speed = boss ? 1.4f : fast ? 3f : 1.8f, boss = boss });
+        }
+
+        private void Attack()
+        {
+            Enemy target = null; float best = 64f;
+            foreach (var enemy in enemies)
+            {
+                float distance = (enemy.transform.position - player.position).sqrMagnitude;
+                if (distance < best) { best = distance; target = enemy; }
+            }
+            if (target == null) return;
+            target.health -= damage;
+            Debug.DrawLine(player.position, target.transform.position, Color.yellow, 0.15f);
+            if (target.health > 0) return;
+            bool boss = target.boss;
+            Destroy(target.transform.gameObject); enemies.Remove(target); kills++;
+            if (boss) { ended = true; won = true; return; }
+            xp++;
+            if (xp >= nextLevel) { xp -= nextLevel; level++; nextLevel = 5 + level * 2; choosing = true; }
+        }
+
+        private static Transform MakePrimitive(PrimitiveType type, string name, Vector3 pos, Vector3 scale, Color color)
+        {
+            GameObject obj = GameObject.CreatePrimitive(type); obj.name = name; obj.transform.position = pos; obj.transform.localScale = scale;
+            var collider = obj.GetComponent<Collider>(); if (collider != null) Destroy(collider);
+            obj.GetComponent<Renderer>().material.color = color;
+            return obj.transform;
+        }
+
+        private void OnGUI()
+        {
+            float w = Mathf.Min(400, Screen.width - 20);
+            GUI.Box(new Rect(10, 10, w, 110), "3D Survivor Prototype");
+            GUI.Label(new Rect(20, 35, w - 20, 25), $"HP: {Mathf.Max(0, health):0}   Level: {level}   XP: {xp:0}/{nextLevel:0}");
+            GUI.Label(new Rect(20, 60, w - 20, 25), $"Time: {Mathf.Min(elapsed, Duration):0}/{Duration:0}   Kills: {kills}");
+            GUI.Label(new Rect(20, 85, w - 20, 25), "WASD / arrows or touch left side to move");
+            if (choosing)
+            {
+                float x = (Screen.width - w) / 2, y = (Screen.height - 190) / 2;
+                GUI.Box(new Rect(x, y, w, 190), "Level up - choose one");
+                if (GUI.Button(new Rect(x + 20, y + 35, w - 40, 35), "Damage +10")) { damage += 10; choosing = false; }
+                if (GUI.Button(new Rect(x + 20, y + 80, w - 40, 35), "Attack speed +15%")) { shotInterval = Mathf.Max(.15f, shotInterval * .85f); choosing = false; }
+                if (GUI.Button(new Rect(x + 20, y + 125, w - 40, 35), "Heal 30")) { health = Mathf.Min(100, health + 30); choosing = false; }
+            }
+            if (ended)
+            {
+                float x = (Screen.width - w) / 2, y = (Screen.height - 120) / 2;
+                GUI.Box(new Rect(x, y, w, 120), won ? "Victory!" : "Defeat");
+                GUI.Label(new Rect(x + 20, y + 35, w - 40, 25), $"Kills: {kills}   Level: {level}");
+                if (GUI.Button(new Rect(x + 20, y + 70, w - 40, 35), "Restart")) SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            }
+        }
+    }
+}

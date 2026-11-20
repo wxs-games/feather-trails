@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a13a47ecf22ed14fa691fe2d21f055c, type: 3}
+  m_Name: Gameplay_Level3_WaveSystemConfig
+  m_EditorClassIdentifier: 
+  _survivalDuration: 60
+  _nextLevelConfig: {fileID: 0}
+  _environmentPrefab: {fileID: 0}
+  _groundMaterial: {fileID: 0}
+  _hideSceneRoots:
+  - Environment_Props_New
+  - Grass_Decals
+  - Environment_Landmarks
+  _groundRootName: Relief_Ground
+  _waveInterval: 15
+  _waves:
+  - CountA: 4
+    CountB: 2
+    CountC: 1
+    Hint: "\u89C2\u5BDF\u77F3\u67F1\u4E4B\u95F4\u7684\u7A7A\u5730"
+  - CountA: 5
+    CountB: 2
+    CountC: 2
+    Hint: "\u7559\u610F\u7A7A\u4E2D\u7684\u6930\u5B50"
+  - CountA: 5
+    CountB: 3
+    CountC: 2
+    Hint: "\u770B\u89C1\u7EA2\u5708\u5C31\u79BB\u5F00"
+  - CountA: 0
+    CountB: 0
+    CountC: 0
+    Hint: "\u5B88\u536B\u9886\u57DF\uFF0C\u907F\u5F00\u7EA2\u8272\u5371\u9669\u533A"
+  _maxConcurrentEnemies: 20
+  _maxConcurrentC: 3
+  _reservedCSlots: 3
+  _prioritizeC: 1
+  _retireOffscreenDistance: 18
+  _cThrowStagger: 0.9
+  _spawnStagger: 0.15
+  _spawnRadius: 14
+  _spawnAngleJitter: 180

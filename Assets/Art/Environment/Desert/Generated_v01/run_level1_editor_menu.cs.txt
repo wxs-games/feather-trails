@@ -1,0 +1,1 @@
+return "menu invoked="+UnityEditor.EditorApplication.ExecuteMenuItem("Tools/关卡测试/直接运行第一关");

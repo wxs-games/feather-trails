@@ -1,0 +1,3 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";var s=UnityEngine.SceneManagement.SceneManager.GetActiveScene();UnityEngine.Transform visual=null;
+foreach(var root in s.GetRootGameObjects())if(root.name=="Level2_DesertEnvironment")visual=root.transform.Find("Art_v02_BlenderModels/AncientGate_v07_Blender/Gate_Skills_v02_Visual");
+if(visual==null)return "New visual missing";visual.localRotation=UnityEngine.Quaternion.Euler(0,180,0);UnityEditor.EditorApplication.Step();return "Temporarily rotated new gate 180 degrees";

@@ -1,0 +1,9 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity");
+var sb=new System.Text.StringBuilder();
+foreach(var root in scene.GetRootGameObjects()) if(root.name=="Environment_Props_New") {
+ var group=root.transform.Find("SpawnArea_GrassFlower_v01"); if(group==null)return "missing group";
+ foreach(UnityEngine.Transform t in group) if(t.name.StartsWith("SpawnGrass")) {
+  foreach(var r in t.GetComponentsInChildren<UnityEngine.Renderer>(true)) {var mf=r.GetComponent<UnityEngine.MeshFilter>(); sb.AppendLine(t.name+" active="+t.gameObject.activeInHierarchy+" pos="+t.position+" bounds="+r.bounds+" mesh="+(mf&&mf.sharedMesh?mf.sharedMesh.name:"none")+" meshpath="+(mf&&mf.sharedMesh?UnityEditor.AssetDatabase.GetAssetPath(mf.sharedMesh):"") ); foreach(var m in r.sharedMaterials) if(m)sb.AppendLine("mat="+m.name+" shader="+m.shader.name+" color="+m.color+" path="+UnityEditor.AssetDatabase.GetAssetPath(m)+" shadows="+r.shadowCastingMode); } break;
+ }
+}
+return sb.ToString();

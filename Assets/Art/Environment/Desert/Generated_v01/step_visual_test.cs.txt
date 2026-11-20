@@ -1,0 +1,2 @@
+UnityEditor.EditorApplication.Step();
+return "Stepped one frame while paused";

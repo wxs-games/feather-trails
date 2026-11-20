@@ -1,0 +1,14 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+var b=new System.Text.StringBuilder();foreach(var name in new[]{"Level_01_Grassland","Level_02_Desert"}){
+ var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/"+name+".unity");CasualPrototype.UI.HudView hud=null;
+ foreach(var root in scene.GetRootGameObjects())if(hud==null)hud=root.GetComponentInChildren<CasualPrototype.UI.HudView>(true);
+ if(hud==null)return "Missing HUD in "+name;var hearts=new UnityEditor.SerializedObject(hud).FindProperty("_hearts");if(hearts.arraySize!=3)return "Unexpected heart count";
+ UnityEngine.RectTransform parent=null;
+ for(int i=0;i<3;i++){
+  var im=hearts.GetArrayElementAtIndex(i).objectReferenceValue as UnityEngine.UI.Image;if(im==null)return "Missing heart in "+name;
+  var t=im.rectTransform;t.sizeDelta=new UnityEngine.Vector2(110,110);t.anchoredPosition=new UnityEngine.Vector2(124*i,0);UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(t);parent=t.parent as UnityEngine.RectTransform;
+ }
+ if(parent!=null){parent.sizeDelta=new UnityEngine.Vector2(358,110);UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(parent);}
+ UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))return "Failed to save "+name;b.AppendLine(name+" heart 110 x 110, pitch 124");
+}return b.ToString();

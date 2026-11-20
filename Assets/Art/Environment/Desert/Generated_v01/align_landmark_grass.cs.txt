@@ -1,0 +1,15 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Play mode active";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Gameplay.unity");
+UnityEngine.GameObject landmarks=null,ground=null;
+foreach(var root in scene.GetRootGameObjects()){if(root.name=="Environment_Landmarks")landmarks=root;if(root.name=="Relief_Ground")ground=root;}
+if(landmarks==null||ground==null)return "Missing scene roots";
+var group=landmarks.transform.Find("Landmark_Grass_01"); var gc=ground.GetComponent<UnityEngine.Collider>(); if(group==null||gc==null)return "Missing grass group or ground";
+int count=0;
+foreach(var r in group.GetComponentsInChildren<UnityEngine.Renderer>())if(r.name.StartsWith("Grass_")){
+ var b=r.bounds; UnityEngine.RaycastHit hit;
+ if(!gc.Raycast(new UnityEngine.Ray(new UnityEngine.Vector3(b.center.x,30f,b.center.z),UnityEngine.Vector3.down),out hit,60f))continue;
+ r.transform.position+=UnityEngine.Vector3.up*(hit.point.y-b.min.y-0.03f);count++;
+}
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+return "aligned landmark grass="+count+" saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);

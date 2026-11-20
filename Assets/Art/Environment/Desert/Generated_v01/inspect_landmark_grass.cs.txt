@@ -1,0 +1,6 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity");
+foreach(var root in scene.GetRootGameObjects())if(root.name=="Environment_Landmarks"){
+ var t=root.transform.Find("Landmark_Grass_01"); if(t==null)return "missing";
+ var sb=new System.Text.StringBuilder(); foreach(var r in t.GetComponentsInChildren<UnityEngine.Renderer>(true))sb.AppendLine(r.name+" pos="+r.transform.position.ToString("F2")+" bounds="+r.bounds+" material="+(r.sharedMaterial?r.sharedMaterial.name:"none")); return sb.ToString();
+}
+return "missing root";

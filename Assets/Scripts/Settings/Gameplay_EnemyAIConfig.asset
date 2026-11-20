@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea05b85cbdee5a74b82176864da07c7d, type: 3}
+  m_Name: Gameplay_EnemyAIConfig
+  m_EditorClassIdentifier: 
+  _chaseSpeed: 4.5
+  _turnSpeed: 8
+  _chaseStopDistance: 2
+  _rockProbeRadius: 0.6
+  _rockProbeHeight: 0.5
+  _rockDetourClearance: 0.25
+  _rockDetourArrival: 0.08
+  _jumpInterval: 3
+  _jumpDistance: 2.2
+  _jumpInterceptChance: 0.5
+  _jumpInterceptDistance: 2
+  _jumpRadius: 3
+  _jumpDamage: 2
+  _jumpKnockbackDistance: 1.2
+  _jumpKnockbackDuration: 0.2
+  _contactDamage: 1
+  _contactRadius: 0.9
+  _contactLaunchDistance: 1.2
+  _contactLaunchDuration: 0.45
+  _contactLaunchHeight: 0.6
+  _throwInterval: 2
+  _throwDamage: 1
+  _projectileSpeed: 8
+  _takeoffTime: 0.6
+  _landTime: 1.333
+  _clipLength: 1.6

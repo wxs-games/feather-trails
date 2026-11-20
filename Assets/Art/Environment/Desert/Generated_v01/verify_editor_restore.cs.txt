@@ -1,0 +1,2 @@
+var scene = UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();
+return "scene=" + scene.path + " dirty=" + scene.isDirty + " playing=" + UnityEngine.Application.isPlaying;

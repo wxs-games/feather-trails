@@ -1,0 +1,20 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Play mode active; aborted";
+var active=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(active.isDirty)return "Active scene has unsaved changes; aborted";
+string root="Assets/Scenes/";string[] production={"BootstrapLoading_v01","Gameplay","Gameplay_Level2"};
+string[] testing={"SurvivalDodge_Verify_v01","SampleScene","GorillaThrow_v02_equipv06","GorillaThrow_v01","Gameplay_BeforeRelief","Gameplay_BeforeGrass","EnemyBJumpAI_Verify_v01"};
+foreach(var names in new[]{production,testing})foreach(var n in names){
+ string source=root+n+".unity";string target=root+(names==production?"Production/":"Testing/")+n+".unity";
+ if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(source)==null)return "Missing source: "+source;
+ if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(target)!=null)return "Destination exists: "+target;
+}
+if(!UnityEditor.AssetDatabase.IsValidFolder(root+"Production"))UnityEditor.AssetDatabase.CreateFolder("Assets/Scenes","Production");
+if(!UnityEditor.AssetDatabase.IsValidFolder(root+"Testing"))UnityEditor.AssetDatabase.CreateFolder("Assets/Scenes","Testing");
+var sb=new System.Text.StringBuilder();
+foreach(var names in new[]{production,testing})foreach(var n in names){
+ string source=root+n+".unity";string target=root+(names==production?"Production/":"Testing/")+n+".unity";
+ string error=UnityEditor.AssetDatabase.MoveAsset(source,target);if(!string.IsNullOrEmpty(error))return sb+" FAILED "+source+": "+error;sb.AppendLine(target);
+}
+var settings=new UnityEditor.EditorBuildSettingsScene[production.Length];
+for(int i=0;i<production.Length;i++)settings[i]=new UnityEditor.EditorBuildSettingsScene(root+"Production/"+production[i]+".unity",true);
+UnityEditor.EditorBuildSettings.scenes=settings;UnityEditor.AssetDatabase.SaveAssets();
+return "Moved scenes and saved build settings:\n"+sb;

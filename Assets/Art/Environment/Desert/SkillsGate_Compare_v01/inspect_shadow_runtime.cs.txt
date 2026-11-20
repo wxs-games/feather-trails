@@ -1,0 +1,1 @@
+var c=UnityEngine.Camera.main; var s=UnityEngine.RenderSettings.sun; return "camera="+(c?c.transform.position.ToString():"none")+" ortho="+(c?c.orthographic.ToString():"none")+" distance="+UnityEngine.QualitySettings.shadowDistance+" quality="+UnityEngine.QualitySettings.names[UnityEngine.QualitySettings.GetQualityLevel()]+" sun="+(s?s.shadows.ToString():"none");

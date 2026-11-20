@@ -1,0 +1,8 @@
+UnityEditor.AssetDatabase.Refresh();
+var path="Assets/Art/Environment/Desert/SkillsGate_Compare_v01/DesertGate_Skills_v02_Unity.fbx";
+var model=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(path);if(model==null)return "FBX not imported yet";
+var obj=(UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(model);try{
+ var renderers=obj.GetComponentsInChildren<UnityEngine.Renderer>(true);var bounds=new UnityEngine.Bounds(obj.transform.position,UnityEngine.Vector3.zero);int bad=0;var b=new System.Text.StringBuilder();
+ foreach(var r in renderers){bounds.Encapsulate(r.bounds);foreach(var m in r.sharedMaterials){if(m==null)bad++;else b.AppendLine(m.name+" "+m.color+" shader="+m.shader.name);}}
+ return "renderers="+renderers.Length+" bounds="+bounds.size+" center="+bounds.center+" missingMaterials="+bad+"\n"+b;
+}finally{UnityEngine.Object.DestroyImmediate(obj);}

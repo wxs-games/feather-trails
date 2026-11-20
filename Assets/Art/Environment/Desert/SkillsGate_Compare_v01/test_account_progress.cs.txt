@@ -1,0 +1,9 @@
+var t=System.AppDomain.CurrentDomain.GetAssemblies().Select(assembly=>assembly.GetType("CasualPrototype.WaveSystem.AccountLevelProgress")).FirstOrDefault(x=>x!=null); if(t==null){UnityEditor.AssetDatabase.Refresh();return "Waiting for compile";}
+var set=t.GetMethod("SetAccount"); var get=t.GetMethod("GetUnlockedLevel"); var save=t.GetMethod("SetUnlockedLevel");
+string a="codex_test_20261113_a",b="codex_test_20261113_b", prefix="survival_unlocked_level_account_";
+if(UnityEngine.PlayerPrefs.HasKey(prefix+a)||UnityEngine.PlayerPrefs.HasKey(prefix+b)) return "Test keys already exist; stopped";
+int legacy=UnityEngine.PlayerPrefs.GetInt("survival_unlocked_level",1);
+set.Invoke(null,new object[]{a}); int aStart=(int)get.Invoke(null,null); save.Invoke(null,new object[]{2});
+set.Invoke(null,new object[]{b}); int bStart=(int)get.Invoke(null,null); set.Invoke(null,new object[]{a}); int aReturn=(int)get.Invoke(null,null);
+UnityEngine.PlayerPrefs.DeleteKey(prefix+a); UnityEngine.PlayerPrefs.DeleteKey(prefix+b); UnityEngine.PlayerPrefs.Save();
+return "newA="+aStart+" newB="+bStart+" returningA="+aReturn+" legacyUnchanged="+(legacy==UnityEngine.PlayerPrefs.GetInt("survival_unlocked_level",1));

@@ -1,0 +1,6 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Already playing";
+var start=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>("Assets/Scenes/Gameplay.unity");
+if(start==null)return "Gameplay scene not found";
+UnityEditor.SceneManagement.EditorSceneManager.playModeStartScene=start;
+UnityEditor.EditorApplication.isPlaying=true;
+return "Started temporary Gameplay camera check";

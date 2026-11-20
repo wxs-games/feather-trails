@@ -1,0 +1,13 @@
+{
+  "scene": "Goose_Polished_v02",
+  "objects": 80,
+  "changes": [
+    "flat sewn straps",
+    "continuous webbed feet",
+    "canvas grain",
+    "tailoring and buttons",
+    "beak nostrils",
+    "wing feather lines"
+  ],
+  "scope": "appearance concept, no animation or Unity integration"
+}

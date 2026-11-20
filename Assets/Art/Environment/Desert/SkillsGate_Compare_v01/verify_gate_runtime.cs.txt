@@ -1,0 +1,11 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();if(scene.name!="Level_02_Desert")return "Wrong scene: "+scene.name;
+var movement=UnityEngine.Object.FindObjectOfType<CasualPrototype.Core.MovementController>();if(movement==null)return "Movement missing";
+UnityEngine.Transform gate=null;foreach(var root in scene.GetRootGameObjects())if(root.name=="Level2_DesertEnvironment")gate=root.transform.Find("Art_v02_BlenderModels/AncientGate_v07_Blender");
+if(gate==null||gate.Find("Gate_Skills_v02_Visual")==null)return "New gate missing";
+var center=gate.position;var b=new System.Text.StringBuilder();
+foreach(float x in new[]{-2.42f,0f,2.42f}){
+ var start=new UnityEngine.Vector3(center.x+x,0,center.z-2.5f);var end=new UnityEngine.Vector3(center.x+x,0,center.z+2.5f);UnityEngine.Collider hit;
+ bool blocked=movement.TryGetBlockingRock(start,end,.3f,.3f,out hit);b.AppendLine("x="+x+" blocked="+blocked+" hit="+(hit?hit.name:"none"));
+}
+var ui=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.GameUiController>();if(ui!=null)typeof(CasualPrototype.UI.GameUiController).GetMethod("ShowOnly",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic).Invoke(ui,new object[]{null});
+UnityEditor.EditorApplication.isPaused=true;UnityEditor.EditorApplication.Step();return b.ToString();

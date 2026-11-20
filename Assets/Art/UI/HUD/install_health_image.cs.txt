@@ -1,0 +1,23 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+string path="Assets/Art/UI/HUD/HealthHeart_Reference_v01.png";
+UnityEditor.AssetDatabase.ImportAsset(path,UnityEditor.ImportAssetOptions.ForceUpdate);
+var importer=UnityEditor.AssetImporter.GetAtPath(path) as UnityEditor.TextureImporter;if(importer==null)return "Texture importer missing";
+importer.textureType=UnityEditor.TextureImporterType.Sprite;importer.spriteImportMode=UnityEditor.SpriteImportMode.Single;importer.alphaIsTransparency=true;importer.mipmapEnabled=false;importer.maxTextureSize=1024;importer.SaveAndReimport();
+var sprite=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Sprite>(path);if(sprite==null)return "Sprite missing";
+var output=new System.Text.StringBuilder();
+foreach(var name in new[]{"Level_01_Grassland","Level_02_Desert"}){
+ var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/"+name+".unity");CasualPrototype.UI.HudView hud=null;CasualPrototype.UI.HudHeart3DView old=null;
+ foreach(var root in scene.GetRootGameObjects()){if(hud==null)hud=root.GetComponentInChildren<CasualPrototype.UI.HudView>(true);if(old==null)old=root.GetComponentInChildren<CasualPrototype.UI.HudHeart3DView>(true);}
+ if(hud==null||old==null)return "Missing HUD in "+name;
+ var so=new UnityEditor.SerializedObject(hud);var hearts=so.FindProperty("_hearts");if(hearts.arraySize!=3)return "Unexpected heart count in "+name;
+ for(int i=0;i<hearts.arraySize;i++){
+  var image=hearts.GetArrayElementAtIndex(i).objectReferenceValue as UnityEngine.UI.Image;if(image==null)return "Missing heart image in "+name;
+  image.sprite=sprite;image.color=UnityEngine.Color.white;image.preserveAspect=true;image.enabled=true;image.raycastTarget=false;
+  UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(image);
+ }
+ old.enabled=false;old.gameObject.SetActive(false);UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+ if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))return "Failed to save "+name;
+ output.AppendLine(name+" three sprite images assigned; old 3D view disabled");
+}
+UnityEditor.AssetDatabase.SaveAssets();return output.ToString();

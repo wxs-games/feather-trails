@@ -1,0 +1,54 @@
+string modelPath = "Assets/Art/Player/Concept/Player_Goose_Animated_v03.fbx";
+string controllerPath = "Assets/Art/Player/Concept/Player_Animator.controller";
+string prefabPath = "Assets/Art/Player/Player.prefab";
+if (EditorApplication.isPlayingOrWillChangePlaymode) throw new System.Exception("Exit Play mode before creating assets.");
+if (AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath) != null) throw new System.Exception("Player prefab already exists; refusing to overwrite it.");
+var model = AssetDatabase.LoadAssetAtPath<GameObject>(modelPath);
+var controller = AssetDatabase.LoadAssetAtPath<UnityEditor.Animations.AnimatorController>(controllerPath);
+var movementType = System.AppDomain.CurrentDomain.GetAssemblies().Select(a => a.GetType("CasualPrototype.Core.MovementController")).FirstOrDefault(t => t != null);
+if (model == null || controller == null || movementType == null) throw new System.Exception("Missing model, controller, or compiled MovementController.");
+var initialClips = AssetDatabase.LoadAllAssetsAtPath(modelPath).OfType<AnimationClip>().Where(c => !c.name.StartsWith("__preview__")).ToArray();
+foreach (var required in new[] {"Player_Idle", "Player_Run", "Player_Die"})
+    if (initialClips.Count(c => c.name.EndsWith("|" + required)) != 1) throw new System.Exception("Missing or ambiguous clip: " + required);
+var stateMachine = controller.layers[0].stateMachine;
+foreach (var stateName in new[] {"Idle", "Run", "Die"})
+    if (stateMachine.states.Count(s => s.state.name == stateName) != 1) throw new System.Exception("Missing or ambiguous state " + stateName);
+if (stateMachine.states.Any(s => s.state.transitions.Length != 0) || stateMachine.anyStateTransitions.Length != 0 || controller.parameters.Length != 0)
+    throw new System.Exception("Controller has existing transitions or parameters; inspect before editing.");
+
+var importer = (ModelImporter)AssetImporter.GetAtPath(modelPath);
+var clips = importer.defaultClipAnimations;
+foreach (var clip in clips)
+    clip.loopTime = clip.name.EndsWith("|Player_Idle") || clip.name.EndsWith("|Player_Run");
+importer.clipAnimations = clips;
+importer.SaveAndReimport();
+var imported = AssetDatabase.LoadAllAssetsAtPath(modelPath).OfType<AnimationClip>().Where(c => !c.name.StartsWith("__preview__")).ToArray();
+var idleClip = imported.Single(c => c.name.EndsWith("|Player_Idle"));
+var runClip = imported.Single(c => c.name.EndsWith("|Player_Run"));
+var dieClip = imported.Single(c => c.name.EndsWith("|Player_Die"));
+var idle = stateMachine.states.Single(s => s.state.name == "Idle").state;
+var run = stateMachine.states.Single(s => s.state.name == "Run").state;
+var die = stateMachine.states.Single(s => s.state.name == "Die").state;
+idle.motion = idleClip; run.motion = runClip; die.motion = dieClip; stateMachine.defaultState = idle;
+controller.AddParameter("MoveSpeed", AnimatorControllerParameterType.Float);
+controller.AddParameter("Die", AnimatorControllerParameterType.Trigger);
+var toRun = idle.AddTransition(run); toRun.hasExitTime = false; toRun.duration = 0.1f;
+toRun.AddCondition(UnityEditor.Animations.AnimatorConditionMode.Greater, 0.1f, "MoveSpeed");
+var toIdle = run.AddTransition(idle); toIdle.hasExitTime = false; toIdle.duration = 0.1f;
+toIdle.AddCondition(UnityEditor.Animations.AnimatorConditionMode.Less, 0.1f, "MoveSpeed");
+var toDie = stateMachine.AddAnyStateTransition(die); toDie.hasExitTime = false; toDie.duration = 0.1f; toDie.canTransitionToSelf = false;
+toDie.AddCondition(UnityEditor.Animations.AnimatorConditionMode.If, 0f, "Die");
+EditorUtility.SetDirty(controller); AssetDatabase.SaveAssets();
+
+var instance = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(modelPath));
+if (instance == null) throw new System.Exception("Cannot instantiate model prefab.");
+instance.name = "Player";
+var animator = instance.GetComponent<Animator>();
+if (animator == null) animator = instance.AddComponent<Animator>();
+animator.runtimeAnimatorController = controller; animator.applyRootMotion = false;
+if (instance.GetComponent(movementType) == null) instance.AddComponent(movementType);
+var saved = PrefabUtility.SaveAsPrefabAsset(instance, prefabPath);
+UnityEngine.Object.DestroyImmediate(instance);
+if (saved == null) throw new System.Exception("Prefab save failed.");
+AssetDatabase.SaveAssets();
+return "prefab=" + prefabPath + "; states=Idle,Run,Die; clips=" + idleClip.name + "," + runClip.name + "," + dieClip.name + "; loop=" + idleClip.isLooping + "," + runClip.isLooping + "," + dieClip.isLooping + "; movement=" + movementType.FullName;

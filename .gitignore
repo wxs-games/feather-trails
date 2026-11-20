@@ -1,0 +1,41 @@
+# Unity generated folders and local editor settings
+/Library/
+/Temp/
+/Obj/
+/obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+
+# Local exports and archived experiments
+/Build/
+/Builds/
+/_Archive/
+/Assets/Builds/
+/Assets/Builds.meta
+*.apk
+*.aab
+*.blend[0-9]
+*.blend[0-9].meta
+
+# IDE and local tool metadata
+/.vs/
+/.vscode/
+/.idea/
+/.codeartsdoer/
+/.kilo/
+/.zcode/
+/*.sln
+/*.csproj
+/*.user
+/_diag_*.json
+/.merkle-snapshot.json
+
+# Local credentials and signing material
+.env
+.env.*
+*.keystore
+*.jks
+*.pfx
+*.p12

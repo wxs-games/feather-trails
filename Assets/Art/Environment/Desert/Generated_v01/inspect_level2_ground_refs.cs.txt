@@ -1,0 +1,4 @@
+var s=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(s.path!="Assets/Scenes/Production/Level_02_Desert.unity")return "Wrong scene";
+CasualPrototype.Core.MovementController m=null;foreach(var root in s.GetRootGameObjects())if(m==null)m=root.GetComponentInChildren<CasualPrototype.Core.MovementController>(true);
+if(m==null)return "Missing movement";var so=new UnityEditor.SerializedObject(m);var gc=so.FindProperty("_groundCollider").objectReferenceValue;
+return "ground="+(gc?gc.name:"null")+" obstacles="+so.FindProperty("_rockObstacles").arraySize;

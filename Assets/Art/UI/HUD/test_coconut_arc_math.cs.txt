@@ -1,0 +1,5 @@
+var b=new System.Text.StringBuilder();bool pass=true;
+foreach(var offset in new[]{new UnityEngine.Vector3(3,-1,0),new UnityEngine.Vector3(8,0,0),new UnityEngine.Vector3(16,1,0)}){
+ var v=CasualPrototype.EnemyAI.EnemyAIController.CalculateArcVelocity(offset,12f,8f,1.5f,2.5f);float t=offset.x/v.x;var end=v*t+UnityEngine.Vector3.down*(6f*t*t);float apex=v.y*v.y/24f;
+ bool ok=v.y>0&&UnityEngine.Vector3.Distance(end,offset)<0.001f&&apex>=UnityEngine.Mathf.Max(0,offset.y)+1.499f;pass&=ok;b.AppendLine("offset="+offset+" time="+t.ToString("F2")+" apex="+apex.ToString("F2")+" error="+UnityEngine.Vector3.Distance(end,offset).ToString("F5")+" pass="+ok);
+}return "allPass="+pass+"\n"+b;

@@ -1,0 +1,6 @@
+if(!UnityEngine.Application.isPlaying || UnityEngine.SceneManagement.SceneManager.GetActiveScene().name!="Home")return "Home not running";
+var ui=UnityEngine.Object.FindObjectOfType<CasualPrototype.UI.GameUiController>();if(ui==null)return "Home controller missing";
+var had=UnityEngine.PlayerPrefs.HasKey("survival_unlocked_level");int saved=UnityEngine.PlayerPrefs.GetInt("survival_unlocked_level",1);
+try{UnityEngine.PlayerPrefs.SetInt("survival_unlocked_level",2);typeof(CasualPrototype.UI.GameUiController).GetMethod("OnStartClicked",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(ui,null);}
+finally{if(had)UnityEngine.PlayerPrefs.SetInt("survival_unlocked_level",saved);else UnityEngine.PlayerPrefs.DeleteKey("survival_unlocked_level");}
+UnityEditor.EditorApplication.Step();return "Invoked Home start with level 2 selected temporarily; progress restored";

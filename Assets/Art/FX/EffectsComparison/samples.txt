@@ -1,0 +1,6 @@
+fx_dust_run sample_time=0.4 particles=0
+fx_attack_hit sample_time=0.06 particles=11
+fx_level_up sample_time=0.2 particles=13
+fx_pickup sample_time=0.12 particles=9
+fx_boss_skill sample_time=0.2 particles=13
+dust emission enabled in preview; particle count=2

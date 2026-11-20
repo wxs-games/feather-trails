@@ -1,0 +1,4 @@
+var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Gameplay.unity");
+foreach(var root in scene.GetRootGameObjects())if(root.name=="Environment_Landmarks"){
+ var sb=new System.Text.StringBuilder(); foreach(var r in root.GetComponentsInChildren<UnityEngine.Renderer>(true))sb.AppendLine(r.transform.parent.name+"/"+r.name+" bounds="+r.bounds+" mat="+(r.sharedMaterial?r.sharedMaterial.name:"none")); return sb.ToString();
+} return "missing";

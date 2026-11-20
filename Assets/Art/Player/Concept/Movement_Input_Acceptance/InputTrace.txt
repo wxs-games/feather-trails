@@ -1,0 +1,34 @@
+Editor real mouse movement validation
+STATE time=34.6422 moving=False animator=Idle speed=0.000 position=(0.0000, 0.0000, 0.0000) target=(0.0000, 0.0000, 0.0000)
+EVENT 1 time=63.6435 priorMoving=False position=(0.0000, 0.0000, 0.0000) previousTarget=(0.0000, 0.0000, 0.0000) newTarget=(-15.9524, 0.0000, -9.2396) targetNow=(-15.9524, 0.0000, -9.2396)
+STATE time=63.6474 moving=True animator=Idle speed=1.000 position=(-0.1860, 0.0000, -0.1078) target=(-15.9524, 0.0000, -9.2396)
+RESPONSE event=1 elapsed=0.0042 delta=(-0.1860, 0.0000, -0.1078) towardNewTarget=True
+STATE time=63.7406 moving=True animator=Run speed=1.000 position=(-0.6203, 0.0000, -0.3593) target=(-15.9524, 0.0000, -9.2396)
+STATE time=67.2642 moving=False animator=Run speed=0.000 position=(-15.9524, 0.0000, -9.2396) target=(-15.9524, 0.0000, -9.2396)
+STATE time=67.3649 moving=False animator=Idle speed=0.000 position=(-15.9524, 0.0000, -9.2396) target=(-15.9524, 0.0000, -9.2396)
+EVENT 2 time=77.8850 priorMoving=False position=(-15.9524, 0.0000, -9.2396) previousTarget=(-15.9524, 0.0000, -9.2396) newTarget=(3.9741, 0.0000, -11.3257) targetNow=(3.9741, 0.0000, -11.3257)
+STATE time=77.8885 moving=True animator=Idle speed=1.000 position=(-15.9194, 0.0000, -9.2430) target=(3.9741, 0.0000, -11.3257)
+RESPONSE event=2 elapsed=0.0039 delta=(0.0331, 0.0000, -0.0035) towardNewTarget=True
+STATE time=77.9879 moving=True animator=Run speed=1.000 position=(-15.4201, 0.0000, -9.2953) target=(3.9741, 0.0000, -11.3257)
+STATE time=81.8684 moving=False animator=Run speed=0.000 position=(3.9741, 0.0000, -11.3257) target=(3.9741, 0.0000, -11.3257)
+STATE time=81.9693 moving=False animator=Idle speed=0.000 position=(3.9741, 0.0000, -11.3257) target=(3.9741, 0.0000, -11.3257)
+EVENT 3 time=125.5459 priorMoving=False position=(3.9741, 0.0000, -11.3257) previousTarget=(3.9741, 0.0000, -11.3257) newTarget=(-33.7146, 0.0000, 14.4004) targetNow=(-33.7146, 0.0000, 14.4004)
+STATE time=125.5491 moving=True animator=Idle speed=1.000 position=(3.9474, 0.0000, -11.3075) target=(-33.7146, 0.0000, 14.4004)
+RESPONSE event=3 elapsed=0.0035 delta=(-0.0267, 0.0000, 0.0182) towardNewTarget=True
+STATE time=125.6490 moving=True animator=Run speed=1.000 position=(3.5280, 0.0000, -11.0212) target=(-33.7146, 0.0000, 14.4004)
+STATE time=134.6490 moving=False animator=Run speed=0.000 position=(-33.7146, 0.0000, 14.4004) target=(-33.7146, 0.0000, 14.4004)
+STATE time=134.7495 moving=False animator=Idle speed=0.000 position=(-33.7146, 0.0000, 14.4004) target=(-33.7146, 0.0000, 14.4004)
+EVENT 4 time=140.0317 priorMoving=False position=(-33.7146, 0.0000, 14.4004) previousTarget=(-33.7146, 0.0000, 14.4004) newTarget=(-16.3491, 0.0000, 5.3888) targetNow=(-16.3491, 0.0000, 5.3888)
+STATE time=140.0347 moving=True animator=Idle speed=1.000 position=(-33.6881, 0.0000, 14.3867) target=(-16.3491, 0.0000, 5.3888)
+RESPONSE event=4 elapsed=0.0034 delta=(0.0265, 0.0000, -0.0138) towardNewTarget=True
+STATE time=140.1347 moving=True animator=Run speed=1.000 position=(-33.2398, 0.0000, 14.1540) target=(-16.3491, 0.0000, 5.3888)
+STATE time=143.9219 moving=False animator=Run speed=0.000 position=(-16.3491, 0.0000, 5.3888) target=(-16.3491, 0.0000, 5.3888)
+STATE time=144.0234 moving=False animator=Idle speed=0.000 position=(-16.3491, 0.0000, 5.3888) target=(-16.3491, 0.0000, 5.3888)
+EVENT 5 time=216.8509 priorMoving=False position=(-16.3491, 0.0000, 5.3888) previousTarget=(-16.3491, 0.0000, 5.3888) newTarget=(-54.0380, 0.0000, 31.1150) targetNow=(-54.0380, 0.0000, 31.1150)
+STATE time=216.8537 moving=True animator=Idle speed=1.000 position=(-16.3513, 0.0000, 5.3903) target=(-54.0380, 0.0000, 31.1150)
+RESPONSE event=5 elapsed=0.0032 delta=(-0.0022, 0.0000, 0.0015) towardNewTarget=True
+STATE time=216.9546 moving=True animator=Run speed=1.000 position=(-16.3932, 0.0000, 5.4189) target=(-54.0380, 0.0000, 31.1150)
+EVENT 6 time=231.5848 priorMoving=True position=(-22.4337, 0.0000, 9.5420) previousTarget=(-54.0380, 0.0000, 31.1150) newTarget=(-5.0590, 0.0000, 0.5242) targetNow=(-5.0590, 0.0000, 0.5242)
+RESPONSE event=6 elapsed=0.0024 delta=(0.0025, 0.0000, -0.0013) towardNewTarget=True
+STATE time=268.4167 moving=False animator=Run speed=0.000 position=(-6.3329, 0.0000, 1.1854) target=(-6.3329, 0.0000, 1.1854)
+STATE time=268.5218 moving=False animator=Idle speed=0.000 position=(-6.3329, 0.0000, 1.1854) target=(-6.3329, 0.0000, 1.1854)

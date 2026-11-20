@@ -1,0 +1,3 @@
+UnityEditor.AssetDatabase.ImportAsset("Assets/Art/Environment/Desert/Generated_v01/DesertGate_v07.blend", UnityEditor.ImportAssetOptions.ForceUpdate);
+UnityEditor.AssetDatabase.ImportAsset("Assets/Art/Environment/Desert/Generated_v01/DesertGate_v07.fbx", UnityEditor.ImportAssetOptions.ForceUpdate);
+return "Forced reimport of gate source and FBX";

@@ -1,0 +1,21 @@
+{
+    "name": "CasualPrototype.UI",
+    "rootNamespace": "CasualPrototype.UI",
+    "references": [
+        "UnityEngine.CoreModule",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "CasualPrototype.WaveSystem",
+        "CasualPrototype.Combat",
+        "CasualPrototype.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

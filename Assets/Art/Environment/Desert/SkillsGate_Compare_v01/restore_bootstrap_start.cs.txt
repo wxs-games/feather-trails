@@ -1,0 +1,1 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing"; UnityEditor.SceneManagement.EditorSceneManager.playModeStartScene=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>("Assets/Scenes/Production/BootstrapLoading_v01.unity"); return "Restored startup scene";

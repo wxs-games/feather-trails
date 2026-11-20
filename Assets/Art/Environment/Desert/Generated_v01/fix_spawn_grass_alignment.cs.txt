@@ -1,0 +1,19 @@
+if (UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode) return "Play mode active; aborted";
+var current=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene(); if(current.isDirty)return "Unsaved scene; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Gameplay.unity");
+UnityEngine.GameObject props=null,ground=null;
+foreach(var root in scene.GetRootGameObjects()){if(root.name=="Environment_Props_New")props=root;if(root.name=="Relief_Ground")ground=root;}
+if(props==null||ground==null)return "Missing scene roots";
+var group=props.transform.Find("SpawnArea_GrassFlower_v01"); var gc=ground.GetComponent<UnityEngine.Collider>(); if(group==null||gc==null)return "Missing detail or ground";
+int count=0;
+foreach(UnityEngine.Transform t in group){
+ var r=t.GetComponentInChildren<UnityEngine.Renderer>(); if(r==null)continue;
+ t.localScale*=t.name.StartsWith("SpawnGrass")?1.6f:1.35f;
+ var bounds=r.bounds; UnityEngine.RaycastHit hit;
+ var origin=new UnityEngine.Vector3(bounds.center.x,30f,bounds.center.z);
+ if(!gc.Raycast(new UnityEngine.Ray(origin,UnityEngine.Vector3.down),out hit,60f))continue;
+ t.position+=UnityEngine.Vector3.up*(hit.point.y-bounds.min.y-0.03f);
+ count++;
+}
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+return "aligned="+count+" saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);

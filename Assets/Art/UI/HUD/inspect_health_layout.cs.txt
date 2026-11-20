@@ -1,0 +1,8 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+var s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Level_01_Grassland.unity");
+foreach(var root in s.GetRootGameObjects()){var hud=root.GetComponentInChildren<CasualPrototype.UI.HudView>(true);if(hud==null)continue;
+ var arr=new UnityEditor.SerializedObject(hud).FindProperty("_hearts");var b=new System.Text.StringBuilder();
+ for(int i=0;i<arr.arraySize;i++){var im=(UnityEngine.UI.Image)arr.GetArrayElementAtIndex(i).objectReferenceValue;var t=im.rectTransform;b.AppendLine(im.name+" anchored="+t.anchoredPosition+" size="+t.sizeDelta+" anchorMin="+t.anchorMin+" anchorMax="+t.anchorMax+" parent="+t.parent.name);}
+ var p=((UnityEngine.UI.Image)arr.GetArrayElementAtIndex(0).objectReferenceValue).rectTransform.parent as UnityEngine.RectTransform;b.AppendLine("parent pos="+p.anchoredPosition+" size="+p.sizeDelta);return b.ToString();}
+return "HUD missing";

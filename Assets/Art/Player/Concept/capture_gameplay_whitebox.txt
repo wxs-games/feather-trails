@@ -1,0 +1,23 @@
+if (!EditorApplication.isPlaying) throw new System.Exception("Play mode required.");
+var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+if (scene.path != "Assets/Scenes/Gameplay.unity") throw new System.Exception("Wrong scene: " + scene.path);
+var player = scene.GetRootGameObjects().Single(g => g.name == "Player");
+var cam = Camera.main; if (cam == null) throw new System.Exception("MainCamera missing.");
+var folder = System.IO.Path.Combine(Application.dataPath, "Art/Player/Concept/Gameplay_Whitebox_Acceptance");
+var sizes = new[] { new Vector2Int(Screen.width, Screen.height), new Vector2Int(1080,1920) };
+var names = new[] { "Gameplay_CurrentGameView.png", "Gameplay_Portrait_1080x1920.png" };
+foreach (var name in names) if (System.IO.File.Exists(System.IO.Path.Combine(folder, name))) throw new System.Exception("Capture already exists: " + name);
+var savedTarget = cam.targetTexture; var savedActive = RenderTexture.active;
+try {
+    for (int i=0; i<sizes.Length; i++) {
+        var size=sizes[i]; var rt=new RenderTexture(size.x,size.y,24); rt.Create();
+        var tex=new Texture2D(size.x,size.y,TextureFormat.RGB24,false);
+        try {
+            cam.targetTexture=rt; cam.Render(); RenderTexture.active=rt;
+            tex.ReadPixels(new Rect(0,0,size.x,size.y),0,0); tex.Apply();
+            System.IO.File.WriteAllBytes(System.IO.Path.Combine(folder,names[i]),tex.EncodeToPNG());
+        } finally { cam.targetTexture=savedTarget; RenderTexture.active=savedActive; rt.Release(); UnityEngine.Object.DestroyImmediate(rt); UnityEngine.Object.DestroyImmediate(tex); }
+    }
+} finally {cam.targetTexture=savedTarget;RenderTexture.active=savedActive;}
+var movement=player.GetComponent("MovementController"); var type=movement.GetType();
+return "scene="+scene.path+"; current="+sizes[0]+"; portrait="+sizes[1]+"; player="+player.transform.position.ToString("F3")+"; target="+type.GetProperty("CurrentTarget").GetValue(movement,null)+"; camera="+cam.transform.position.ToString("F3")+"; viewport="+cam.WorldToViewportPoint(player.transform.position).ToString("F3");

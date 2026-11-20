@@ -1,0 +1,1 @@
+UnityEngine.RenderSettings.sun.shadows=UnityEngine.LightShadows.Soft; UnityEngine.QualitySettings.shadowDistance=50; UnityEditor.EditorApplication.Step(); return "Testing shadows at distance 50";

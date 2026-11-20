@@ -1,0 +1,8 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";var s=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(s.isDirty)return "Unsaved current scene";
+s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Level_02_Desert.unity");var b=new System.Text.StringBuilder();
+foreach(var root in s.GetRootGameObjects())if(root.name=="Level2_DesertEnvironment"){
+ var gate=root.transform.Find("Art_v02_BlenderModels/AncientGate_v07_Blender");if(gate==null)return "Gate missing";
+ b.AppendLine("gate pos="+gate.position+" localScale="+gate.localScale+" rotation="+gate.eulerAngles+" active="+gate.gameObject.activeInHierarchy);
+ foreach(var c in gate.GetComponentsInChildren<UnityEngine.Collider>(true)){var box=c as UnityEngine.BoxCollider;b.AppendLine("collider="+c.name+" center="+(box?box.center.ToString():"?")+" size="+(box?box.size.ToString():"?")+" world="+c.bounds);}
+ foreach(var r in gate.GetComponentsInChildren<UnityEngine.Renderer>(true))b.AppendLine("renderer="+r.name+" bounds="+r.bounds.size+" enabled="+r.enabled);
+}return b.ToString();

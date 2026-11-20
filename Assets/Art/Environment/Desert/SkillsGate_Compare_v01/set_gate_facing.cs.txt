@@ -1,0 +1,6 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing";
+var s=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(s.isDirty)return "Unsaved scene";
+s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Production/Level_02_Desert.unity");UnityEngine.Transform visual=null;
+foreach(var root in s.GetRootGameObjects())if(root.name=="Level2_DesertEnvironment")visual=root.transform.Find("Art_v02_BlenderModels/AncientGate_v07_Blender/Gate_Skills_v02_Visual");
+if(visual==null)return "New visual missing";visual.localRotation=UnityEngine.Quaternion.Euler(0,180,0);UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(visual);
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(s);return "Gate front rotated toward spawn; saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(s);

@@ -1,0 +1,6 @@
+if(!EditorApplication.isPlaying)throw new System.Exception("Play required");
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();var player=scene.GetRootGameObjects().Single(g=>g.name=="Player");var m=player.GetComponent("MovementController");var type=m.GetType();var target=(Vector3)type.GetProperty("CurrentTarget").GetValue(m,null);var cam=Camera.main;
+string path=System.IO.Path.Combine(Application.dataPath,"Art/Environment/Ground/gameplay_grass_play.png");if(System.IO.File.Exists(path))throw new System.Exception("Output exists");
+var rt=new RenderTexture(1080,1920,24);var tex=new Texture2D(1080,1920,TextureFormat.RGB24,false);var previous=RenderTexture.active;
+try{rt.Create();cam.targetTexture=rt;cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1080,1920),0,0);tex.Apply();System.IO.File.WriteAllBytes(path,tex.EncodeToPNG());}finally{cam.targetTexture=null;RenderTexture.active=previous;rt.Release();UnityEngine.Object.DestroyImmediate(rt);UnityEngine.Object.DestroyImmediate(tex);}
+return "position="+player.transform.position.ToString("F4")+" target="+target.ToString("F4")+" distance="+Vector3.Distance(player.transform.position,target).ToString("F4")+" moving="+type.GetProperty("IsMoving").GetValue(m,null)+" image="+path;

@@ -1,0 +1,37 @@
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+namespace CasualPrototype.Editor
+{
+    public static class PrototypeSetup
+    {
+        [MenuItem("Tools/Casual Prototype/Create and Open Scene")]
+        public static void CreateScene()
+        {
+            if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
+            const string path = "Assets/CasualPrototype/SurvivorPrototype.unity";
+            if (AssetDatabase.LoadAssetAtPath<SceneAsset>(path) != null)
+            {
+                EnsureBuildScene(path);
+                EditorSceneManager.OpenScene(path);
+                return;
+            }
+            Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+            new GameObject("Survivor Game").AddComponent<SurvivorGame>();
+            EditorSceneManager.SaveScene(scene, path);
+            AssetDatabase.Refresh();
+            EnsureBuildScene(path);
+        }
+        private static void EnsureBuildScene(string path)
+        {
+            var scenes = new System.Collections.Generic.List<EditorBuildSettingsScene>(EditorBuildSettings.scenes);
+            if (scenes.Exists(s => s.path == path && s.enabled)) return;
+            scenes.RemoveAll(s => s.path == path);
+            scenes.Add(new EditorBuildSettingsScene(path, true));
+            EditorBuildSettings.scenes = scenes.ToArray();
+        }
+    }
+}
+

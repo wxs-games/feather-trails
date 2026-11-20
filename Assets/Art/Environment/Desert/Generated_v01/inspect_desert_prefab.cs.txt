@@ -1,0 +1,10 @@
+var path = "Assets/Art/Environment/Desert/DesertLevel_Environment.prefab";
+var prefab = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(path);
+if (prefab == null) return "Missing desert prefab";
+var sb = new System.Text.StringBuilder();
+foreach (UnityEngine.Transform child in prefab.transform) {
+    var colliders = child.GetComponentsInChildren<UnityEngine.Collider>(true);
+    sb.Append(child.name).Append(" pos=").Append(child.localPosition.ToString("F1"));
+    sb.Append(" col=").Append(colliders.Length).Append("; ");
+}
+return sb.ToString();

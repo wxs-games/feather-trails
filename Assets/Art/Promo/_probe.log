@@ -1,0 +1,11 @@
+FBX version: 7400
+MODEL duck objects= 44 meshes= 43 bbox_min= [-0.898, -1.035, -0.032] bbox_max= [0.898, 0.881, 3.074] actions= ['Player_Rig.001|Player_Rig.001|Player_Die', 'Player_Rig.001|Player_Rig.001|Player_Idle', 'Player_Rig.001|Player_Rig.001|Player_Run'] materials= ['Beak_Tangerine', 'Button_Brass', 'Cheek_Peach', 'Eye_Glint', 'Eye_Ink', 'Feather_Ivory.001', 'Feet_WarmOrange', 'Seam_DeepOlive', 'V02_AntiqueBrass', 'V02_Chartreuse_Canvas', 'V02_DeepOlive', 'V02_WebFeet'] images= []
+FBX version: 7400
+MODEL buffalo objects= 60 meshes= 60 bbox_min= [-1.624, -0.762, -0.005] bbox_max= [1.624, 0.443, 3.332] actions= [] materials= ['Black leather', 'Eyes cream', 'Hair', 'Horn ivory', 'Inner ears', 'Iris brown', 'Mouth', 'Muzzle charcoal', 'Nostrils and pupils', 'Suit lapel', 'Suit navy blue', 'Teeth', 'Tongue', 'Water buffalo hide', 'White shirt'] images= []
+FBX version: 7400
+MODEL gorilla objects= 4 meshes= 3 bbox_min= [-0.005, -0.003, 0.0] bbox_max= [0.005, 0.003, 0.01] actions= ['Gorilla_Rig_Test|Gorilla_Rig_Test|EnemyC_Die_Draft', 'Gorilla_Rig_Test|Gorilla_Rig_Test|EnemyC_Hurt_Draft', 'Gorilla_Rig_Test|Gorilla_Rig_Test|EnemyC_Idle_Draft', 'Gorilla_Rig_Test|Gorilla_Rig_Test|EnemyC_Move_Draft', 'Gorilla_Rig_Test|Gorilla_Rig_Test|EnemyC_Throw'] materials= ['BeltVoxel_Low', 'EnemyC_Gorilla_Baked_v03.001', 'VestVoxel_Low.001'] images= ['BeltVoxel_Diffuse', 'BeltVoxel_Normal', 'EnemyC_Gorilla_DIFFUSE_v03.001', 'EnemyC_Gorilla_NORMAL_v03.001', 'VestVoxel_Diffuse.001', 'VestVoxel_Normal.001']
+FBX version: 7400
+MODEL coconut objects= 1 meshes= 1 bbox_min= [-0.106, -0.115, -0.11] bbox_max= [0.106, 0.115, 0.11] actions= [] materials= ['Coconut_Bake'] images= []
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

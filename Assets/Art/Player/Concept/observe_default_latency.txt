@@ -1,0 +1,35 @@
+if (!EditorApplication.isPlaying) throw new System.Exception("Play mode required.");
+var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+if(scene.path!="Assets/Scenes/Gameplay.unity") throw new System.Exception("Wrong scene.");
+var player=scene.GetRootGameObjects().Single(g=>g.name=="Player");
+var movement=player.GetComponent("MovementController"); var type=movement.GetType();
+float speed=(float)type.GetProperty("MoveSpeed").GetValue(movement,null);
+if (System.Math.Abs(speed-5f)>0.0001f || Time.timeScale!=1f) throw new System.Exception("Not default speed/time scale.");
+var inputType=System.AppDomain.CurrentDomain.GetAssemblies().Select(a=>a.GetType("CasualPrototype.Core.InputDetector")).First(t=>t!=null);
+var input=inputType.GetProperty("Instance").GetValue(null,null);
+if(input==null) throw new System.Exception("Input missing.");
+string dir=System.IO.Path.Combine(Application.dataPath,"Art/Player/Concept/Movement_Latency_Default");
+System.IO.Directory.CreateDirectory(dir);
+string path=System.IO.Path.Combine(dir,"trace.txt");
+if(System.IO.File.Exists(path)) throw new System.Exception("Trace already exists.");
+var movingProperty=type.GetProperty("IsMoving"); var targetProperty=type.GetProperty("CurrentTarget");
+player.transform.position=new Vector3(-75f,player.transform.position.y,0f);
+type.GetMethod("SetTarget").Invoke(movement,new object[]{player.transform.position+new Vector3(1000f,0f,0f)});
+System.IO.File.WriteAllText(path,"Default-speed editor test; UTC Unix milliseconds; initial movement started via SetTarget in Play mode; redirect by real mouse injection.\nSpeed="+speed+" timeScale="+Time.timeScale+" start="+player.transform.position.ToString("F4")+"\n");
+int eventCount=0, sampledCount=0; long eventMs=0; Vector3 eventPosition=Vector3.zero,eventTarget=Vector3.zero;
+System.Action<Vector3> onClick=(Vector3 target)=>{
+ eventCount++; eventMs=System.DateTimeOffset.UtcNow.ToUnixTimeMilliseconds(); eventPosition=player.transform.position; eventTarget=target;
+ System.IO.File.AppendAllText(path,"EVENT "+eventCount+" utcMs="+eventMs+" moving="+movingProperty.GetValue(movement,null)+" position="+eventPosition.ToString("F4")+" target="+target.ToString("F4")+" currentTarget="+((Vector3)targetProperty.GetValue(movement,null)).ToString("F4")+"\n");
+};
+inputType.GetEvent("OnScreenClicked").AddEventHandler(input,onClick);
+EditorApplication.CallbackFunction tick=null;
+tick=()=>{
+ if(!EditorApplication.isPlaying || player==null){EditorApplication.update-=tick;return;}
+ if(eventCount>sampledCount){
+  long now=System.DateTimeOffset.UtcNow.ToUnixTimeMilliseconds(); Vector3 delta=player.transform.position-eventPosition;
+  float dot=Vector3.Dot(delta,eventTarget-eventPosition);
+  if(dot>0.00001f || now-eventMs>=500){System.IO.File.AppendAllText(path,"RESPONSE event="+eventCount+" utcMs="+now+" delta="+delta.ToString("F4")+" dot="+dot.ToString("F6",System.Globalization.CultureInfo.InvariantCulture)+"\n");sampledCount=eventCount;}
+ }
+};
+EditorApplication.update+=tick;
+return "observer installed; default speed="+speed+"; initial target="+targetProperty.GetValue(movement,null);

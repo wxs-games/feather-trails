@@ -1,0 +1,13 @@
+UnityEditor.EditorApplication.CallbackFunction check = null;
+check = () => {
+    if (!UnityEngine.Application.isPlaying) { UnityEditor.EditorApplication.update -= check; return; }
+    var c = UnityEngine.Object.FindObjectOfType<CasualPrototype.WaveSystem.WaveSystemController>();
+    if (c == null || !c.IsRunning || c.CurrentLevel != 1) return;
+    UnityEditor.EditorApplication.update -= check;
+    var flags = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic;
+    var config = (CasualPrototype.WaveSystem.WaveSystemConfig)typeof(CasualPrototype.WaveSystem.WaveSystemController).GetField("_config", flags).GetValue(c);
+    typeof(CasualPrototype.WaveSystem.WaveSystemController).GetField("_survivalTimer", flags).SetValue(c, config.SurvivalDuration - 0.1f);
+    UnityEngine.Debug.Log("[Desert test] Advanced first-level timer to test transition.");
+};
+UnityEditor.EditorApplication.update += check;
+return "Waiting for first-level restart to advance its timer";

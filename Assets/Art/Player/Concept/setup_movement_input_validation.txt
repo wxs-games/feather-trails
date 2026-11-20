@@ -1,0 +1,20 @@
+if (EditorApplication.isPlayingOrWillChangePlaymode) throw new System.Exception("Exit Play mode first.");
+var original = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+if (original.path != "Assets/Scenes/Gameplay.unity" || original.isDirty) throw new System.Exception("Gameplay must be active and saved.");
+for (int i = 0; i < UnityEngine.SceneManagement.SceneManager.sceneCount; i++) {
+    var sc = UnityEngine.SceneManagement.SceneManager.GetSceneAt(i);
+    foreach (var root in sc.GetRootGameObjects()) if (root.name == "__MovementValidationUI__" || root.name == "__MovementValidationEvents__") throw new System.Exception("Validation UI already exists.");
+}
+var scene = UnityEditor.SceneManagement.EditorSceneManager.NewScene(UnityEditor.SceneManagement.NewSceneSetup.EmptyScene, UnityEditor.SceneManagement.NewSceneMode.Additive);
+UnityEngine.SceneManagement.SceneManager.SetActiveScene(scene);
+var events = new GameObject("__MovementValidationEvents__");
+events.AddComponent<UnityEngine.EventSystems.EventSystem>(); events.AddComponent<UnityEngine.EventSystems.StandaloneInputModule>();
+var canvasObj = new GameObject("__MovementValidationUI__");
+var canvas = canvasObj.AddComponent<Canvas>(); canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+canvasObj.AddComponent<UnityEngine.UI.CanvasScaler>(); canvasObj.AddComponent<UnityEngine.UI.GraphicRaycaster>();
+var buttonObj = new GameObject("__MovementValidationButton__", typeof(RectTransform), typeof(UnityEngine.UI.Image), typeof(UnityEngine.UI.Button));
+buttonObj.transform.SetParent(canvasObj.transform, false);
+var rect = (RectTransform)buttonObj.transform; rect.anchorMin = new Vector2(0.8f,0.8f); rect.anchorMax = new Vector2(0.8f,0.8f); rect.pivot = new Vector2(0.5f,0.5f); rect.sizeDelta = new Vector2(180f,90f); rect.anchoredPosition = Vector2.zero;
+buttonObj.GetComponent<UnityEngine.UI.Image>().color = new Color(0.85f,0.22f,0.08f,1f);
+UnityEngine.SceneManagement.SceneManager.SetActiveScene(original);
+return "temporaryScene=" + scene.handle + "; button=" + buttonObj.name + "; originalDirty=" + original.isDirty;

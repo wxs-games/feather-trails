@@ -1,0 +1,3 @@
+if(!UnityEngine.Application.isPlaying)return "Not playing";
+UnityEngine.QualitySettings.SetQualityLevel(2,true);UnityEditor.EditorApplication.Step();
+return "Test quality="+UnityEngine.QualitySettings.names[UnityEngine.QualitySettings.GetQualityLevel()]+" shadows="+UnityEngine.QualitySettings.shadows+" distance="+UnityEngine.QualitySettings.shadowDistance;

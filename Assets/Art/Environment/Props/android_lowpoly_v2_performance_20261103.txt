@@ -1,0 +1,10 @@
+Android environment props low-poly v2 comparison — 2026-11-03
+Device: 25053RT47C. Same device and idle initial gameplay view as previous sample.
+Build: Android development build build-2b6c48edf4 succeeded, 0 errors, 0 warnings; adb install -r succeeded; UnityPlayerActivity foreground.
+Scene: 721 environment props; aggregate decoration geometry 165316 triangles. Enlarged preview objects removed.
+SurfaceFlinger: latest 100 valid presented frames, 3.297 s, 30.03 FPS; median interval 33.30 ms; p95 interval 33.30 ms; maximum 33.30 ms; 0 intervals above 50 ms. Display refresh period 8.333333 ms. Presentation timing, not engine CPU/GPU profiling.
+Previous: 253820 decoration triangles, 30.03 FPS; median 33.30 ms; p95 41.63 ms; maximum 41.63 ms. Samples are short and not controlled; p95 improvement is observational, not causal evidence.
+Memory: TOTAL PSS 385837 KiB, RSS 432964 KiB; previous PSS 394407 KiB. Development builds; values fluctuate.
+Logs: no matching Unity:E or AndroidRuntime:E in queried process log.
+Screenshot: android_lowpoly_v2_20261103.png; no enlarged preview visible.
+Limitations: short idle sampling only; no movement, combat, sustained thermal or per-frame CPU/GPU profiling; no conclusion that reduction raised FPS.

@@ -1,0 +1,9 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; no changes";
+var paths=new string[]{"Assets/Scenes/Boss01_Look_Preview_v01.unity","Assets/Scenes/GorillaLook_v01.unity","Assets/Scenes/HudHeartToon_Preview_v01.unity","Assets/Scenes/Gameplay_before_duck_home_20261110.unity","Assets/Scenes/Gameplay_before_home_blend_20261110.unity","Assets/Scenes/Gameplay_before_new_home_20261110.unity","Assets/Scenes/Gameplay_before_progress_hud_20261110.unity","Assets/Scenes/Gameplay_home_layout_backup_20261111.unity"};
+var sb=new System.Text.StringBuilder();
+foreach(var path in paths){
+ bool built=false;foreach(var s in UnityEditor.EditorBuildSettings.scenes)if(s.path==path)built=true;
+ if(built || UnityEngine.SceneManagement.SceneManager.GetSceneByPath(path).isLoaded){sb.AppendLine("SKIPPED "+path);continue;}
+ sb.AppendLine((UnityEditor.AssetDatabase.MoveAssetToTrash(path)?"TRASHED ":"FAILED ")+path);
+}
+return sb.ToString();

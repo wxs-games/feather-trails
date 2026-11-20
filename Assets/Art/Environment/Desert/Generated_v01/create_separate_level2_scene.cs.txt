@@ -1,0 +1,28 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Cannot modify scene while playing";
+var active=UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();if(active.isDirty)return "Active scene has unsaved changes; aborted";
+string source="Assets/Scenes/Gameplay.unity", dest="Assets/Scenes/Gameplay_Level2.unity";
+if(UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEditor.SceneAsset>(dest)!=null)return "Destination scene already exists; not overwritten";
+var config=UnityEditor.AssetDatabase.LoadAssetAtPath<CasualPrototype.WaveSystem.WaveSystemConfig>("Assets/Scripts/Settings/Gameplay_Level2_WaveSystemConfig.asset");
+if(config==null||config.EnvironmentPrefab==null||config.GroundMaterial==null)return "Level two configuration is incomplete";
+var first=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(source);
+if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(first,dest,true))return "Unable to create scene copy";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(dest);
+UnityEngine.GameObject ground=null, player=null; CasualPrototype.WaveSystem.WaveSystemController controller=null;
+foreach(var root in scene.GetRootGameObjects()){
+ if(root.name==config.GroundRootName)ground=root;
+ if(root.name=="Player")player=root;
+ if(controller==null)controller=root.GetComponentInChildren<CasualPrototype.WaveSystem.WaveSystemController>(true);
+ foreach(var hidden in config.HideSceneRoots)if(root.name==hidden)root.SetActive(false);
+}
+if(ground==null||player==null||controller==null)return "Scene created, but required references missing; not saved";
+var renderer=ground.GetComponent<UnityEngine.Renderer>();var movement=player.GetComponentInChildren<CasualPrototype.Core.MovementController>(true);
+if(renderer==null||movement==null)return "Scene created, missing ground renderer or movement; not saved";
+renderer.sharedMaterial=config.GroundMaterial;
+var env=(UnityEngine.GameObject)UnityEditor.PrefabUtility.InstantiatePrefab(config.EnvironmentPrefab,scene);
+env.name="Level2_DesertEnvironment";env.transform.position=player.transform.position;
+var serializedMovement=new UnityEditor.SerializedObject(movement);var obstacles=serializedMovement.FindProperty("_rockObstacles");var cols=env.GetComponentsInChildren<UnityEngine.Collider>(true);obstacles.arraySize=cols.Length;
+for(int i=0;i<cols.Length;i++)obstacles.GetArrayElementAtIndex(i).objectReferenceValue=cols[i];serializedMovement.ApplyModifiedPropertiesWithoutUndo();
+var serializedController=new UnityEditor.SerializedObject(controller);serializedController.FindProperty("_config").objectReferenceValue=config;serializedController.FindProperty("_sceneLevel").intValue=2;serializedController.ApplyModifiedPropertiesWithoutUndo();
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);if(!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))return "Saving level two failed";
+var list=new System.Collections.Generic.List<UnityEditor.EditorBuildSettingsScene>(UnityEditor.EditorBuildSettings.scenes);bool exists=false;foreach(var item in list)if(item.path==dest)exists=true;if(!exists)list.Add(new UnityEditor.EditorBuildSettingsScene(dest,true));UnityEditor.EditorBuildSettings.scenes=list.ToArray();
+return "Created "+dest+" configured level=2; obstacle references="+cols.Length+"; scene added to build";

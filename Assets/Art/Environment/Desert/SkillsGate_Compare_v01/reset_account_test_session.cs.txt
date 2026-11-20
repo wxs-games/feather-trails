@@ -1,0 +1,1 @@
+var t=System.AppDomain.CurrentDomain.GetAssemblies().Select(a=>a.GetType("CasualPrototype.WaveSystem.AccountLevelProgress")).FirstOrDefault(x=>x!=null); if(t==null)return "Missing class"; t.GetField("_currentKey",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Static).SetValue(null,null); return "Test session cleared";

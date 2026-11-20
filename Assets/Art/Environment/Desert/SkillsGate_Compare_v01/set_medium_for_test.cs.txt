@@ -1,0 +1,1 @@
+UnityEngine.QualitySettings.SetQualityLevel(2,true); return "Medium quality set before play";

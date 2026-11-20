@@ -1,0 +1,10 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Playing; aborted";
+var path="Assets/Prefabs/Enemies/EnemyC_Gorilla.prefab";var root=UnityEditor.PrefabUtility.LoadPrefabContents(path);if(root==null)return "Prefab missing";
+try{
+ var previous=root.transform.localScale;if((previous-UnityEngine.Vector3.one*2f).sqrMagnitude>0.0001f)return "Unexpected current scale "+previous+"; no changes";
+ var ai=root.GetComponent<CasualPrototype.EnemyAI.EnemyAIController>();var animator=root.GetComponent<UnityEngine.Animator>();var col=root.GetComponent<UnityEngine.Collider>();
+ if(ai==null||animator==null||col==null)return "Required components missing; no changes";
+ var data=new UnityEditor.SerializedObject(ai);if(data.FindProperty("_projectileSpawnPoint").objectReferenceValue==null)return "Projectile anchor missing; no changes";
+ root.transform.localScale=UnityEngine.Vector3.one*2.3f;
+ var saved=UnityEditor.PrefabUtility.SaveAsPrefabAsset(root,path);UnityEditor.AssetDatabase.SaveAssets();return "oldScale="+previous+" newScale="+root.transform.localScale+" saved="+(saved!=null);
+}finally{UnityEditor.PrefabUtility.UnloadPrefabContents(root);}

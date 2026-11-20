@@ -1,0 +1,12 @@
+if(UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)return "Play mode active";
+if(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene().isDirty)return "Unsaved scene; aborted";
+var scene=UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/Gameplay.unity");
+var path="Assets/Art/Environment/Props/Grass_Landmark_Bright_v01.mat";
+var mat=UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Material>(path);
+if(mat==null){var shader=UnityEngine.Shader.Find("Unlit/Color"); if(shader==null)return "Missing shader";mat=new UnityEngine.Material(shader);mat.color=new UnityEngine.Color(.35f,.72f,.12f);UnityEditor.AssetDatabase.CreateAsset(mat,path);}
+int changed=0;
+foreach(var root in scene.GetRootGameObjects())if(root.name=="Environment_Landmarks")foreach(var r in root.GetComponentsInChildren<UnityEngine.Renderer>(true))if(r.name.StartsWith("Grass_")){
+ var ms=r.sharedMaterials;for(int i=0;i<ms.Length;i++)ms[i]=mat;r.sharedMaterials=ms;changed++;
+}
+UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);UnityEditor.AssetDatabase.SaveAssets();
+return "updated="+changed+" saved="+UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);

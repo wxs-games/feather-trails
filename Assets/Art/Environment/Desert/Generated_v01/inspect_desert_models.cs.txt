@@ -1,0 +1,31 @@
+var dir = "Assets/Art/Environment/Desert/Generated_v01/";
+var names = new [] {"DesertGate_v06", "PalmTree_v02", "RockSmall_v02", "RockMedium_v02", "RockLarge_v02", "Signpost_v02", "Backpack_v02"};
+var sb = new System.Text.StringBuilder();
+foreach (var name in names) {
+    var prefab = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.GameObject>(dir + name + ".fbx");
+    if (prefab == null) { sb.Append(name).Append(" MISSING; "); continue; }
+    var filters = prefab.GetComponentsInChildren<UnityEngine.MeshFilter>(true);
+    var renderers = prefab.GetComponentsInChildren<UnityEngine.Renderer>(true);
+    var min = new UnityEngine.Vector3(float.MaxValue, float.MaxValue, float.MaxValue);
+    var max = new UnityEngine.Vector3(float.MinValue, float.MinValue, float.MinValue);
+    foreach (var filter in filters) {
+        if (filter.sharedMesh == null) continue;
+        var b = filter.sharedMesh.bounds;
+        for (int i = 0; i < 8; i++) {
+            var p = filter.transform.localToWorldMatrix.MultiplyPoint3x4(new UnityEngine.Vector3(
+                (i & 1) == 0 ? b.min.x : b.max.x,
+                (i & 2) == 0 ? b.min.y : b.max.y,
+                (i & 4) == 0 ? b.min.z : b.max.z));
+            min = UnityEngine.Vector3.Min(min, p);
+            max = UnityEngine.Vector3.Max(max, p);
+        }
+    }
+    sb.Append(name).Append(" bounds=").Append((max - min).ToString("F2"));
+    sb.Append(" min=").Append(min.ToString("F2"));
+    sb.Append(" materials=");
+    foreach (var renderer in renderers)
+        foreach (var mat in renderer.sharedMaterials)
+            sb.Append(mat == null ? "NULL" : mat.name).Append(",");
+    sb.Append("; ");
+}
+return sb.ToString();

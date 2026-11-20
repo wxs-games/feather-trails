@@ -1,0 +1,1 @@
+if(!UnityEngine.Application.isPlaying)return "Not in play mode"; string key="codex_restart_probe_20261113"; if(UnityEngine.PlayerPrefs.HasKey(key))return "Probe already exists"; UnityEngine.PlayerPrefs.SetInt(key,7821); UnityEngine.PlayerPrefs.Save(); return "Probe saved during Play";

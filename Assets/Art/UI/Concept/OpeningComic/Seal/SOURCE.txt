@@ -1,0 +1,5 @@
+Source: Kaiyuan Small Seal Font, https://github.com/frankslin/kaiyuan-small-seal-font
+Glyph: U+3D4B4, mapped to U+6B78 (歸) by Unicode SealSources.txt kSEAL_MCJK.
+Source glyph: glyphs/u3D4B4.svg; provenance: ccz C-01184, 說文解字 卷二上, page 24; repository labels this glyph approved.
+Gui_Seal_Source.svg is the original vector; Gui_Seal_Brown.png renders the same vector in brown with a transparent background at 1024 x 1024. No shape changes.
+License: SIL Open Font License 1.1; see LICENSE_OFL.txt and THIRD_PARTY_NOTICES.md. The upstream project is in development; historic glyph verification is based on upstream records, not an independent palaeographic review.

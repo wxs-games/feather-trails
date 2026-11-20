@@ -1,0 +1,7 @@
+if (UnityEngine.Application.isPlaying) return "Editor is playing; did not change scene";
+var preview = UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene();
+if (preview.path != "Assets/Scenes/Gameplay.unity") return "Scene is not the temporary Gameplay preview: " + preview.path;
+var marker = UnityEngine.GameObject.Find("PREVIEW_ONLY_DesertLevel_v02");
+if (marker == null) return "Temporary preview marker missing; did not change scene";
+UnityEditor.SceneManagement.EditorSceneManager.OpenScene("Assets/Scenes/BootstrapLoading_v01.unity", UnityEditor.SceneManagement.OpenSceneMode.Single);
+return "Discarded temporary Gameplay preview and restored BootstrapLoading_v01";
