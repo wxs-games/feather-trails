@@ -23,13 +23,19 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _LaneFrames:
+        m_Texture: {fileID: 2800000, guid: 81cc8bd3671b0664e9039190cde2001d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _SlamFrames:
-        m_Texture: {fileID: 2800000, guid: 30c321d848e89af40a001f4d86ec09a4, type: 3}
+        m_Texture: {fileID: 2800000, guid: 74a02a12b31d55b4a95e4625830bfb5b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _DomainStartTurn: 0
     - _Progress: 0
     - _Stage: 0
-    m_Colors: []
+    m_Colors:
+    - _StrikeMask: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []

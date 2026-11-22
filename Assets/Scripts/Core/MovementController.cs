@@ -1,4 +1,6 @@
 using UnityEngine;
+using System;
+using UnityEngine.SceneManagement;
 
 namespace CasualPrototype.Core
 {
@@ -12,6 +14,7 @@ namespace CasualPrototype.Core
     {
         public event System.Action OnMoveCompleted;
         public event System.Action OnTeleported;
+        public event System.Action OnLaunched;
         public Vector3 TeleportOrigin { get; private set; }
         public float TeleportReadyFraction => _teleportCooldown > 0f
             ? 1f - Mathf.Clamp01(_teleportCooldownTimer / _teleportCooldown)
@@ -60,6 +63,74 @@ namespace CasualPrototype.Core
 
         private Transform _transform;
         private Animator _animator;
+        public delegate float EnemyBodyStepLimiter(Scene scene, Vector3 origin, Vector3 direction, float distance, float radius);
+
+        private Func<bool> _blocksEnemyBodies;
+        private EnemyBodyStepLimiter _enemyBodyStepLimiter;
+        private Transform _bossBody;
+        private float _bossBodyRadius;
+
+        public float BodyRadius => _obstacleProbeRadius;
+        public bool BlocksEnemyBodies => _blocksEnemyBodies == null || _blocksEnemyBodies();
+
+        public void ConfigureEnemyBodyBlocking(Func<bool> canCollide, EnemyBodyStepLimiter limiter)
+        {
+            _blocksEnemyBodies = canCollide;
+            _enemyBodyStepLimiter = limiter;
+        }
+
+        public void SetBossBody(Transform body, float radius)
+        {
+            _bossBody = body;
+            _bossBodyRadius = radius;
+        }
+
+        public bool TouchesEnemyBody(Vector3 center, float radius)
+        {
+            Vector3 offset = _transform.position - center;
+            offset.y = 0f;
+            float contactRadius = BodyRadius + radius + 0.001f;
+            return offset.sqrMagnitude <= contactRadius * contactRadius;
+        }
+
+        private float ClipEnemyBodies(Vector3 origin, Vector3 direction, float distance)
+        {
+            if (!BlocksEnemyBodies) return direction == Vector3.zero ? 1f : distance;
+            float limit = _enemyBodyStepLimiter != null
+                ? _enemyBodyStepLimiter(gameObject.scene, origin, direction, distance, BodyRadius)
+                : direction == Vector3.zero ? 1f : distance;
+            if (_bossBody == null || !_bossBody.gameObject.activeInHierarchy) return limit;
+            Vector3 normal = Vector3.zero;
+            return LimitAtBody(origin, direction, _bossBody.position, BodyRadius + _bossBodyRadius,
+                limit, direction == Vector3.zero, ref normal);
+        }
+
+        public static float LimitAtBody(Vector3 origin, Vector3 direction, Vector3 center, float radius,
+            float limit, bool testPoint, ref Vector3 obstacleNormal)
+        {
+            Vector3 toBody = center - origin;
+            toBody.y = 0f;
+            float gapSquared = toBody.sqrMagnitude - radius * radius;
+            if (testPoint) return gapSquared < 0f ? 0f : limit;
+            float projection = Vector3.Dot(toBody, direction);
+            if (projection <= 0.00001f) return limit;
+            float discriminant = projection * projection - gapSquared;
+            if (discriminant <= 0f) return limit;
+            float contact = Mathf.Max(0f, projection - Mathf.Sqrt(discriminant));
+            if (contact >= limit) return limit;
+            obstacleNormal = (direction * contact - toBody).normalized;
+            return contact;
+        }
+
+        private Vector3 ClipMovementAtEnemyBodies(Vector3 origin, Vector3 destination)
+        {
+            Vector3 delta = destination - origin;
+            delta.y = 0f;
+            float distance = delta.magnitude;
+            if (distance <= 0.00001f) return destination;
+            Vector3 direction = delta / distance;
+            return origin + direction * ClipEnemyBodies(origin, direction, distance);
+        }
         private bool _hasRunPlayback;
         private float _currentMoveSpeed;
         private float _joystickSpeed;
@@ -196,6 +267,7 @@ namespace CasualPrototype.Core
                     return;
                 }
             }
+            nextPosition = ClipMovementAtEnemyBodies(origin, nextPosition);
             if ((_movementCircleRadius > 0f && _joystickWasMoving && (nextPosition - origin).sqrMagnitude < 0.00000001f) ||
                 (_groundCollider != null && !TryGetGroundPosition(nextPosition, out nextPosition)))
             {
@@ -235,6 +307,7 @@ namespace CasualPrototype.Core
             horizontalTarget.y = _transform.position.y;
             if (Vector3.Distance(_transform.position, horizontalTarget) < StopDistance)
             {
+                horizontalTarget = ClipMovementAtEnemyBodies(_transform.position, horizontalTarget);
                 if (!IsRockBlocked(_transform.position, horizontalTarget) && (_groundCollider == null || TryGetGroundPosition(horizontalTarget, out horizontalTarget)))
                 {
                     _transform.position = horizontalTarget;
@@ -505,7 +578,8 @@ namespace CasualPrototype.Core
                 var offset = target - _transform.position;
                 offset.y = 0f;
                 if (offset.sqrMagnitude < 0.05f * 0.05f) break;
-                if ((_groundCollider == null || TryGetGroundPosition(target, out target)) && !IsRockAtPosition(target)) return true;
+                if ((_groundCollider == null || TryGetGroundPosition(target, out target)) && !IsRockAtPosition(target) &&
+                    ClipEnemyBodies(target, Vector3.zero, 0f) > 0f) return true;
             }
             target = default;
             return false;
@@ -545,6 +619,7 @@ namespace CasualPrototype.Core
             _knockbackDuration = duration;
             _knockbackHeight = Mathf.Max(0f, height);
             _knockbackGroundPosition = _transform.position;
+            if (_knockbackHeight > 0f) OnLaunched?.Invoke();
             if (_knockbackHeight > 0f && _animator != null && _animator.HasState(0, s_hitAirborneHash))
             {
                 _animatorSpeedBeforeAirborne = _animator.speed;

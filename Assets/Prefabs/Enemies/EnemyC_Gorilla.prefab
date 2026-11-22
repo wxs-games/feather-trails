@@ -112,7 +112,7 @@ Animator:
   m_GameObject: {fileID: 2332249275603869240}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: 99cc3d9f5a1801e48b58f664d2d5ee18, type: 3}
-  m_Controller: {fileID: 9100000, guid: 7307aa8dc4864694ebb66bbd03cf82fd, type: 2}
+  m_Controller: {fileID: 22100000, guid: aa1341fea402d3f4f85f02112b7a676c, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -568,7 +568,7 @@ SkinnedMeshRenderer:
   m_Quality: 0
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: -8823492164231985684, guid: c72c2ffc658f1964a862511c92912828, type: 3}
+  m_Mesh: {fileID: -8823492164231985684, guid: 01cee5112f3b278449b976db0b6b5821, type: 3}
   m_Bones:
   - {fileID: 5785192521092130529}
   - {fileID: 1934144042300526103}
@@ -928,7 +928,7 @@ SkinnedMeshRenderer:
   m_Quality: 0
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 6605079553688616688, guid: eea2c48647bba374dbba6fbe2925a125, type: 3}
+  m_Mesh: {fileID: -2128269429194580267, guid: 01cee5112f3b278449b976db0b6b5821, type: 3}
   m_Bones:
   - {fileID: 5785192521092130529}
   - {fileID: 1934144042300526103}

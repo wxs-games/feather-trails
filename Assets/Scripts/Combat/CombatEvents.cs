@@ -11,6 +11,9 @@ namespace CasualPrototype.Combat
     {
         /// <summary>弹幕擦过目标但未命中时触发，参数为擦弹发生位置。</summary>
         public static event System.Action<Vector3> NearMissDetected;
+        public static event System.Action<Vector3> CoconutLanded;
+
+        public static void RaiseCoconutLanded(Vector3 position) => CoconutLanded?.Invoke(position);
 
         /// <summary>由弹幕侧调用。无订阅者时为空操作。</summary>
         public static void RaiseNearMiss(Vector3 position)

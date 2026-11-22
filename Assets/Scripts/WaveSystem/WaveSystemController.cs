@@ -139,8 +139,14 @@ namespace CasualPrototype.WaveSystem
             {
                 // 组件引用在 Awake 缓存，不在 Update 里 GetComponent（AGENTS.md 约定）
                 _playerHealth = _player.GetComponentInParent<PlayerHealth>();
+                var movement = _player.GetComponentInParent<MovementController>();
+                if (movement != null)
+                    movement.ConfigureEnemyBodyBlocking(CanPlayerCollideWithEnemyBodies, EnemyAIController.ClipPlayerStep);
             }
         }
+
+        private bool CanPlayerCollideWithEnemyBodies() =>
+            _playerHealth == null || (!_playerHealth.IsInvincible && !_playerHealth.IsDead);
 
         private void OnEnable()
         {

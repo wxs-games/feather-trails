@@ -7,6 +7,7 @@ Shader "CasualPrototype/Ruins Boss Ground FX"
         [HideInInspector] _DomainStartTurn ("Domain Start Turn", Float) = 0
         [HideInInspector] _StrikeMask ("Strike Footprint", Vector) = (0, 0, 0, 0)
         [NoScaleOffset] _SlamFrames ("Slam Light Frames (8 × 4)", 2D) = "black" {}
+        [NoScaleOffset] _LaneFrames ("Lane Spike Frames (8 × 4)", 2D) = "black" {}
     }
     SubShader
     {
@@ -29,6 +30,8 @@ Shader "CasualPrototype/Ruins Boss Ground FX"
             float4 _StrikeMask;
             sampler2D _SlamFrames;
             float4 _SlamFrames_TexelSize;
+            sampler2D _LaneFrames;
+            float4 _LaneFrames_TexelSize;
 
             struct Attributes
             {
@@ -96,6 +99,18 @@ Shader "CasualPrototype/Ruins Boss Ground FX"
                         float flash = saturate(rim + countdown * 0.64 + accents * 0.18);
                         float3 danger = lerp(float3(0.75, 0.04, 0.015), float3(1.0, 0.31, 0.12), flash);
                         return half4(danger, saturate(0.30 + t * 0.18 + rim * 0.72 + countdown * 0.35 + accents * 0.17));
+                    }
+
+                    if (lane)
+                    {
+                        float2 direction = float2(_StrikeMask.y, -_StrikeMask.x);
+                        float chord = sqrt(max(0.001, 1.0 - _StrikeMask.z * _StrikeMask.z));
+                        float2 laneUV = float2(0.5 + dot(p, direction) / (2.0 * chord), 0.5 + across / (2.0 * _StrikeMask.w));
+                        float frame = min(floor(t * 24.0), 23.0);
+                        float2 tile = float2(fmod(frame, 8.0), 3.0 - floor(frame / 8.0));
+                        float2 size = float2(0.125, 0.25);
+                        float2 inset = 0.5 * _LaneFrames_TexelSize.xy;
+                        return tex2D(_LaneFrames, tile * size + lerp(inset, size - inset, saturate(laneUV)));
                     }
 
                     float wave = band(depth, 1.0 - saturate(t * 3.5), 0.078);

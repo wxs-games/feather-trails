@@ -214,6 +214,7 @@ namespace CasualPrototype.EnemyAI
             }
 
             _transform.position = _impactPoint;
+            CombatEvents.RaiseCoconutLanded(_impactPoint);
             if (_aimTarget != null && _aimTarget.gameObject.activeInHierarchy && _impactTarget != null && !_impactTarget.IsDead)
             {
                 Vector3 offset = _aimTarget.position - _impactPoint;

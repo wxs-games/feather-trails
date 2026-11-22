@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: EnemyC_Gorilla_Quad
+  m_Controller: {fileID: 9100000, guid: 7307aa8dc4864694ebb66bbd03cf82fd, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -3183275146506585960, guid: 99cc3d9f5a1801e48b58f664d2d5ee18, type: 3}
+    m_OverrideClip: {fileID: -7106842234738358007, guid: 01cee5112f3b278449b976db0b6b5821, type: 3}
+  - m_OriginalClip: {fileID: 758222822160089447, guid: 99cc3d9f5a1801e48b58f664d2d5ee18, type: 3}
+    m_OverrideClip: {fileID: -301440566648270016, guid: 01cee5112f3b278449b976db0b6b5821, type: 3}
+  - m_OriginalClip: {fileID: -2957016356289902096, guid: 99cc3d9f5a1801e48b58f664d2d5ee18, type: 3}
+    m_OverrideClip: {fileID: -50129396699261891, guid: 01cee5112f3b278449b976db0b6b5821, type: 3}
+  - m_OriginalClip: {fileID: -1925747732293997831, guid: 99cc3d9f5a1801e48b58f664d2d5ee18, type: 3}
+    m_OverrideClip: {fileID: -4599963321201913293, guid: 01cee5112f3b278449b976db0b6b5821, type: 3}
+  - m_OriginalClip: {fileID: -391032615658538329, guid: 99cc3d9f5a1801e48b58f664d2d5ee18, type: 3}
+    m_OverrideClip: {fileID: -3206212500211493452, guid: 01cee5112f3b278449b976db0b6b5821, type: 3}

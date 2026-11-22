@@ -111973,6 +111973,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _hurt: {fileID: 8300000, guid: 76231a18a6b888b49a1ae3ded7a93f4e, type: 3}
   _teleport: {fileID: 8300000, guid: 0a729c22be7ce9e4b987e7c078394a20, type: 3}
+  _blinkAtlas: {fileID: 2800000, guid: 9d20b46f4da29f34392b24dcb658d0cf, type: 3}
+  _startleAtlas: {fileID: 2800000, guid: 1868205c59e095448aa1c51b82e99f5a, type: 3}
+  _coconutAtlas: {fileID: 2800000, guid: 6ad13cdb3fe9f0d40900ab631cf71158, type: 3}
+  _slimeAtlas: {fileID: 2800000, guid: 25e8a9858b09d524ab59ebd9887ae43b, type: 3}
+  _coconutDuration: 0.65
+  _slimeDuration: 0.45
+  _startleDuration: 0.65
+  _blinkDuration: 0.4
   _volume: 0.6
 --- !u!82 &1604803057
 AudioSource:

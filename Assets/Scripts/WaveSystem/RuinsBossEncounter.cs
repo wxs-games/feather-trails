@@ -60,6 +60,7 @@ namespace CasualPrototype.WaveSystem
         {
             _movement = _player.GetComponentInParent<MovementController>();
             _camera = UnityEngine.Camera.main;
+            _movement.SetBossBody(_boss.transform, _entryFootprintRadius);
             _bossRenderer = _boss.GetComponentInChildren<Renderer>(true);
             if (_bossRenderer != null)
             {
@@ -139,6 +140,12 @@ namespace CasualPrototype.WaveSystem
                 _waitingForEntrance = false;
                 StartFight();
                 return;
+            }
+            if (_boss.activeInHierarchy && _movement.BlocksEnemyBodies &&
+                _movement.TouchesEnemyBody(_boss.transform.position, _entryFootprintRadius))
+            {
+                _player.TakeDamage(_damage, _boss);
+                if (_player.IsDead) return;
             }
             _remaining -= Time.deltaTime;
             if (_remaining > 0f) return;

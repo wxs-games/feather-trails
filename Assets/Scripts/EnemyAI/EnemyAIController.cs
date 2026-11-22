@@ -46,30 +46,32 @@ namespace CasualPrototype.EnemyAI
                 if (other == self || other.gameObject.scene != scene || other._bodyRadius <= 0f ||
                     other._body == null || !other._body.enabled) continue;
                 float combined = radius + other._bodyRadius;
-                limit = LimitAtBody(origin, direction, other._transform.position, combined, limit, testPoint, ref obstacleNormal);
+                limit = MovementController.LimitAtBody(origin, direction, other._transform.position, combined, limit, testPoint, ref obstacleNormal);
                 if (other._currentState == EnemyState.Jumping)
-                    limit = LimitAtBody(origin, direction, other.LandingPoint, combined, limit, testPoint, ref obstacleNormal);
+                    limit = MovementController.LimitAtBody(origin, direction, other.LandingPoint, combined, limit, testPoint, ref obstacleNormal);
                 if (limit <= 0f) break;
             }
             return limit;
         }
 
-        private static float LimitAtBody(Vector3 origin, Vector3 direction, Vector3 center, float radius,
-            float limit, bool testPoint, ref Vector3 obstacleNormal)
+        public static float ClipPlayerStep(Scene scene, Vector3 origin, Vector3 direction, float distance, float radius)
         {
-            Vector3 toBody = center - origin;
-            toBody.y = 0f;
-            float gapSquared = toBody.sqrMagnitude - radius * radius;
-            if (testPoint) return gapSquared < 0f ? 0f : limit;
-            float projection = Vector3.Dot(toBody, direction);
-            if (projection <= 0.00001f) return limit;
-            float discriminant = projection * projection - gapSquared;
-            if (discriminant <= 0f) return limit;
-            float contact = Mathf.Max(0f, projection - Mathf.Sqrt(discriminant));
-            if (contact >= limit) return limit;
-            obstacleNormal = (direction * contact - toBody).normalized;
-            return contact;
+            Vector3 normal = Vector3.zero;
+            bool testPoint = direction == Vector3.zero;
+            float limit = testPoint ? 1f : distance;
+            foreach (EnemyAIController enemy in s_bodies)
+            {
+                if (enemy.gameObject.scene != scene || !enemy._body.enabled ||
+                    (enemy._currentState == EnemyState.Jumping && !enemy._damageApplied)) continue;
+                limit = MovementController.LimitAtBody(origin, direction, enemy.ContactCenter, radius + enemy._bodyRadius,
+                    limit, testPoint, ref normal);
+                if (limit <= 0f) break;
+            }
+            return limit;
         }
+
+        private Vector3 ContactCenter => _currentState == EnemyState.Jumping ? LandingPoint : _transform.position;
+
         public event System.Action OnJumpWarning;
         public event System.Action OnJumpLanded;
         public event System.Action OnContactHit;
@@ -360,6 +362,7 @@ namespace CasualPrototype.EnemyAI
 
         private void Update()
         {
+            if (Time.deltaTime <= 0f) return;
             switch (_currentState)
             {
                 case EnemyState.Chasing:
@@ -376,6 +379,9 @@ namespace CasualPrototype.EnemyAI
                 default:
                     break;
             }
+
+            if (_currentState != EnemyState.Dead && (_currentState != EnemyState.Jumping || _damageApplied))
+                TickContactDamage();
         }
 
         private void ChangeState(EnemyState next)
@@ -412,7 +418,7 @@ namespace CasualPrototype.EnemyAI
                 // 追击位移：A 停在接触半径内侧，既不与玩家模型重叠又能持续触发接触伤害；
                 // B/C 保持配置的停止距离原地准备。
                 float stopDistance = _enemyType == EnemyType.A
-                    ? _config.ContactRadius * 0.75f
+                    ? 0f
                     : _config.ChaseStopDistance;
                 Collider blockingRock = null;
                 bool directBlocked = _targetMovement != null && _targetMovement.TryGetBlockingRock(
@@ -455,10 +461,6 @@ namespace CasualPrototype.EnemyAI
 
             switch (_enemyType)
             {
-                case EnemyType.A:
-                    // 接触伤害（R-AI-001）：节流交给玩家的 1 秒无敌帧，不在此计时
-                    TickContactDamage(distance);
-                    break;
                 case EnemyType.B:
                     _jumpTimer += Time.deltaTime;
                     if (_jumpTimer >= _config.JumpInterval)
@@ -498,6 +500,9 @@ namespace CasualPrototype.EnemyAI
         {
             Vector3 origin = _transform.position;
             float step = ClipBodyStep(gameObject.scene, origin, direction, distance, _bodyRadius, this, out obstacleNormal);
+            if (_bodyRadius > 0f && _targetMovement != null && _targetMovement.BlocksEnemyBodies)
+                step = MovementController.LimitAtBody(origin, direction, _targetMovement.transform.position,
+                    _bodyRadius + _targetMovement.BodyRadius, step, false, ref obstacleNormal);
             next = origin + direction * step;
             return step > 0.0001f && (_targetMovement == null ||
                 !_targetMovement.IsRockBlockedForAgent(origin, next, _config.RockProbeRadius, _config.RockProbeHeight));
@@ -575,25 +580,18 @@ namespace CasualPrototype.EnemyAI
             }
         }
 
-        /// <summary>小怪 A 接触伤害：与目标距离进入接触半径即造成伤害（R-AI-001）。</summary>
-        private void TickContactDamage(float distance)
+        private void TickContactDamage()
         {
-            if (_targetDamageable == null || _targetDamageable.IsDead)
-            {
-                return;
-            }
-
-            if (distance > _config.ContactRadius)
-            {
-                return;
-            }
+            if (_config == null || _bodyRadius <= 0f || _targetMovement == null ||
+                !_targetMovement.BlocksEnemyBodies || _targetDamageable == null || _targetDamageable.IsDead ||
+                !_targetMovement.TouchesEnemyBody(ContactCenter, _bodyRadius)) return;
 
             var playerHealth = _targetDamageable as PlayerHealth;
             float hpBefore = playerHealth != null ? playerHealth.CurrentHP : 0f;
             _targetDamageable.TakeDamage(_config.ContactDamage, gameObject);
             if (playerHealth == null || playerHealth.CurrentHP >= hpBefore || _targetMovement == null) return;
             OnContactHit?.Invoke();
-            Vector3 away = _target.position - _transform.position;
+            Vector3 away = _target.position - ContactCenter;
             away.y = 0f;
             if (away.sqrMagnitude < 0.0001f) away = _transform.forward;
             _targetMovement.ApplyKnockback(away, _config.ContactLaunchDistance, _config.ContactLaunchDuration, _config.ContactLaunchHeight);
